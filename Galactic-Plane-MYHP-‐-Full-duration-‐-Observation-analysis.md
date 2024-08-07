@@ -1,3 +1,7 @@
+This page lists those observations taken as part of the Galactic Plane MYHP which do not yield STONKS alerts. We split between those observations where no source detection occurred successfully, and those where sources were detected but none triggered alerts. 
+
+
+
 Total observations with sources detected (total observations): 210 (227)
 
 Observations with alerts (total observations w/ sources): 70 (210)
