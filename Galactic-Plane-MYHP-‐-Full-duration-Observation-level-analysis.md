@@ -2,9 +2,6 @@ Total observations with sources detected (total observations): 210 (227)
 
 Observations with alerts (total observations w/ sources): 70 (210)
 
-Real alerts (total alerts): (141)
-
-
 
 
 Observations without source detections (17) :
