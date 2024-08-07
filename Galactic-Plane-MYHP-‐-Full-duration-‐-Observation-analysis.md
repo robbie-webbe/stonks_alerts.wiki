@@ -6,7 +6,6 @@ Observations with alerts (total observations w/ sources): 70 (210)
 
 Observations without source detections (17) :
 
-| | | | | |
 | --- | --- | --- | --- | --- |
 | 0886021401 | 0886021601 | 0886061401 | 0886061501 | 0886061601 | 
 | 0886071401 | 0886071501 | 0886071801 | 0886081401 | 0886081501 | 
