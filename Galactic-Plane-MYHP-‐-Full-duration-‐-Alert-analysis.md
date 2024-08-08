@@ -18,7 +18,7 @@ Unique sources (Real alerts) :
 
 Real first detection alerts (Total first detection alerts) :  (88)
 
-Real high state alerts (Total high state alerts) : 
+Real high state alerts (Total high state alerts) :   (29)
 
 Real low state alerts (Total low state alerts) :   (15)
 
