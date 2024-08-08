@@ -24,7 +24,7 @@ Real low state alerts (Total low state alerts) :   (15)
 
 Real past variability alerts (Total past variability alerts) :  (9)
 
-Real alerts with additional spectral alert (Total spectral alerts) :
+Real alerts with additional spectral alert (Total spectral alerts) :   (116)
 
 
 ### Alert Listing ###
