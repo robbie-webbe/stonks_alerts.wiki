@@ -23,22 +23,17 @@ Real alerts with additional spectral alert (Total spectral alerts) :
 | 0886010401 | 3 | x |  |  |  | x |  |
 | "   " | 4 | x |  |  |  |  |  |
 | "   " | 9 |  | x |  |  | x |  |
-
-
-0886010501
-+ Source 3 - First Detection. Spectral alert.
-
-
-0886010801
-+ Source 11 - High flux state. Spectral alert.
-
-
-0886011001
-+ Source 10 - Low flux state. 
-
-
-0886020501
-+ Source 23 - First detection. Spectral alert.
+| 0886010501 | 3 | x |  |  |  | x |  |
+| 0886010801 | 11 |  | x |  |  | x |  |
+| 0886011001 | 10 |  |  | x |  |  |  |
+| 0886020501 | 23 | x |  |  |  | x |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
 
 
 0886040201
@@ -51,7 +46,7 @@ Real alerts with additional spectral alert (Total spectral alerts) :
 
 
 | OBSID | Source No. | First Detection | High Flux | Low Flux | Past Variability | Spectral Alert | False Alert |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |  |  |  |  |  |  |  |  |
 
 
