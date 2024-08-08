@@ -20,7 +20,7 @@ Real first detection alerts (Total first detection alerts) :  (88)
 
 Real high state alerts (Total high state alerts) : 
 
-Real low state alerts (Total low state alerts) :
+Real low state alerts (Total low state alerts) :   (15)
 
 Real past variability alerts (Total past variability alerts) :  (9)
 
@@ -171,7 +171,7 @@ Real alerts with additional spectral alert (Total spectral alerts) :
 | "   " | 17 |  | x |  |  | x |  |
 | 0916811501 | 1 |  |  | x |  | x |  |
 | "   " | 2 |  | x |  |  | x |  |
-| 0916811901 | 1 |  |  | 1 |  |  |  |
+| 0916811901 | 1 |  |  | x |  |  |  |
 | 0932190501 | 25 |  | x |  |  | x |  |
 | 0932190601 | 2 |  |  | x |  | x |  |
 | 0932190801 | 1 |  | x |  |  | x |  |
