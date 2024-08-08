@@ -27,34 +27,22 @@ Real alerts with additional spectral alert (Total spectral alerts) :
 | 0886010801 | 11 |  | x |  |  | x |  |
 | 0886011001 | 10 |  |  | x |  |  |  |
 | 0886020501 | 23 | x |  |  |  | x |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
+| 0886040201 | 1 | x |  |  |  |  |  |
+| "   " | 20 | x |  |  |  | x |  |
+| 0886040301 | 15 | x |  |  |  | x |  |
+| 0886040401 | 15 |  | x |  |  | x |  |
+| "   " | 23 |  |  | x |  |  |  |
+| "   " | 24 |  | x |  |  |  |  |
+| "   " | 32 |  |  |  | x |  |  |
 
 
-0886040201
-+ Source 1 - First detection.
-+ Source 20 - First detection. Spectral alert.
 
-
-0886040301
-+ Source 15 - First detection. Spectral alert.
-
-
-| OBSID | Source No. | First Detection | High Flux | Low Flux | Past Variability | Spectral Alert | False Alert |
+| OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 |  |  |  |  |  |  |  |  |
 
 
 0886040401
-+ Source 15 - High flux state. Spectral alert.
-+ Source 23 - Low flux state. 
-+ Source 24 - High flux state.
-+ Source 32 - Past variability.
 + Source 53 - High flux state. Spectral alert.
 + Source 57 - High flux state. Spectral alert.
 + Source 59 - Past variability. 
