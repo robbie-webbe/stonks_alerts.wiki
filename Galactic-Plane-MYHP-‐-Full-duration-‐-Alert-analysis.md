@@ -17,20 +17,12 @@ Real alerts with additional spectral alert (Total spectral alerts) :
 ### Alert Listing ###
 
 
-| OBSID | Source No. | First Detection | High Flux | Low Flux | Past Variability | Spectral Alert | False Alert |
+| OBSID | Src. No. | First Detection | High Flux | Low Flux | Past Variability | Spectral Alert | False Alert |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 0886010101 | 12 | x |  |  |  | x |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-
-
-
-0866010401
-+ Source 3 - First Detection. Spectral alert.
-+ Source 4 - First Detection. 
-+ Source 9 - High flux state. Spectral alert.
+| 0886010401 | 3 | x |  |  |  | x |  |
+| "   " | 4 | x |  |  |  |  |  |
+| "   " | 9 |  | x |  |  | x |  |
 
 
 0886010501
