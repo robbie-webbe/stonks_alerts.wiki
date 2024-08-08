@@ -4,9 +4,9 @@ Herein we present an analysis of those alerts received from all observations obt
 
 
 
-Total Alerts :
+Total Alerts : 141
 
-Real alerts (Total alerts) :
+Real alerts (Total alerts) :   (141)
 
 Unique sources (Real alerts) :
 
