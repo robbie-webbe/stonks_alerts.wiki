@@ -13,7 +13,7 @@ Unique sources (Real alerts) :
 
 ### Alert classification ###
 
-Real first detection alerts (Total first detection alerts) :
+Real first detection alerts (Total first detection alerts) :  (88)
 
 Real high state alerts (Total high state alerts) : 
 
