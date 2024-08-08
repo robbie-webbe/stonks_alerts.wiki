@@ -3,7 +3,6 @@
 Herein we present an analysis of those alerts received from all observations obtained as part of the MYHP focussing on the Galactic Plane. This page lists the alerts and basic information on the alert type and location. If there are multiple alerts associated with a single source this is also noted.
 
 
-### Alert Analysis ###
 
 Total Alerts :
 
