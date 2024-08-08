@@ -151,116 +151,60 @@ Real alerts with additional spectral alert (Total spectral alerts) :
 | "   " | 50 | x |  |  |  | x |  |
 | 0916810501 | 53 | x |  |  |  | x |  |
 | "   " | 99 | x |  |  |  | x |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |  |
+| 0916810901 | 5 | x |  |  |  | x |  |
+| "   " | 6 | x |  |  |  | x |  |
+| "   " | 7 | x |  |  |  | x |  |
+| "   " | 13 | x |  |  |  | x |  |
+| "   " | 14 | x |  |  |  | x |  |
+| "   " | 16 | x |  |  |  | x |  |
+| "   " | 17 | x |  |  |  | x |  |
+| "   " | 36 | x |  |  |  | x |  |
 
 
-0916810901
-+ Source 5 - First detection. Spectral alert.
-+ Source 6 - First detection. Spectral alert.
-+ Source 7 - First detection. Spectral alert.
-+ Source 13 - First detection. Spectral alert.
-+ Source 14 - First detection. Spectral alert.
-+ Source 16 - First detection. Spectral alert.
-+ Source 17 - First detection. Spectral alert.
-+ Source 36 - First detection. Spectral alert.
+| OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| 0916811401 | 1 |  |  | x |  | x |  |
+| "   " | 3 |  | x |  |  | x |  |
+| "   " | 17 |  | x |  |  | x |  |
+| 0916811501 | 1 |  |  | x |  | x |  |
+| "   " | 2 |  | x |  |  | x |  |
+| 0916811901 | 1 |  |  | 1 |  |  |  |
+| 0932190501 | 25 |  | x |  |  | x |  |
+| 0932190601 | 2 |  |  | x |  | x |  |
+| 0932190801 | 1 |  | x |  |  | x |  |
+| 0932190901 | 1 |  |  | x |  | x |  |
+| 0932191001 | 43 | x |  |  |  | x |  |
+| 0932191101 | 1 |  |  | x |  |  |  |
+| 0932200101 | 1 | x |  |  |  | x |  |
+| "   " | 17 | x |  |  |  | x |  |
+| "   " | 49 | x |  |  |  | x |  |
 
 
-0916811401
-+ Source 1 - Low flux state. Spectral alert.
-+ Source 3 - High flux state. Spectral alert.
-+ Source 17 - High flux state.
+| OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| 0932200101 | 61 | x |  |  |  | x |  |
+| 0932201001 | 87 | x |  |  |  | x |  |
+| "   " | 177 | x |  |  |  | x |  |
+| 0932201101 | 30 |  | x |  |  |  |  |
+| "   " | 156 | x |  |  |  |  |  |
+| "   " | 241 | x |  |  |  | x |  |
+| "   " | 242 | x |  |  |  | x |  |
+| 0934200101 | 30 |  |  | x |  |  |  |
+| 0934200401 | 3 | x |  |  |  | x |  |
+| 0934200501 | 18 | x |  |  |  | x |  |
+| "   " | 19 | x |  |  |  | x |  |
+| "   " | 23 | x |  |  |  | x |  |
+| "   " | 71 | x |  |  |  | x |  |
+| 0934200701 | 3 | x |  |  |  |  |  |
+| 0934200801 | 5 | x |  |  |  |  |  |
 
 
-0916811501
-+ Source 1 - Low flux state. Spectral alert.
-+ Source 2 - High flux state. Spectral alert.
+| OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
+| :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| 0934200801 | 11 |  |  |  | x | x |  |
+| 0934201001 | 2 | x |  |  |  | x |  |
+| "   " | 19 | x |  |  |  | x |  |
+| 0934210201 | 9 |  | x |  |  | x |  |
+| 0934210301 | 6 |  | x |  |  | x |  |
+| 0934210501 | 25 | x |  |  |  | x |  |
 
-
-0916811901
-+ Source 1 - Low flux state.
-
-
-0932190501
-+ Source 25 - High flux state. Spectral alert.
-
-
-0932190601
-+ Source 2 - Low flux state. Spectral alert.
-
-
-0932190801
-+ Source 1 - High flux state. Spectral alert.
-
-
-0932190901
-+ Source 1 - Low flux state. Spectral alert.
-
-
-0932191001
-+ Source 43 - First detection. Spectral alert.
-
-
-0932191101
-+ Source 1 - Low flux state.
-
-
-0932200101
-+ Source 1 - First detection.
-+ Source 17 - First detection. Spectral alert.
-+ Source 49 - First detection. Spectral alert.
-+ Source 61 - First detection. Spectral alert.
-
-
-0932201001
-+ Source 87 - First detection. Spectral alert.
-+ Source 177 - First detection. Spectral alert.
-
-
-0932201101
-+ Source 30 - High flux state.
-+ Source 156 - First detection.
-+ Source 241 - First detection. Spectral alert.
-+ Source 242 - First detection. Spectral alert.
-
-
-0934200101
-+ Source 30 - Low flux state.
-
-
-0934200401
-+ Source 3 - First detection. Spectral alert.
-
-
-0934200501
-+ Source 18 - First detection. Spectral alert.
-+ Source 19 - First detection. Spectral alert.
-+ Source 23 - First detection. Spectral alert.
-+ Source 71 - First detection. Spectral alert.
-
-
-0934200701
-+ Source 3 - First detection.
-
-
-0934200801
-+ Source 5 - First detection.
-+ Source 11 - Past variability. Spectral alert.
-
-
-0934201001
-+ Source 2 - First detection. Spectral alert.
-+ Source 19 - First detection. Spectral alert.
-
-
-0934210201
-+ Source 9 - High flux state. Spectral alert.
-
-
-0934210301
-+ Source 6 - High flux state. Spectral alert.
-
-
-0934210501
-+ Source 25 - First detection. Spectral alert.
