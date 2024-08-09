@@ -10,7 +10,7 @@ Total Alerts: 141
 
 Real alerts (Total alerts): 84 (141)
 
-Unique sources (Real alerts):
+Unique sources (Real alerts):   (84)
 
 
 ### Alert classification ###
