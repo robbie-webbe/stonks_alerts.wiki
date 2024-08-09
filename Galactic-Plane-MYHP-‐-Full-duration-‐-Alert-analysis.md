@@ -2,29 +2,29 @@
 
 Herein we present an analysis of those alerts received from all observations obtained as part of the MYHP focussing on the Galactic Plane. This page lists the alerts and basic information on the alert type and location. If there are multiple alerts associated with a single source this is also noted.
 
-We also provide a judgement as to whether the alert is likely to be associated with a real source, or could be affected by an artefact in the image. Given the nature of the fields being observed, in the Galactic Plane, they are very prone to suffering from artefacts caused by very bright and crowded fields.
+We also provide a judgement as to whether the alert is likely to be associated with a real source, for those which are classed as "Fist Detection", or could be affected by an artefact in the image. Given the nature of the fields being observed, in the Galactic Plane, they are very prone to suffering from artefacts caused by very bright and crowded fields.
 
 
 
-Total Alerts : 141
+Total Alerts: 141
 
-Real alerts (Total alerts) :   (141)
+Real alerts (Total alerts):   (141)
 
-Unique sources (Real alerts) :
+Unique sources (Real alerts):
 
 
 ### Alert classification ###
 
 
-Real first detection alerts (Total first detection alerts) :  (88)
+Real first detection alerts (Total first detection alerts):  (88)
 
-Real high state alerts (Total high state alerts) :   (29)
+High state alerts (Total high state alerts): 29
 
-Real low state alerts (Total low state alerts) :   (15)
+Low state alerts (Total low state alerts): 15
 
-Real past variability alerts (Total past variability alerts) :  (9)
+Past variability alerts: 9
 
-Real alerts with additional spectral alert (Total spectral alerts) :   (116)
+Real alerts with additional spectral alert (Total spectral alerts):   (116)
 
 
 ### Alert Listing ###
