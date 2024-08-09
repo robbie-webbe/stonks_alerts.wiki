@@ -8,7 +8,7 @@ We also provide a judgement as to whether the alert is likely to be associated w
 
 Total Alerts: 141
 
-Real alerts (Total alerts):   (141)
+Real alerts (Total alerts): 84 (141)
 
 Unique sources (Real alerts):
 
@@ -16,7 +16,7 @@ Unique sources (Real alerts):
 ### Alert classification ###
 
 
-Real first detection alerts (Total first detection alerts):  (88)
+Real first detection alerts (Total first detection alerts): 31 (88)
 
 High state alerts (Total high state alerts): 29
 
@@ -24,7 +24,7 @@ Low state alerts (Total low state alerts): 15
 
 Past variability alerts: 9
 
-Real alerts with additional spectral alert (Total spectral alerts):   (116)
+Real alerts with additional spectral alert (Total spectral alerts): 59 (116)
 
 
 ### Alert Listing ###
