@@ -2,7 +2,7 @@
 
 Herein we present an analysis of those alerts received from all observations obtained as part of the MYHP focussing on the Galactic Plane. This page lists the alerts and basic information on the alert type and location. If there are multiple alerts associated with a single source this is also noted.
 
-We also provide a judgement as to whether the alert is likely to be associated with a real source, for those which are classed as "Fist Detection", or could be affected by an artefact in the image. Given the nature of the fields being observed, in the Galactic Plane, they are very prone to suffering from artefacts caused by very bright and crowded fields.
+We also provide a judgement as to whether the alert is likely to be associated with a real source, for those which are classed as "First Detection", or could be affected by an artefact in the image. Given the nature of the fields being observed, in the Galactic Plane, they are very prone to suffering from artefacts caused by very bright and crowded fields.
 
 
 
