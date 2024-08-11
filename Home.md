@@ -4,5 +4,5 @@ This git is dedicated to the analysis of the STONKS (Search for Transient Object
 
 There are (or will be by completion) three primary projects:
 + An initial analysis of the alerts from observations obtained between 01/07/2023 and 30/06/2024 as part of the Ponti et al. Galactic Plane survey. See [[Galactic Plane MYHP 12 month alert investigation|Galactic Plane MYHP 12 month alert investigation]].
-+ A full analysis of all alerts from the Ponti et al. Galactic Plane survey. See [[Galactic Plane MYHP 12 month alert investigation|Creation of simulated data sets]].
++ A full analysis of all alerts from the Ponti et al. Galactic Plane survey. See [[Galactic Plane MYHP alert analysis|Galactic Plane MYHP ‐ Full duration ‐ Alert analysis]].
 + A full analysis of all alerts from the Pierr et al. X-EDFF survey.
