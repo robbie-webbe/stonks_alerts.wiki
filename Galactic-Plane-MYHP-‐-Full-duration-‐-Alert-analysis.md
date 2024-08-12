@@ -8,6 +8,8 @@ We also provide a judgement as to whether the alert is likely to be associated w
 For a breakdown and listing of the observations involved which do not include alerts see [[Galactic Plane MYHP Obs|Galactic Plane MYHP ‐ Full duration ‐ Observation analysis]].
 
 
+### Alert Population ###
+
 Total Alerts: 141
 
 Real alerts (Total alerts): 84 (141)
