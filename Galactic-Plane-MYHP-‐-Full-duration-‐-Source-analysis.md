@@ -215,15 +215,15 @@ Alerts
 
 
 
-### Source  -  ###
+### Source 19 - 4XMM J172600.8-341423 ###
 Location
-+ RA/DEC: 
++ RA/DEC: 261.5, -34.24
 
-First detection
+Past variability
 Spectral alert
 
 Alerts
-+ Observation  Source 
++ Observation 0886040401 Source 68
 
 
 
