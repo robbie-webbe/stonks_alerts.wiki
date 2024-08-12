@@ -5,6 +5,8 @@ Herein we present an analysis of those alerts received from all observations obt
 We also provide a judgement as to whether the alert is likely to be associated with a real source, for those which are classed as "First Detection", or could be affected by an artefact in the image. Given the nature of the fields being observed, in the Galactic Plane, they are very prone to suffering from artefacts caused by very bright and crowded fields.
 
 
+For a breakdown and listing of the observations involved which do not include alerts see [[Home|Home]].
+
 
 Total Alerts: 141
 
@@ -211,3 +213,4 @@ Real alerts with additional spectral alert (Total spectral alerts): 59 (116)
 | 0934210301 | 6 |  | x |  |  | x |  |
 | 0934210501 | 25 | x |  |  |  | x | x |
 
+Return to [[Home|Home]]
