@@ -7,7 +7,7 @@ This page lists those unique sources which created STONKS alerts. As the STONKS 
 Location
 + RA/DEC: 264.62, -29.48
 
-First detection
+First detection \
 Spectral alert
 
 Alerts
