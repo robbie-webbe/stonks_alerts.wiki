@@ -18,7 +18,6 @@ Alerts
 + Observation 0886010101 Source 12
 \
 \
-\
 
 
 
