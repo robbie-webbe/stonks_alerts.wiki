@@ -5,7 +5,7 @@ Herein we present an analysis of those alerts received from all observations obt
 We also provide a judgement as to whether the alert is likely to be associated with a real source, for those which are classed as "First Detection", or could be affected by an artefact in the image. Given the nature of the fields being observed, in the Galactic Plane, they are very prone to suffering from artefacts caused by very bright and crowded fields.
 
 
-For a breakdown and listing of the observations involved which do not include alerts see [[Galactic Plane MYHP Obs|Galactic Plane MYHP ‐ Observation analysis ‐ Full duration ]].
+For a breakdown and listing of the observations involved which do not include alerts see [[Galactic Plane MYHP Obs|Galactic Plane MYHP ‐ Observations ‐ Full duration ]].
 
 
 ### Alert Population ###
