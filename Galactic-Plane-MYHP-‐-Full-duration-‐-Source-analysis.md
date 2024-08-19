@@ -485,9 +485,8 @@ Spectral alert
 
 Alerts
 + Observation 0886071001 Source 9
-\
-\
-\
+
+
 
 
 
@@ -503,9 +502,8 @@ Spectral alert
 
 Alerts
 + Observation 0886080201 Source 8
-\
-\
-\
+
+
 
 
 
@@ -522,9 +520,8 @@ Spectral alert
 
 Alerts
 + Observation 0886080201 Source 12
-\
-\
-\
+
+
 
 
 
@@ -540,9 +537,8 @@ Spectral alert
 
 Alerts
 + Observation 0886080501 Source 2
-\
-\
-\
+
+
 
 
 
@@ -558,9 +554,8 @@ Low flux state
 
 Alerts
 + Observation 0886080501 Source 12
-\
-\
-\
+
+
 
 
 
@@ -584,9 +579,8 @@ Spectral alert
 
 Alerts
 + Observation 0886080701 Source 53
-\
-\
-\
+
+
 
 
 
@@ -603,9 +597,8 @@ Spectral alert
 
 Alerts
 + Observation 0886081001 Source 7
-\
-\
-\
+
+
 
 
 
@@ -626,9 +619,8 @@ Past variability
 
 Alerts
 + Observation 0886081201 Source 49
-\
-\
-\
+
+
 
 
 
@@ -648,9 +640,8 @@ Spectral alert
 
 Alerts
 + Observation 0886081201 Source 60
-\
-\
-\
+
+
 
 
 
@@ -665,9 +656,8 @@ High flux state
 
 Alerts
 + Observation 0886081301 Source 33
-\
-\
-\
+
+
 
 
 
@@ -685,9 +675,8 @@ Spectral alert
 
 Alerts
 + Observation 0886090501 Source 109
-\
-\
-\
+
+
 
 
 
@@ -705,9 +694,8 @@ Spectral alert
 Alerts
 + Observation 0886090501 Source 141
 + ??? Observation 0886101301 Source 179 ???
-\
-\
-\
+
+
 
 
 
@@ -725,9 +713,8 @@ Spectral alert
 
 Alerts
 + Observation 0886090501 Source 166
-\
-\
-\
+
+
 
 
 
@@ -743,9 +730,8 @@ High flux state
 
 Alerts
 + Observation 0886090801 Source 1
-\
-\
-\
+
+
 
 
 
@@ -762,9 +748,8 @@ Spectral alert
 
 Alerts
 + Observation 0886090801 Source 22
-\
-\
-\
+
+
 
 
 
@@ -791,9 +776,8 @@ Spectral alert
 
 Alerts
 + Observation 0886091201 Source 217
-\
-\
-\
+
+
 
 
 
@@ -811,9 +795,8 @@ Spectral alert
 
 Alerts
 + Observation 0886100201 Source 79
-\
-\
-\
+
+
 
 
 
@@ -832,9 +815,8 @@ Spectral alert
 
 Alerts
 + Observation 0886100801 Source 263
-\
-\
-\
+
+
 
 
 
@@ -852,9 +834,8 @@ High flux state
 
 Alerts
 + Observation 0886101301 Source 179
-\
-\
-\
+
+
 
 
 
@@ -883,9 +864,8 @@ Spectral alert
 
 Alerts
 + Observation 0886110301 Source 51
-\
-\
-\
+
+
 
 
 
@@ -901,9 +881,8 @@ Low flux state
 
 Alerts
 + Observation 0886110501 Source 19
-\
-\
-\
+
+
 
 
 
@@ -921,9 +900,8 @@ Spectral alert
 
 Alerts
 + Observation 0886110901 Source 33
-\
-\
-\
+
+
 
 
 
@@ -941,9 +919,8 @@ Spectral alert
 
 Alerts
 + Observation 0886121001 Source 3
-\
-\
-\
+
+
 
 
 
@@ -959,9 +936,8 @@ Spectral alert
 
 Alerts
 + Observation 0886121101 Source 2
-\
-\
-\
+
+
 
 
 
@@ -980,9 +956,8 @@ First detection
 
 Alerts
 + Observation 0886121101 Source 52
-\
-\
-\
+
+
 
 
 
@@ -998,9 +973,8 @@ Spectral alert
 
 Alerts
 + Observation 0886121201 Source 4
-\
-\
-\
+
+
 
 
 
@@ -1017,9 +991,8 @@ Spectral alert
 
 Alerts
 + Observation 0916791201 Source 1
-\
-\
-\
+
+
 
 
 
@@ -1046,9 +1019,8 @@ Spectral alert
 
 Alerts
 + Observation 0916791301 Source 10
-\
-\
-\
+
+
 
 
 
@@ -1064,9 +1036,8 @@ Spectral alert
 
 Alerts
 + Observation 0916800401 Source 13
-\
-\
-\
+
+
 
 
 
@@ -1083,9 +1054,8 @@ First detection
 
 Alerts
 + Observation 0916800801 Source 3
-\
-\
-\
+
+
 
 
 
@@ -1107,9 +1077,8 @@ Spectral alert
 
 Alerts
 + Observation 0916810901 Source 36
-\
-\
-\
+
+
 
 
 
@@ -1127,9 +1096,8 @@ Alerts
 + Observation 0916811401 Source 1
 + Observation 0916811501 Source 1
 + Observation 0916811901 Source 1 (No spectral alert)
-\
-\
-\
+
+
 
 
 
@@ -1145,9 +1113,8 @@ Spectral alert
 
 Alerts
 + Observation 0916811401 Source 3
-\
-\
-\
+
+
 
 
 
@@ -1163,9 +1130,8 @@ High flux state
 
 Alerts
 + Observation 0916811401 Source 17
-\
-\
-\
+
+
 
 
 
@@ -1181,9 +1147,8 @@ Spectral alert
 
 Alerts
 + Observation 0916811501 Source 2
-\
-\
-\
+
+
 
 
 
@@ -1200,9 +1165,8 @@ Spectral alert
 
 Alerts
 + Observation 0932190501 Source 25
-\
-\
-\
+
+
 
 
 
@@ -1220,9 +1184,8 @@ Spectral alert
 Alerts
 + Observation 0932190601 Source 2
 + Observation 0932190901 Source 1
-\
-\
-\
+
+
 
 
 
@@ -1238,9 +1201,8 @@ Spectral alert
 
 Alerts
 + Observation 0932190801 Source 1
-\
-\
-\
+
+
 
 
 
@@ -1257,9 +1219,8 @@ Low flux state
 
 Alerts
 + Observation 0932191101 Source 1
-\
-\
-\
+
+
 
 
 
@@ -1274,9 +1235,8 @@ First detection
 
 Alerts
 + Observation 0932200101 Source 1
-\
-\
-\
+
+
 
 
 
@@ -1292,9 +1252,8 @@ Spectral alert
 
 Alerts
 + Observation 0932200101 Source 17
-\
-\
-\
+
+
 
 
 
@@ -1309,9 +1268,8 @@ High flux state
 
 Alerts
 + Observation 0932201101 Source 30
-\
-\
-\
+
+
 
 
 
@@ -1326,9 +1284,8 @@ First detection
 
 Alerts
 + Observation 0932201101 Source 156
-\
-\
-\
+
+
 
 
 
@@ -1344,9 +1301,8 @@ Low flux state
 
 Alerts
 + Observation 0934200101 Source 30
-\
-\
-\
+
+
 
 
 
@@ -1361,9 +1317,8 @@ First detection
 
 Alerts
 + Observation 0934200701 Source 3
-\
-\
-\
+
+
 
 
 
@@ -1381,9 +1336,8 @@ First detection
 
 Alerts
 + Observation 0934200801 Source 5
-\
-\
-\
+
+
 
 
 
@@ -1400,9 +1354,8 @@ Spectral alert
 
 Alerts
 + Observation 0934200801 Source 11
-\
-\
-\
+
+
 
 
 
@@ -1419,9 +1372,8 @@ Spectral alert
 
 Alerts
 + Observation 0934201001 Source 2
-\
-\
-\
+
+
 
 
 
@@ -1439,9 +1391,8 @@ Spectral alert
 
 Alerts
 + Observation 0934210201 Source 9
-\
-\
-\
+
+
 
 
 
