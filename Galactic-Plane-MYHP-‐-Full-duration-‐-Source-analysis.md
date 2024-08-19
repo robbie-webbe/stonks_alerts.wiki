@@ -47,7 +47,7 @@ Location
 Not in SIMBAD \
 No Gaia sources within 5"
 
-First detection \
+First detection
 
 Alerts
 + Observation 0886010401 Source 4
