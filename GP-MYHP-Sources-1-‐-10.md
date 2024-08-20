@@ -5,8 +5,8 @@ For basic details of alert sources 11 - 76 see [[Galactic Plane MYHP Alert Sourc
 
 ## Source 1 - 4XMM J173828.0-292842 ##
 
-RA/DEC: 264.62, -29.48 (0.72") \
-SIMBAD Unknown (2MASS J17382849-2928445) \ 
+RA/DEC: 264.62, -29.48 (0.72")  
+SIMBAD Unknown (2MASS J17382849-2928445)  
 Nearest Gaia - 4060035990845733888 M_G 20.28, 3.675"
 
 XMM observations with source in FoV:
