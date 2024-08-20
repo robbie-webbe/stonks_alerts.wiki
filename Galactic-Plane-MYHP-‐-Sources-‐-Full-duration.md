@@ -146,9 +146,7 @@ Location
 + RA/DEC: 263.54, -32.5 (0.55")
 
 Not in SIMBAD \
-Gaia (within 5")
-+ 4055196112440321664 M_G 16.07, 3.026"
-+ 4055196112434024704 M_G 19.52, 4.060"
+No Gaia sources within 5".
 
 First detection
 
