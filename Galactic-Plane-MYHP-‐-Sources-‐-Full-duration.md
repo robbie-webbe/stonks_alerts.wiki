@@ -820,7 +820,7 @@ Alerts
 
 
 
-### [[Source 45 - No 4XMM name|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 45 - 4XMM J180043.2-240149|GP MYHP Sources 41 ‐ 50]] ###
 Location
 + RA/DEC: 270.18, -24.03 (0.84")
 
@@ -1289,7 +1289,7 @@ Alerts
 
 
 
-### [[Source 70 - No 4XMM name|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 70 - 4XMM J173057.6-333048|GP MYHP Sources 61 ‐ 70]] ###
 Location
 + RA/DEC: 262.74, -33.51 (0.88")
 
@@ -1341,7 +1341,7 @@ Alerts
 
 
 
-### [[Source 73 - No 4XMM name|GP MYHP Sources 71 ‐ 76]] ###
+### [[Source 73 - 4XMM J173923.9-293301|GP MYHP Sources 71 ‐ 76]] ###
 Location
 + RA/DEC: 264.85, -29.55 (1.07")
 
@@ -1396,7 +1396,7 @@ Alerts
 
 
 
-### [[Source 76 - No 4XMM name|GP MYHP Sources 71 ‐ 76]] ###
+### [[Source 76 - 4XMM J174643.8-292831|GP MYHP Sources 71 ‐ 76]] ###
 Location
 + RA/DEC: 266.68, -29.47 (0.59")
 
