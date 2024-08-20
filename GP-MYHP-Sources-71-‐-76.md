@@ -5,27 +5,61 @@ For basic details of alert sources 1 - 70 see [[Galactic Plane MYHP Alert Source
 
 ## Source 71 - ?4XMM J174223.3-311610? ##
 
-RA/DEC: 264.62, -29.48 (0.72") \
-SIMBAD Unknown (2MASS J17382849-2928445) \ 
-Nearest Gaia - 4060035990845733888 M_G 20.28, 3.675"
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
 
 XMM observations with source in FoV:
-+ 0304220301
-+ 0886010101 - Alert. First detection. Spectral.
++ 
 
 
 
 ## Source 72 - ?4XMM J173941.1-292939? ##
 
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
+
 
 ## Source 73 - 4XMM J173923.9-293301 ##
+
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
 
 
 ## Source 74 - No 4XMM name ##
 
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
+
 
 ## Source 75 - No XMM name ##
 
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
+
 
 ## Source 76 - 4XMM J174643.8-292831 ##
+
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
 
