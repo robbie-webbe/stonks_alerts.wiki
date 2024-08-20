@@ -1,6 +1,6 @@
 This page lists summary details of the STONKS alert sources 11 - 20 from the Galactic Plane MYHP. Here we outline a more detailed assessment of each source, including likely classification, and link to individual source pages if they are of significant interest.
 
-For basic details of other alert sources see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
+For basic details of alert sources 1 - 10 and 21 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
 ## Source 11 - 4XMM J173558.1-330116 ##
