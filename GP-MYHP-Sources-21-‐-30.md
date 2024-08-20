@@ -4,40 +4,99 @@ For basic details of alert sources 1 - 20 and 31 - 76 see [[Galactic Plane MYHP 
 
 ## Source 21 - 4XMM J172558.5-353231 ##
 
-RA/DEC: 264.62, -29.48 (0.72") \
-SIMBAD Unknown (2MASS J17382849-2928445) \ 
-Nearest Gaia - 4060035990845733888 M_G 20.28, 3.675"
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
 
 XMM observations with source in FoV:
-+ 0304220301
-+ 0886010101 - Alert. First detection. Spectral.
-
++ 
 
 
 ## Source 22 - 4XMM J172107.8-355012 ##
 
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
+
 
 ## Source 23 - 4XMM J172447.5-362403 ##
+
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
 
 
 ## Source 24 - 4XMM J172422.1-360805 ##
 
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
+
 
 ## Source 25 - 4XMM J172452.6-361420 ##
+
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
 
 
 ## Source 26 - 4XMM J172111.1-355507 ##
 
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
+
 
 ## Source 27 - 4XMM J172236.2-361514 ##
+
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
 
 
 ## Source 28 - 4XMM J171932.1-360939 ##
 
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
+
 
 ## Source 29 - 4XMM J171940.2-360728 ##
+
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
+
+XMM observations with source in FoV:
++ 
 
 
 ## Source 30 - 4XMM J172406.7-372757 ##
 
+RA/DEC: \
+SIMBAD  \
+No Gaia sources within 5"
 
+XMM observations with source in FoV:
++ 
