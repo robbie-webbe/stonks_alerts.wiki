@@ -3,7 +3,7 @@ This page lists summary details of the STONKS alert sources 11 - 20 from the Gal
 For basic details of other alert sources see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 1 - 4XMM J173828.0-292842 ##
+## Source 11 - 4XMM J173558.1-330116 ##
 
 RA/DEC: 264.62, -29.48 (0.72") \
 SIMBAD Unknown (2MASS J17382849-2928445) \ 
@@ -15,30 +15,30 @@ XMM observations with source in FoV:
 
 
 
-## Source 2 - 4XMM J174525.0-304750 ##
+## Source 12 - 4XMM J172553.8-341654 ##
 
 
-## Source 3 - 4XMM J174555.4-304240 ##
+## Source 13 - 4XMM J172601.2-341621 ##
 
 
-## Source 4 - 4XMM J174623.4-303758 ##
+## Source 14 - 4XMM J172442.0-341936 ##
 
 
-## Source 5 - 4XMM J174405.0-303952 ##
+## Source 15 - 4XMM J172441.7-341127 ##
 
 
-## Source 6 - 4XMM J173841.4-301458 ##
+## Source 16 - 4XMM J172553.2-341731 ##
 
 
-## Source 7 - 4XMM J173959.5-303847 ##
+## Source 17 - 4XMM J172610.4-341459 ##
 
 
-## Source 8 - 4XMM J173947.4-310152 ##
+## Source 18 - 4XMM J172555.9-341233 ##
 
 
-## Source 9 - 4XMM J173409.6-322946 ##
+## Source 19 - 4XMM J172600.8-341423 ##
 
 
-## Source 10 - 4XMM J173406.1-322857 ##
+## Source 20 - 4XMM J172815.9-350230 ##
 
 
