@@ -7,6 +7,8 @@ We also provide a judgement as to whether the alert is likely to be associated w
 
 For a breakdown and listing of the observations involved which do not include alerts see [[Galactic Plane MYHP Obs|Galactic Plane MYHP ‐ Observations ‐ Full duration ]].
 
+For a listing of the basic details on these alerts see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
+
 
 ### Alert Population ###
 
