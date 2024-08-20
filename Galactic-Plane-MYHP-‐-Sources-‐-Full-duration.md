@@ -3,7 +3,7 @@ This page lists those unique sources which created STONKS alerts as listed on [[
 
 ## Unique Sources ##
 
-### Source 1 - 4XMM J173828.0-292842 ###
+### Source 1 - 4XMM J173828.0-292842[[Galactic Plane MYHP alerts|Galactic Plane MYHP ‐ Alerts ‐ Full duration]] ###
 Location
 + RA/DEC: 264.62, -29.48 (0.72")
 
