@@ -176,19 +176,10 @@ Alerts
 Location
 + RA/DEC: 263.99, -33.02 (1.38")
 
-Not in SIMBAD \
-Gaia (within 6.90")
-+ 4054543483562961792 M_G 19.54, 2.874"
-+ 4054543483581281792 M_G 20.68, 3.005" 
-+ 4054543483580343552 M_G 17.57, 3.917"
-+ 4054543483580344064 M_G 19.92, 3.986"
-+ 4054543483568028032 M_G 20.39, 5.402
-+ 4054543483562947584 M_G 20.30, 6.161
-+ 4054543483562942720 M_G 18.75, 6.400
-+ 4054543479273066624 M_G 20.46, 6.448
-+ 4054543483562970112 M_G 19.69, 6.816
+Not in SIMBAD  
+Nearest Gaia - 4054543483562961792 M_G 19.54, 2.874"
 
-First detection \
+First detection  
 Spectral alert
 
 Alerts
@@ -235,10 +226,8 @@ Alerts
 Location
 + RA/DEC: 261.18, -34.33 (0.45")
 
-SIMBAD Unknown (2MASS J17244188-3419364) \
-Gaia (within 5")
-+ 5976038248942325376 M_G 20.38, 2.938"
-+ 5976038248936881664 M_G 18.56, 4.615"
+SIMBAD Unknown (2MASS J17244188-3419364)  
+Nearest Gaia - 5976038248942325376 M_G 20.38, 2.938"
 
 High flux state
 
@@ -254,10 +243,7 @@ Location
 + RA/DEC: 261.17, -34.19 (0.95")
 
 SIMBAD Star (2MASS J17244173-3411299) \
-No Gaia sources within 5"
-Gaia (within 5")
-+ 5976051275573217408 M_G 20.36, 2.897"
-+ 5976051271285732352 M_G 19.57, 4.345"
+Nearest Gaia - 5976051275573217408 M_G 20.36, 2.897"
 
 Past variability
 
@@ -356,7 +342,7 @@ Alerts
 Location
 + RA/DEC: 261.49, -35.54 (1.36")
 
-SIMBAD CompactObject (SV* HV 7898) \
+SIMBAD CompactObject (SV* HV 7898)  
 No Gaia sources within 6.8"
 
 Past variability/Low flux state
@@ -373,7 +359,7 @@ Alerts
 Location
 + RA/DEC: 260.28, -35.84 (1.26")
 
-SIMBAD Star (2MASS J17210777-3550123) \
+SIMBAD Star (2MASS J17210777-3550123)  
 No Gaia sources within 6.30"
 
 High flux state
@@ -389,9 +375,8 @@ Alerts
 Location
 + RA/DEC: 261.2, -36.4 (0.57")
 
-Not in SIMBAD \
-Gaia (within 5")
-+ 5974543943916765440 M_G 16.14, 3.140"
+Not in SIMBAD  
+Nearest Gaia - 5974543943916765440 M_G 16.14, 3.140"
 
 High flux state \
 Spectral alert
@@ -407,12 +392,10 @@ Alerts
 Location
 + RA/DEC: 261.09, -36.14 (0.75")
 
-SIMBAD Unknown (GPSR5 351.527-0.134) \
-No Gaia sources within 5"
-Gaia (within 5")
-+ 5975301099406768640 M_G 20.99, 4.610"
+SIMBAD Unknown (GPSR5 351.527-0.134)  
+Nearest Gaia - 5975301099406768640 M_G 20.99, 4.610"
 
-High flux state \
+High flux state  
 Spectral alert
 
 Alerts
@@ -426,10 +409,8 @@ Alerts
 Location
 + RA/DEC: 261.22, -36.24 (1.41")
 
-Not in SIMBAD \
-Gaia (within 7.05")
-+ 5974547521623959168 M_G 17.89, 2.612"
-+ 5974547521627967232 M_G 13.65, 4.285"
+Not in SIMBAD  
+Nearest Gaia - 5974547521623959168 M_G 17.89, 2.612"
 
 Low flux state \
 Spectral alert
@@ -445,9 +426,8 @@ Alerts
 Location
 + RA/DEC: 260.3, -35.92 (0.66")
 
-SIMBAD Star (2MASS J17211117-3555083) \
-Gaia (within 5")
-+ 5975273744768346496 M_G 19.86, 4.393"
+SIMBAD Star (2MASS J17211117-3555083)  
+Nearest Gaia - 5975273744768346496 M_G 19.86, 4.393"
 
 High flux state \
 Spectral alert
@@ -464,10 +444,8 @@ Alerts
 Location
 + RA/DEC: 260.65, -36.25 (0.66")
 
-Not in SIMBAD \
-Gaia (within 5")
-+ 5975215333211371264 M_G 18.96, 2.639"
-+ 5975215230123604096 M_G 18.10, 4.242"
+Not in SIMBAD  
+Nearest Gaia - 5975215333211371264 M_G 18.96, 2.639"
 
 High flux state \
 Spectral alert
@@ -501,8 +479,7 @@ Location
 + RA/DEC: 259.92, -36.13 (0.67")
 
 Not in SIMBAD \
-Gaia (within 5")
-+ 5975275428385728768 M_G 18.97, 3.394"
+Nearest Gaia - 5975275428385728768 M_G 18.97, 3.394"
 
 High flux state \
 Spectral alert
@@ -518,7 +495,7 @@ Alerts
 Location
 + RA/DEC: 261.03, -37.47 (0.37")
 
-SIMBAD Unknown (SCR J1724-3727) \
+SIMBAD Unknown (SCR J1724-3727)  
 No Gaia sources within 5"
 
 Low flux state \
@@ -535,9 +512,8 @@ Alerts
 Location
 + RA/DEC: 260.91, -37.58 (1.06")
 
-SIMBAD Star (2MASS J17233751-3734419) \
-Gaia (within 5.30")
-+ 5974320678630262528 M_G 19.64, 0.683"
+SIMBAD Star (2MASS J17233751-3734419)  
+Nearest Gaia - 5974320678630262528 M_G 19.64, 0.683"
 
 Low flux state
 
@@ -553,15 +529,7 @@ Location
 + RA/DEC: 267.42, -28.28 (1.89")
 
 Not in SIMBAD \
-Gaia (within 9.45")
-+ 4057615068077652480 M_G 15.88, 4.196"
-+ 4057615072382539136 M_G 20.70, 5.733"
-+ 4057614866224107904 M_G 20.65, 6.045"
-+ 4057614866222980096 M_G 20.48, 6.523"
-+ 4057614866234224256 M_G 19.23, 6.539"
-+ 4057615068082052736 M_G 18.20, 7.444"
-+ 4057615038014814848 M_G 18.02, 7.738"
-+ 4057614866228462464 M_G 18.75, 8.751"
+Nearest Gaia - 4057615068077652480 M_G 15.88, 4.196"
 
 Past variability \
 Spectral alert
@@ -577,9 +545,8 @@ Alerts
 Location
 + RA/DEC: 268.67, -27.33 (0.84")
 
-Not in SIMBAD \
-Gaia (within 5")
-+ 4063606173839878528 M_G 21.07, 4.211"
+Not in SIMBAD  
+Nearest Gaia - 4063606173839878528 M_G 21.07, 4.211"
 
 Low flux state \
 Spectral alert
@@ -596,13 +563,7 @@ Location
 + RA/DEC: 268.7, -26.42 (2.24")
 
 Not in SIMBAD \
-Gaia (within 11.20")
-+ 4063904412041994624 M_G 18.62, 1.302"
-+ 4063904515116622592 M_G 17.79, 5.065"
-+ 4063904416325760512 M_G 19.12, 7.770"
-+ 4063904519408881792 M_G 20.25, 8.893"
-+ 4063904416329666560 M_G 20.51, 8.967"
-+ 4063904519404971008 M_G 19.59, 10.107"
+Nearest Gaia - 4063904412041994624 M_G 18.62, 1.302"
 
 Past variability
 
@@ -618,11 +579,7 @@ Location
 + RA/DEC: 268.75, -26.35 (1.68")
 
 Not in SIMBAD \
-Gaia (within 8.40")
-+ 4063919633402198912 M_G 20.76, 2.575"
-+ 4063919637694716544 M_G --, 3.213"
-+ 4063919637694708992 M_G 20.91, 5.072"
-+ 4063919637698714496 M_G 16.54, 5.598"
+Nearest Gaia - 4063919633402198912 M_G 20.76, 2.575"
 
 High flux state \
 Spectral alert
@@ -655,9 +612,7 @@ Location
 + RA/DEC: 269.96, -23.94 (1.64")
 
 Not in SIMBAD \
-Gaia (within 8.2")
-+ 4069084696639748992 M_G 20.30, 6.628"
-+ 4069084692342890112 M_G 18.54, 8.042"
+Nearest Gaia - 4069084696639748992 M_G 20.30, 6.628"
 
 First detection \
 Spectral alert
@@ -674,15 +629,13 @@ Location
 + RA/DEC: 270.19, -24.02 (1.54")
 
 Not in SIMBAD \
-Gaia (within 7.7")
-+ 4069056830905984640 M_G 17.25, 4.648"
+Nearest Gaia - 4069056830905984640 M_G 17.25, 4.648"
 
 First detection \
 Spectral alert
 
 Alerts
 + Observation 0886090501 Source 141
-+ ??? Observation 0886101301 Source 179 ???
 
 
 
@@ -692,10 +645,8 @@ Alerts
 Location
 + RA/DEC: 270.14, -24.04 (2.13")
 
-SIMBAD Star (AGAL G005.911-00.387) \
-Gaia (within 10.65")
-+ 4069056586083083776 M_G 18.16, 4.391"
-+ 4069056551723344768 M_G 20.60, 9.488"
+SIMBAD Star (AGAL G005.911-00.387)  
+Nearest Gaia - 4069056586083083776 M_G 18.16, 4.391"
 
 First detection \
 Spectral alert
@@ -711,9 +662,8 @@ Alerts
 Location
 + RA/DEC: 268.37, -24.77 (0.05")
 
-SIMBAD Star (HD 162718) \
-Gaia (within 5")
-+ 4067633306940250880 M_G 18.78, 4.147"
+SIMBAD Star (HD 162718)  
+Nearest Gaia - 4067633306940250880 M_G 18.78, 4.147"
 
 High flux state
 
@@ -729,8 +679,7 @@ Location
 + RA/DEC: 268.54, -24.64 (1.18")
 
 Not in SIMBAD \
-Gaia (within 5.9")
-+ 4067641690751837824 M_G 20.73, 4.645"
+Nearest Gaia - 4067641690751837824 M_G 20.73, 4.645"
 
 First detection \
 Spectral alert
@@ -747,18 +696,7 @@ Location
 + RA/DEC: 270.01, -25.0 (3.75")
 
 Not in SIMBAD \
-Gaia (within 18.75")
-+ 4064471936145342720 M_G 19.24, 3.983"
-+ 4064471931828654976 M_G 18.21, 4.349"
-+ 4064471931837757056 M_G 20.69, 5.581"
-+ 4064471936149395968 M_G 20.57, 6.098"
-+ 4064471936149390848 M_G 20.45, 7.303"
-+ 4064471936149399680 M_G 20.50, 7.374"
-+ 4064471936149407104 M_G 20.43, 7.632"
-+ 4064471936158105472 M_G 18.65, 10.737"
-+ 4064471936149395456 M_G 19.94, 11.350"
-+ 4064471936147435264 M_G 19.97, 11.615"
-+ 10 other
+Nearest Gaia - 4064471936145342720 M_G 19.24, 3.983"
 
 First detection \
 Spectral alert
@@ -775,9 +713,7 @@ Location
 + RA/DEC: 269.21, -25.25 (0.52")
 
 Not in SIMBAD \
-Gaia (within 5")
-+ 4067361349606347776 M_G 20.42, 4.181"
-+ 4067361349622040832 M_G 13.77, 4.640"
+Nearest Gaia - 4067361349606347776 M_G 20.42, 4.181"
 
 First detection \
 Spectral alert
@@ -794,10 +730,7 @@ Location
 + RA/DEC: 270.11, -24.71 (1.20")
 
 Not in SIMBAD \
-Gaia (within 6")
-+ 4065995373911549056 M_G 19.45, 2.432"
-+ 4065995378222732544 M_G 20.72, 4.665"
-+ 4065995373905803392 M_G 18.27, 4.855"
+Nearest Gaia - 4065995373911549056 M_G 19.45, 2.432"
 
 First detection \
 Spectral alert
@@ -814,10 +747,7 @@ Location
 + RA/DEC: 270.18, -24.03 (0.84")
 
 Not in SIMBAD \
-Gaia (within 5")
-+ 4069056723517706368 M_G 15.49, 1.972"
-+ 4069056727826769280 M_G 17.60, 3.480"
-+ 4069056727811793280 M_G 18.94, 4.020"
+Nearest Gaia - 4069056723517706368 M_G 15.49, 1.972"
 
 High flux state
 
@@ -833,20 +763,7 @@ Location
 + RA/DEC: 269.55, -23.72 (2.76")
 
 Not in SIMBAD \
-Gaia (within 13.8")
-+ 4069293260248505472 M_G 19.08, 2.063"
-+ 4069293260248497664 M_G 19.75, 4.960"
-+ 4069293260254331648 M_G 20.83, 5.300"
-+ 4069293255959019008 M_G 19.73, 6.814"
-+ 4069293260252861312 M_G 20.76, 6.974"
-+ 4069293255959020928 M_G 20.50, 8.327"
-+ 4069293255959020032 M_G 18.42, 8.536"
-+ 4069293260251097088 M_G 20.22, 11.228"
-+ 4069293260248491264 M_G 19.84, 11.362"
-+ 4069293260248502144 M_G 19.85, 11.375"
-+ 4069293260287342080 M_G 19.75, 11.447"
-+ 4069293255959020544 M_G 20.91, 11.448"
-+ 4069293260248516480 M_G 20.51, 12.323"
+Nearest Gaia - 4069293260248505472 M_G 19.08, 2.063"
 
 First detection \
 Spectral alert
@@ -863,8 +780,7 @@ Location
 + RA/DEC: 270.4, -23.7 (1.06")
 
 Not in SIMBAD \
-Gaia (within 5.3")
-+ 4069071433795086592 M_G 15.28, 3.791"
+Nearest Gaia - 4069071433795086592 M_G 15.28, 3.791"
 
 Low flux state
 
@@ -880,9 +796,7 @@ Location
 + RA/DEC: 270.61, -23.43 (1.22")
 
 Not in SIMBAD \
-Gaia (within 6.1")
-+ 4069175848735622784 M_G 19.14, 2.979"
-+ 4069175848735622272 M_G 20.02, 5.104"
+Nearest Gaia - 4069175848735622784 M_G 19.14, 2.979"
 
 First detection \
 Spectral alert
@@ -899,9 +813,7 @@ Location
 + RA/DEC: 267.9, -27.98 (0.24")
 
 Not in SIMBAD \
-Gaia (within 5")
-+ 4057461690578026496 M_G 20.72, 4.051"
-+ 4057461690566899456 M_G 19.09, 4.120"
+Nearest Gaia - 4057461690578026496 M_G 20.72, 4.051"
 
 High flux state \
 Spectral alert
@@ -935,11 +847,7 @@ Location
 + RA/DEC: 266.55, -27.67 (2.26")
 
 Not in SIMBAD \
-Gaia (within 11.3")
-+ 4060712224830681216 M_G 20.67, 6.970"
-+ 4060712224880837760 M_G 18.77, 8.806"
-+ 4060712224828880896 M_G 19.38, 10.101"
-+ 4060712224866609536 M_G 20.91, 10.561"
+Nearest Gaia - 4060712224830681216 M_G 20.67, 6.970"
 
 First detection
 
@@ -971,9 +879,8 @@ Alerts
 Location
 + RA/DEC: 263.86, -32.93 (0.48")
 
-SIMBAD CompactObject (IGR J17354-3255) \
-Gaia (within 5")
-+ 4054559289057202816 M_G 20.58, 1.470"
+SIMBAD CompactObject (IGR J17354-3255)  
+Nearest Gaia - 4054559289057202816 M_G 20.58, 1.470"
 
 Past variability \
 Spectral alert
@@ -990,18 +897,7 @@ Location
 + RA/DEC: 263.54, -33.48 (6.17")
 
 Not in SIMBAD \
-Gaia (within 30.85")
-+ 4054413363239982848 M_G 19.54, 2.474"
-+ 4054413358939415040 M_G 18.94, 2.908"
-+ 4054413363239968000 M_G 18.31, 3.558"
-+ 4054413363245680000 M_G 20.66, 4.072"
-+ 4054413363239967360 M_G 18.50, 4.592"
-+ 4054413363239999232 M_G 19.78, 5.188"
-+ 4054413363240012032 M_G 18.86, 5.541"
-+ 4054413358946403584 M_G 19.21, 5.663"
-+ 4054413363239967488 M_G 20.22, 5.718"
-+ 4054413363239999104 M_G 20.41, 5.932"
-+ 139 other
+Nearest Gaia - 4054413363239982848 M_G 19.54, 2.474"
 
 First detection \
 Spectral alert
@@ -1035,9 +931,7 @@ Location
 + RA/DEC: 262.81, -33.43 (0.63")
 
 Not in SIMBAD \
-Gaia (within 5")
-+ 4054452155394211456 M_G 18.09, 3.575"
-+ 4054452151081472000 M_G 13.58, 4.719"
+Nearest Gaia - 4054452155394211456 M_G 18.09, 3.575"
 
 First detection
 
@@ -1053,13 +947,7 @@ Location
 + RA/DEC: 262.95, -33.99 (1.55")
 
 Not in SIMBAD \
-Gaia (within 7.75")
-+ 4054372543864600448 M_G 20.61, 1.971"
-+ 4054372543864595456 M_G 19.76, 2.788"
-+ 4054372539567932928 M_G 18.78, 3.822"
-+ 4054372543864612480 M_G 20.20, 6.693"
-+ 4054372543886200832 M_G 20.04, 6.790"
-+ 4054372543893044352 M_G 20.96, 7.605"
+Nearest Gaia - 4054372543864600448 M_G 20.61, 1.971"
 
 First detection \
 Spectral alert
@@ -1075,8 +963,8 @@ Alerts
 Location
 + RA/DEC: 262.63, -34.54 (0.25")
 
-SIMBAD Unknown (V* V1017 Sco) \
-No Gaia sources within 5"
+SIMBAD Unknown (V* V1017 Sco)  
+Nearest Gaia - 5975889887888213248 M_G 7.60, 0.169"
 
 Low flux state \
 Spectral alert
@@ -1112,8 +1000,7 @@ Location
 + RA/DEC: 262.79, -34.68 (2.06")
 
 Not in SIMBAD \
-Gaia (within 10.3")
-+ 5975134867009402112 M_G 16.23, 8.993"
+Nearest Gaia - 5975134867009402112 M_G 16.23, 8.993"
 
 High flux state
 
@@ -1128,7 +1015,7 @@ Alerts
 Location
 + RA/DEC: 262.54, -34.61 (0.28")
 
-SIMBAD Unknown (SWIFT J1729.9-3437) \
+SIMBAD Unknown (SWIFT J1729.9-3437)  
 No Gaia sources within 5"
 
 High flux state \
@@ -1146,8 +1033,7 @@ Location
 + RA/DEC: 267.47, -27.09 (1.22")
 
 Not in SIMBAD \
-Gaia (within 6.1")
-+ 4063757077480670592 M_G 20.68, 4.365"
+Nearest Gaia - 4063757077480670592 M_G 20.68, 4.365"
 
 High flux state \
 Spectral alert
@@ -1163,9 +1049,8 @@ Alerts
 Location
 + RA/DEC: 268.04, -27.17 (0.57")
 
-SIMBAD Star (HD 314680B) \
-Gaia (within 5")
-+ 4063715536566924288 M_G 18.99, 4.352"
+SIMBAD Star (HD 314680B)  
+Nearest Gaia - 4063715536566924288 M_G 18.99, 4.352"
 
 Low flux state \
 Spectral alert
@@ -1182,7 +1067,7 @@ Alerts
 Location
 + RA/DEC: 267.64, -26.82 (0.25")
 
-SIMBAD Unknown (IRAS 17474-2648) \
+SIMBAD Unknown (IRAS 17474-2648)  
 No Gaia sources within 5"
 
 High flux state \
@@ -1199,10 +1084,8 @@ Alerts
 Location
 + RA/DEC: 268.32, -26.88 (0.74")
 
-SIMBAD Unknown (SWIFT J175317.1-265250) \
-No Gaia sources within 5"
-Gaia (within 5")
-+ 4063819096797429760 M_G 12.65, 2.663"
+SIMBAD Unknown (SWIFT J175317.1-265250)  
+Nearest Gaia - 4063819096797429760 M_G 12.65, 2.663"
 
 Low flux state
 
@@ -1217,7 +1100,7 @@ Alerts
 Location
 + RA/DEC: 268.09, -26.47 (0.39")
 
-Not in SIMBAD \
+Not in SIMBAD.  
 No Gaia sources within 5"
 
 First detection
@@ -1283,8 +1166,7 @@ Location
 + RA/DEC: 262.74, -33.51 (0.88")
 
 Not in SIMBAD \
-Gaia (within 5")
-+ 4054449990740366592 M_G 15.33, 2.662"
+Nearest Gaia - 4054449990740366592 M_G 15.33, 2.662"
 
 Low flux state
 
@@ -1316,10 +1198,7 @@ Location
 + RA/DEC: 264.92, -29.49 (0.56")
 
 Not in SIMBAD \
-Gaia (within 5")
-+ 4057036553164966400 M_G 19.65, 2.536"
-+ 4057036557462601216 M_G 17.84, 3.948"
-+ 4057036557462601088 M_G 20.56, 4.143"
+Nearest Gaia - 4057036553164966400 M_G 19.65, 2.536"
 
 First detection
 
@@ -1335,8 +1214,7 @@ Location
 + RA/DEC: 264.85, -29.55 (1.07")
 
 Not in SIMBAD \
-Gaia (within 5.35")
-+ 4057030162253566336 M_G 16.38, 1.710"
+Nearest Gaia - 4057030162253566336 M_G 16.38, 1.710"
 
 Past variability \
 Spectral alert
@@ -1352,9 +1230,8 @@ Alerts
 Location
 + RA/DEC: 263.45, -32.48 (0.47")
 
-SIMBAD Unknown (2MASS J17334862-3228389) \
-Gaia (within 5")
-+ 4054634399435293184 M_G 20.14, 2.529"
+SIMBAD Unknown (2MASS J17334862-3228389)  
+Nearest Gaia - 4054634399435293184 M_G 20.14, 2.529"
 
 First detection \
 Spectral alert
@@ -1371,9 +1248,7 @@ Location
 + RA/DEC: 260.23, -37.23 (1.14")
 
 Not in SIMBAD \
-Gaia (within 5.7")
-+ 5974399014541969024 M_G 18.05, 0.718"
-+ 5974398812676333312 M_G 19.87, 4.817"
+Nearest Gaia - 5974399014541969024 M_G 18.05, 0.718"
 
 High flux state \
 Spectral alert
