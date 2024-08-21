@@ -5,61 +5,100 @@ For basic details of alert sources 1 - 70 see [[Galactic Plane MYHP Alert Source
 
 ## Source 71 - ?4XMM J174223.3-311610? ##
 
-RA/DEC: \
-SIMBAD  \
-No Gaia sources within 5"
+RA/DEC: 265.6, -31.27 (1.23")
+
+No SIMBAD association.  
+No Gaia sources within 6.15"
 
 XMM observations with source in FoV:
-+ 
++ 0886011301
++ 0886020201
++ 0934200701 - Alert. First det.
 
 
 
 ## Source 72 - ?4XMM J173941.1-292939? ##
 
-RA/DEC: \
-SIMBAD  \
-No Gaia sources within 5"
+RA/DEC: 264.92, -29.49 (0.56")
+
+No SIMBAD association.  
+Gaia (within 5")
++ 4057036553164966400 M_G 19.65, 2.536"
++ 4057036557462601216 M_G 17.84, 3.948"
++ 4057036557462601088 M_G 20.56, 4.143"
 
 XMM observations with source in FoV:
-+ 
++ 0304220301
++ 0722550401
++ 0886010101
++ 0934200801 - Alert. First det.
 
 
 ## Source 73 - 4XMM J173923.9-293301 ##
 
-RA/DEC: \
-SIMBAD  \
-No Gaia sources within 5"
+RA/DEC: 264.85, -29.55 (1.07")
+
+No SIMBAD association.  
+Gaia (within 5.35")
++ 4057030162253566336 M_G 16.38, 1.710"
 
 XMM observations with source in FoV:
-+ 
++ 0304220301
++ 0722550401
++ 0886010101
++ 0934200801 - Alert. Past var. Spectral.
 
 
 ## Source 74 - No 4XMM name ##
 
-RA/DEC: \
-SIMBAD  \
-No Gaia sources within 5"
+RA/DEC: 263.45, -32.48 (0.47")
+
+SIMBAD Unknown (2MASS J17334862-3228389)  
+Gaia (within 5")
++ 4054634399435293184 M_G 20.14, 2.529"
 
 XMM observations with source in FoV:
-+ 
++ 0001730201
++ 0001730301
++ 0001730401
++ 0886040201
++ 0934200401
++ 0934201001 - Alert. First det. Spectral.
 
 
 ## Source 75 - No XMM name ##
 
-RA/DEC: \
-SIMBAD  \
-No Gaia sources within 5"
+RA/DEC: 260.23, -37.23 (1.14")
+
+No SIMBAD association.
+Gaia (within 5.7")
++ 5974399014541969024 M_G 18.05, 0.718"
++ 5974398812676333312 M_G 19.87, 4.817"
 
 XMM observations with source in FoV:
-+ 
++ 0402040101
++ 0902780101
++ 0902780201
++ 0902780501
++ 0902780701
++ 0902780901
++ 0902781001
++ 0902791101
++ 0934210201 - Alert. Alert. High flux. Spectral.
 
 
 ## Source 76 - 4XMM J174643.8-292831 ##
 
-RA/DEC: \
-SIMBAD  \
+RA/DEC: 266.68, -29.47 (0.59")
+
+No SIMBAD association.
 No Gaia sources within 5"
 
 XMM observations with source in FoV:
-+ 
++ 0302883001
++ 0302884401
++ 0504940601
++ 0511001101
++ 0511001201
++ 0934210301 - Alert. High flux. Spectral.
 
