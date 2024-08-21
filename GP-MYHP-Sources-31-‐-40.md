@@ -1,4 +1,6 @@
-This page lists summary details of the STONKS alert sources 31 - 40 from the Galactic Plane MYHP. Here we outline a more detailed assessment of each source, including likely classification, and link to individual source pages if they are of significant interest.
+This page lists summary details of the STONKS alert sources 31 - 40 from the Galactic Plane MYHP. We provide details of all X-ray observations of where the source is in the field of view for XMM-Newton and Chandra. We list those optical and IR sources within 5 $\sigma$ or 5" of the X-ray source position and their magnitudes. Here we outline a more detailed assessment of each source, including likely classification, and link to individual source pages if they are of significant interest.
+
+Each source is linked to its relative page in the 4XMM DR14 serendipitous source catalogue.
 
 For basic details of alert sources 1 - 30 and 41 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
