@@ -5,9 +5,11 @@ For basic details of alert sources 11 - 76 see [[Galactic Plane MYHP Alert Sourc
 
 ## Source 1 - 4XMM J173828.0-292842 ##
 
-RA/DEC: 264.62, -29.48 (0.72")  
+RA/DEC: 264.62, -29.48 (0.72")
+
 SIMBAD Unknown (2MASS J17382849-2928445)  
-Nearest Gaia - 4060035990845733888 M_G 20.28, 3.675"
+Gaia (within 5")
++ 4060035990845733888 M_G 20.28, 3.675"
 
 XMM observations with source in FoV:
 + 0304220301
@@ -64,7 +66,8 @@ XMM observations with source in FoV:
 
 RA/DEC: 264.67, -30.25 (0.85")  
 No SIMBAD association  
-Nearest Gaia - 4056970616828786560 M_G 18.17, 1.517"
+Gaia (within 5")
++ 4056970616828786560 M_G 18.17, 1.517"
 
 XMM observations with source in FoV:
 + 0554720101
@@ -87,7 +90,9 @@ XMM observations with source in FoV:
 
 RA/DEC: 264.95, -31.03 (1.33")  
 No SIMBAD association.  
-Nearest Gaia - 4055196112440321664 M_G 16.07, 3.026"
+Gaia (within 6.65")
++ 4055196112440321664 M_G 16.07, 3.026"
++ 4055196112434024704 M_G 19.52, 4.060"
 
 XMM observations with source in FoV:
 + 0301730101
@@ -113,7 +118,12 @@ XMM observations with source in FoV:
 
 RA/DEC: 263.53, -32.48 (2.25")  
 No SIMBAD association.  
-Nearest Gaia - 4054631272714827648 M_G 20.91, 2.240"
+Gaia (within 11.25")
++ 4054631272714827648 M_G 20.91, 2.240"
++ 4054631272714621568 M_G 17.26, 6.035"
++ 4054631272707707392 M_G 20.59, 6.405"
++ 4054631272700205184 M_G 20.21, 9.198"
++ 4054631272706166912 M_G 20.70, 9.528"
 
 XMM observations with source in FoV:
 + 0001730201
