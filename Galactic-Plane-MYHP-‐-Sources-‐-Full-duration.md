@@ -182,7 +182,7 @@ Alerts
 
 
 
-### Source [[13 - 4XMM J172601.2-341621|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 13 - 4XMM J172601.2-341621|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 261.51, -34.27 (0.88")  
 SIMBAD Star (2MASS J17260107-3416216)  
