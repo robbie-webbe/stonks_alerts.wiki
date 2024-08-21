@@ -18,7 +18,8 @@ XMM observations with source in FoV:
 
 ## Source 2 - 4XMM J174525.0-304750 ##
 
-RA/DEC: 266.35, -30.8 (0.38")  
+RA/DEC: 266.35, -30.8 (0.38")
+
 SIMBAD Star (TYC 7377-839-1)  
 No Gaia sources within 5"
 
@@ -30,7 +31,8 @@ XMM observations with source in FoV:
 
 ## Source 3 - 4XMM J174555.4-304240 ##
 
-RA/DEC: 266.48, -30.71 (0.55")  
+RA/DEC: 266.48, -30.71 (0.55")
+
 No SIMBAD association.  
 No Gaia sources within 5"
 
@@ -42,7 +44,8 @@ XMM observations with source in FoV:
 
 ## Source 4 - 4XMM J174623.4-303758 ##
 
-RA/DEC: 266.6, -30.63 (0.79")  
+RA/DEC: 266.6, -30.63 (0.79")
+
 SIMBAD Unknown ([JBN2011] 1005)  
 No Gaia sources within 5"
 
@@ -53,7 +56,8 @@ XMM observations with source in FoV:
 
 ## Source 5 - 4XMM J174405.0-303952 ##
 
-RA/DEC: 266.02, -30.67 (0.49")  
+RA/DEC: 266.02, -30.67 (0.49")
+
 No SIMBAD association.  
 No Gaia sources within 5"
 
@@ -64,7 +68,8 @@ XMM observations with source in FoV:
 
 ## Source 6 - 4XMM J173841.4-301458 ##
 
-RA/DEC: 264.67, -30.25 (0.85")  
+RA/DEC: 264.67, -30.25 (0.85")
+
 No SIMBAD association  
 Gaia (within 5")
 + 4056970616828786560 M_G 18.17, 1.517"
@@ -78,7 +83,8 @@ XMM observations with source in FoV:
 
 ## Source 7 - 4XMM J173959.5-303847 ##
 
-RA/DEC: 265.0, -30.65 (1.17")  
+RA/DEC: 265.0, -30.65 (1.17")
+
 SIMBAD Star (HD 316176)  
 No Gaia sources within 5.85"
 
@@ -88,7 +94,8 @@ XMM observations with source in FoV:
 
 ## Source 8 - 4XMM J173947.4-310152 ##
 
-RA/DEC: 264.95, -31.03 (1.33")  
+RA/DEC: 264.95, -31.03 (1.33")
+
 No SIMBAD association.  
 Gaia (within 6.65")
 + 4055196112440321664 M_G 16.07, 3.026"
@@ -101,7 +108,8 @@ XMM observations with source in FoV:
 
 ## Source 9 - 4XMM J173409.6-322946 ##
 
-RA/DEC: 263.54, -32.5 (0.55")  
+RA/DEC: 263.54, -32.5 (0.55")
+
 No SIMBAD association.  
 No Gaia sources within 5"
 
@@ -116,7 +124,8 @@ XMM observations with source in FoV:
 
 ## Source 10 - 4XMM J173406.1-322857 ##
 
-RA/DEC: 263.53, -32.48 (2.25")  
+RA/DEC: 263.53, -32.48 (2.25")
+
 No SIMBAD association.  
 Gaia (within 11.25")
 + 4054631272714827648 M_G 20.91, 2.240"
