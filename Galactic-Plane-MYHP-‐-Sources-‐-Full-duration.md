@@ -7,9 +7,8 @@ This page lists those unique sources which created STONKS alerts as listed on [[
 Location
 + RA/DEC: 264.62, -29.48 (0.72")
 
-SIMBAD Unknown (2MASS J17382849-2928445) \
-Gaia (within 5")
-+ 4060035990845733888 M_G 20.28, 3.675"
+SIMBAD Unknown (2MASS J17382849-2928445)  
+Nearest Gaia - 4060035990845733888 M_G 20.28, 3.675"
 
 First detection \
 Spectral alert
@@ -92,8 +91,7 @@ Location
 + RA/DEC: 264.67, -30.25 (0.85")
 
 Not in SIMBAD
-Gaia (within 5")
-+ 4056970616828786560 M_G 18.17, 1.517"
+Nearest Gaia - 4056970616828786560 M_G 18.17, 1.517"
 
 High flux state \
 Spectral alert
@@ -126,10 +124,8 @@ Alerts
 Location
 + RA/DEC: 264.95, -31.03 (1.33")
 
-Not in SIMBAD \
-Gaia (within 6.65")
-+ 4055196112440321664 M_G 16.07, 3.026"
-+ 4055196112434024704 M_G 19.52, 4.060"
+Not in SIMBAD  
+Nearest Gaia - 4055196112440321664 M_G 16.07, 3.026"
 
 First detection \
 Spectral alert
@@ -161,13 +157,8 @@ Alerts
 Location
 + RA/DEC: 263.53, -32.48 (2.25")
 
-Not in SIMBAD \
-Gaia (within 11.25")
-+ 4054631272714827648 M_G 20.91, 2.240"
-+ 4054631272714621568 M_G 17.26, 6.035"
-+ 4054631272707707392 M_G 20.59, 6.405"
-+ 4054631272700205184 M_G 20.21, 9.198"
-+ 4054631272706166912 M_G 20.70, 9.528"
+Not in SIMBAD  
+Nearest Gaia - 4054631272714827648 M_G 20.91, 2.240"
 
 First detection \
 Spectral alert
