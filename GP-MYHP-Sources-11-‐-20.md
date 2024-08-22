@@ -74,9 +74,11 @@ SIMBAD Unknown (2MASS J17244188-3419364)
 Gaia (within 5")
 + 5976038248942325376 M_G 20.38, 2.938"
 + 5976038248936881664 M_G 18.56, 4.615"  
+
 2MASS (within 5")
 + 17244331-3419454 M_J 15.511, 2.971"
 + 17244348-3419510 M_J 12.569, 4.622"  
+
 AllWISE (within 5")
 + J172443.48-341950.8 M_W4 3.918, 4.521"
 
@@ -92,9 +94,11 @@ SIMBAD Star (2MASS J17244173-3411299)
 Gaia (within 5")
 + 5976051275573217408 M_G 20.36, 2.897"
 + 5976051271285732352 M_G 19.57, 4.345"  
+
 2MASS (within 5")
 + 17244082-3411264 M_J 15.272, 2.478"
 + 17244110-3411216 M_J 15.421, 4.427"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -109,6 +113,7 @@ SIMBAD Unknown ([BGM2021] 409)
 No Gaia sources within 5"  
 2MASS sources (within 5")
 + 17255287-3417258 M_J 17.099, 2.122"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -123,6 +128,7 @@ No SIMBAD association.
 No Gaia sources within 5"  
 2MASS sources (within 5")
 + 17260968-3414589 M_J 16.626, 1.501"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -167,6 +173,7 @@ No SIMBAD association.
 No Gaia sources within 5"  
 2MASS sources (within 5")
 + 17281661-3502244 M_J 15.719, 2.343"  
+
 AllWISE sources (within 5")
 + J172816.57-350223.8 M_W4 4.805, 2.711"
 
