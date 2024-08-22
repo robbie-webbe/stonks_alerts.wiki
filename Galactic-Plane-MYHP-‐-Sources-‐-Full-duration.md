@@ -160,8 +160,8 @@ Alerts
 RA/DEC: 263.53, -32.48 (2.25")  
 Not in SIMBAD  
 Nearest Gaia - 4054631272714827648 M_G 20.91, 2.240"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+Nearest 2MASS - 17340680-3228513 M_J 13.908, 5.987"
+No AllWISE sources within 11.25"
 
 First detection  
 Spectral alert  
@@ -179,8 +179,8 @@ Alerts
 RA/DEC: 263.99, -33.02 (1.38")  
 Not in SIMBAD  
 Nearest Gaia - 4054543483562961792 M_G 19.54, 2.874"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+Nearest 2MASS - 17355773-3301085 M_J 14.338, 3.855"  
+Nearest AllWISE - J173557.28-330114.9 M_W4 7.802, 4.995"
 
 First detection  
 Spectral alert  
@@ -197,7 +197,7 @@ RA/DEC: 261.47, -34.28 (0.37")
 SIMBAD Star (2MASS J17255367-3416554)  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
-Nearest AllWISE - 
+No AllWISE sources within 5"
 
 High flux state  
 Spectral alert  
@@ -214,7 +214,7 @@ RA/DEC: 261.51, -34.27 (0.88")
 SIMBAD Star (2MASS J17260107-3416216)  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
-Nearest AllWISE - 
+No AllWISE sources within 5"
 
 Low flux state  
 Alerts
@@ -229,8 +229,8 @@ Alerts
 RA/DEC: 261.18, -34.33 (0.45")  
 SIMBAD Unknown (2MASS J17244188-3419364)  
 Nearest Gaia - 5976038248942325376 M_G 20.38, 2.938"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+Nearest 2MASS - 17244331-3419454 M_J 15.511, 2.971"  
+Nearest AllWISE - J172443.48-341950.8 M_W4 3.918, 4.521"
 
 High flux state  
 Alerts
@@ -245,8 +245,8 @@ Alerts
 RA/DEC: 261.17, -34.19 (0.95")  
 SIMBAD Star (2MASS J17244173-3411299)  
 Nearest Gaia - 5976051275573217408 M_G 20.36, 2.897"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+Nearest 2MASS - 17244082-3411264 M_J 15.272, 2.478"
+No AllWISE sources within 5"
 
 Past variability  
 Alerts
@@ -261,8 +261,8 @@ Alerts
 RA/DEC: 261.47, -34.29 (0.74")  
 SIMBAD Unknown ([BGM2021] 409)  
 No Gaia sources within 5"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+Nearest 2MASS - 17255287-3417258 M_J 17.099, 2.122"
+No AllWISE sources within 5"
 
 High flux state  
 Spectral alert  
@@ -278,8 +278,8 @@ Alerts
 RA/DEC: 261.54, -34.25 (0.82")  
 Not in SIMBAD  
 No Gaia sources within 5"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+Nearest 2MASS - 17260968-3414589 M_J 16.626, 1.501"  
+No AllWISE sources within 5"
 
 High flux state  
 Spectral alert  
