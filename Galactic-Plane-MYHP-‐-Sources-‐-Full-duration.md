@@ -296,7 +296,7 @@ RA/DEC: 261.48, -34.21 (0.94")
 Not in SIMBAD  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
-Nearest AllWISE - 
+No AllWISE sources within 5"
 
 Past variability  
 Alerts
@@ -311,8 +311,8 @@ Alerts
 RA/DEC: 261.5, -34.24 (1.03")  
 SIMBAD Unknown (2MASS J17260064-3414270)  
 No Gaia sources within 5.15"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+No 2MASS sources within 5.15"  
+No AllWISE sources within 5.15"
 
 Past variability  
 Spectral alert  
@@ -328,8 +328,8 @@ Alerts
 RA/DEC: 262.07, -35.04 (0.90")  
 Not in SIMBAD  
 No Gaia sources within 5"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+Nearest 2MASS - 17281661-3502244 M_J 15.719, 2.343"
+Nearest AllWISE - J172816.57-350223.8 M_W4 4.805, 2.711"
 
 First detection  
 Spectral alert  
