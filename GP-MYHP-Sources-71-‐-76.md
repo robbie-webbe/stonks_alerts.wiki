@@ -7,7 +7,7 @@ For basic details of alert sources 1 - 70 see [[Galactic Plane MYHP Alert Source
 
 ## Source 71 - ?4XMM J174223.3-311610? ##
 
-RA/DEC: 265.6, -31.27 (1.23")
+RA/DEC: 17:42:23, -31:15:59 (1.23")
 
 No SIMBAD association.  
 No Gaia sources within 6.15"
@@ -21,7 +21,7 @@ XMM observations with source in FoV:
 
 ## Source 72 - ?4XMM J173941.1-292939? ##
 
-RA/DEC: 264.92, -29.49 (0.56")
+RA/DEC: 17:39:41, -29:29:37 (0.56")
 
 No SIMBAD association.  
 Gaia (within 5")
@@ -38,7 +38,7 @@ XMM observations with source in FoV:
 
 ## Source 73 - 4XMM J173923.9-293301 ##
 
-RA/DEC: 264.85, -29.55 (1.07")
+RA/DEC: 17:39:24, -29:33:01 (1.07")
 
 No SIMBAD association.  
 Gaia (within 5.35")
@@ -53,7 +53,7 @@ XMM observations with source in FoV:
 
 ## Source 74 - No 4XMM name ##
 
-RA/DEC: 263.45, -32.48 (0.47")
+RA/DEC: 17:33:48, -32:28:37 (0.47")
 
 SIMBAD Unknown (2MASS J17334862-3228389)  
 Gaia (within 5")
@@ -70,7 +70,7 @@ XMM observations with source in FoV:
 
 ## Source 75 - No XMM name ##
 
-RA/DEC: 260.23, -37.23 (1.14")
+RA/DEC: 17:20:54, -37:13:34 (1.14")
 
 No SIMBAD association.
 Gaia (within 5.7")
@@ -91,7 +91,7 @@ XMM observations with source in FoV:
 
 ## Source 76 - 4XMM J174643.8-292831 ##
 
-RA/DEC: 266.68, -29.47 (0.59")
+RA/DEC: 17:46:43, -29:28:29 (0.59")
 
 No SIMBAD association.
 No Gaia sources within 5"
