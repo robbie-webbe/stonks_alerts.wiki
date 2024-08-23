@@ -15,9 +15,11 @@ Gaia (within 5")
 + 4060035986530634112 M_G 17.89, 3.656"
 + 4060035990848679296 M_G 20.78, 4.496"
 + 4060035990839883648 M_G 20.89, 4.547"  
+
 2MASS (within 5")
 + 17382727-2928403 M_J 13.91, 3.600"
 + 17382684-2928379 M_J 11.87, 3.707"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -32,9 +34,11 @@ RA/DEC: 17:45:24, -30:47:50 (0.38")
 SIMBAD Star (TYC 7377-839-1)  
 Gaia (within 5")
 + 4056661963302350080 M_G 19.77, 4.008"  
+
 2MASS (within 5")
 + 17452371-3047503 M_J 15.44, 3.744"
 + 17452385-3047456 M_J 15.02, 4.700"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -51,6 +55,7 @@ No SIMBAD association.
 Gaia (within 5")
 + 4055913612499475072 M_G 20.46, 2.394"
 + 4055913612499474944 M_G 20.40, 3.343"  
+
 No 2MASS sources within 5"  
 No AllWISE sources within 5"
 
@@ -83,6 +88,7 @@ No Gaia sources within 5"
 2MASS sources within 5"
 + 17440506-3039522 M_J 13.95, 1.953"
 + 17440535-3039557 M_J 12.18, 4.911"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -97,8 +103,10 @@ RA/DEC: 17:38:41, -30:14:59 (0.9")
 No SIMBAD association  
 Gaia (within 5")
 + 4056970616828786560 M_G 18.17, 2.644"  
+
 2MASS (within 5")
 + 17384087-3015010 M_J 13.810, 2.619"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -164,10 +172,12 @@ Gaia (within 11.25")
 + 4054631272706166912 M_G 20.70, 9.393"
 + 4054631272714621568 M_G 17.26, 10.30"
 + 4054631272707707392 M_G 20.59, 10.77"  
+
 2MASS (within 11.25")
 + 17340573-3228505 M_J 17.64, 4.132"
 + 17340658-3228557 M_J 14.50, 7.841"
 + 17340680-3228513 M_J 13.91, 10.34"  
+
 No AllWISE sources within 11.25"  
 
 XMM observations with source in FoV:
