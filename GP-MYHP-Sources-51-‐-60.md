@@ -7,7 +7,7 @@ For basic details of alert sources 1 - 50 and 61 - 76 see [[Galactic Plane MYHP 
 
 ## Source 51 - 4XMM J174611.2-274028 ##
 
-RA/DEC: 266.55, -27.67 (2.26")
+RA/DEC: 17:46:11, -27:40:27 (2.26")
 
 No SIMBAD association.  
 Gaia (within 11.3")
@@ -24,7 +24,7 @@ XMM observations with source in FoV:
 
 ## Source 52 - 4XMM J173819.1-302355 ##
 
-RA/DEC: 264.58, -30.4 (0.59")
+RA/DEC: 17:38:19, -30:23:56 (0.59")
 
 No SIMBAD association.  
 No Gaia sources within 5"
@@ -38,7 +38,7 @@ XMM observations with source in FoV:
 
 ## Source 53 - 4XMM J173527.5-325554 ##
 
-RA/DEC: 263.86, -32.93 (0.48")
+RA/DEC: 17:35:27, -32:55:53 (0.48")
 
 SIMBAD CompactObject (IGR J17354-3255)  
 Gaia (within 5")
@@ -55,7 +55,7 @@ XMM observations with source in FoV:
 
 ## Source 54 - 4XMM J173408.7-332848 ##
 
-RA/DEC: 263.54, -33.48 (6.17")
+RA/DEC: 17:34:08, -33:28:49 (6.17")
 
 No SIMBAD association.
 Gaia (within 30.85")
@@ -82,7 +82,7 @@ XMM observations with source in FoV:
 
 ## Source 55 - 4XMM J173155.0-332836 ##
 
-RA/DEC: 262.98, -33.48 (1.10")
+RA/DEC: 17:31:55, -33:28:37 (1.10")
 
 No SIMBAD association.  
 No Gaia sources within 5.5"
@@ -97,7 +97,7 @@ XMM observations with source in FoV:
 
 ## Source 56 - 4XMM J173114.9-332559 ##
 
-RA/DEC: 262.81, -33.43 (0.63")
+RA/DEC: 17:31:14, -33:25:59 (0.63")
 
 No SIMBAD association.  
 Gaia (within 5")
@@ -114,7 +114,7 @@ XMM observations with source in FoV:
 
 ## Source 57 - 4XMM J173147.1-335906 ##
 
-RA/DEC: 262.95, -33.99 (1.55")
+RA/DEC: 17:31:47, -33:59:06 (1.55")
 
 No SIMBAD association.  
 Gaia (within 7.75")
@@ -148,7 +148,7 @@ XMM observations with source in FoV:
 
 ## Source 58 - 4XMM J173030.7-343220 ##
 
-RA/DEC: 262.63, -34.54 (0.25")
+RA/DEC: 17:30:30, -34:32:20 (0.25")
 
 SIMBAD Unknown (V* V1017 Sco)  
 Gaia (within 5"):
@@ -164,7 +164,7 @@ XMM observations with source in FoV:
 
 ## Source 59 - 4XMM J173013.2-343540 ##
 
-RA/DEC: 262.55, -34.59 (0.62")
+RA/DEC: 17:30:12, -34:35:39 (0.62")
 
 No SIMBAD association.  
 No Gaia sources within 5"
@@ -177,7 +177,7 @@ XMM observations with source in FoV:
 
 ## Source 60 - 4XMM J173110.1-344043 ##
 
-RA/DEC: 262.79, -34.68 (2.06")
+RA/DEC: 17:31:10, -34:40:42 (2.06")
 
 No SIMBAD association.  
 Gaia (within 10.3")
