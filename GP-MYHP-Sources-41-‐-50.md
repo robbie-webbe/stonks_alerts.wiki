@@ -7,7 +7,7 @@ For basic details of alert sources 1 - 40 and 51 - 76 see [[Galactic Plane MYHP 
 
 ## Source 41 - 4XMM J175408.7-243825 ##
 
-RA/DEC: 268.54, -24.64 (1.18")
+RA/DEC: 17:54:08, -24:38:25 (1.18")
 
 No SIMBAD association.  
 Gaia (within 5.9")
@@ -21,7 +21,7 @@ XMM observations with source in FoV:
 
 ## Source 42 - 4XMM J180002.7-245941 ##
 
-RA/DEC: 270.01, -25.0 (3.75")
+RA/DEC: 18:00:02, -24:59:42 (3.75")
 
 No SIMBAD association.  
 Gaia (within 18.75")
@@ -45,7 +45,7 @@ XMM observations with source in FoV:
 
 ## Source 43 - No 4XMM name ##
 
-RA/DEC: 269.21, -25.25 (0.52")
+RA/DEC: 17:56:49, -25:15:07 (0.52")
 
 No SIMBAD association.  
 Gaia (within 5")
@@ -60,7 +60,7 @@ XMM observations with source in FoV:
 
 ## Source 44 - 4XMM J180026.5-244254 ##
 
-RA/DEC: 270.11, -24.71 (1.20")
+RA/DEC: 18:00:26, -24:42:53 (1.20")
 
 No SIMBAD association.
 Gaia (within 6")
@@ -76,7 +76,7 @@ XMM observations with source in FoV:
 
 ## Source 45 - 4XMM J180043.2-240149 ##
 
-RA/DEC: 270.18, -24.03 (0.84")
+RA/DEC: 18:00:43, -24:01:51 (0.84")
 
 No SIMBAD association.  
 Gaia (within 5")
@@ -94,7 +94,7 @@ XMM observations with source in FoV:
 
 ## Source 46 - 4XMM J175812.3-234256 ##
 
-RA/DEC: 269.55, -23.72 (2.76")
+RA/DEC: 17:58:12, -23:42:59 (2.76")
 
 No SIMBAD association.  
 Gaia (within 13.8")
@@ -121,7 +121,7 @@ XMM observations with source in FoV:
 
 ## Source 47 - 4XMM J180136.0-234204 ##
 
-RA/DEC: 270.4, -23.7 (1.06")
+RA/DEC: 18:01:36, -23:42:03 (1.06")
 
 No SIMBAD association.  
 Gaia (within 5.3")
@@ -137,7 +137,7 @@ XMM observations with source in FoV:
 
 ## Source 48 - No 4XMM name ##
 
-RA/DEC: 270.61, -23.43 (1.22")
+RA/DEC: 18:02:26, -23:25:37 (1.22")
 
 No SIMBAD association.  
 Gaia (within 6.1")
@@ -155,7 +155,7 @@ XMM observations with source in FoV:
 
 ## Source 49 - 4XMM J175136.8-275858 ##
 
-RA/DEC: 267.9, -27.98 (0.24")
+RA/DEC: 17:51:37, -27:58:59 (0.24")
 
 No SIMBAD association.  
 Gaia (within 5")
@@ -170,7 +170,7 @@ XMM observations with source in FoV:
 
 ## Source 50 - 4XMM J174659.5-275749 ##
 
-RA/DEC: 266.75, -27.96 (1.01")
+RA/DEC: 17:46:59, -27:57:50 (1.01")
 
 No SIMBAD association.  
 No Gaia sources within 5.05"
