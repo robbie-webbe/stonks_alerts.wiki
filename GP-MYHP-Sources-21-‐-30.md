@@ -4,12 +4,14 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 
 For basic details of alert sources 1 - 20 and 31 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
-## Source 21 - 4XMM J172558.5-353231 ##
+## Source 21 - [4XMM J172558.5-353231](http://xmm-catalog.irap.omp.eu/source/208860607010014) ##
 
 RA/DEC: 261.49, -35.54 (1.36")
 
 SIMBAD CompactObject (SV* HV 7898)  
-No Gaia sources within 6.8"
+No Gaia sources within 6.8"  
+No 2MASS sources within 6.8"  
+No AllWISE sources within 6.8"
 
 XMM observations with source in FoV:
 + 0886060701 - Alert. Past var.
@@ -22,8 +24,11 @@ XMM observations with source in FoV:
 RA/DEC: 260.28, -35.84 (1.26")
 
 SIMBAD Star (2MASS J17210777-3550123)  
-No Gaia sources within 6.3"
+No Gaia sources within 6.3"  
 
+No AllWISE sources within 6.3"
+2MASS sources (within 6.3")
++ 17210717-3550244 M_J 16.775, 0.530"  
 XMM observations with source in FoV:
 + 0886070501 - Alert. High flux.
 + 0886070701
