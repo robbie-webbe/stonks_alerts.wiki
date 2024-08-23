@@ -345,8 +345,8 @@ Alerts
 RA/DEC: 261.49, -35.54 (1.36")  
 SIMBAD CompactObject (SV* HV 7898)  
 No Gaia sources within 6.8"  
-No 2MASS sources within 5"  
-Nearest AllWISE - 
+No 2MASS sources within 6.8"  
+No AllWISE sources within 6.8"
 
 Past variability/Low flux state  
 Alerts
