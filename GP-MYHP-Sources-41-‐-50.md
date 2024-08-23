@@ -10,12 +10,20 @@ For basic details of alert sources 1 - 40 and 51 - 76 see [[Galactic Plane MYHP 
 RA/DEC: 17:54:08, -24:38:25 (1.18")
 
 No SIMBAD association.  
-Gaia (within 5.9")
-+ 4067641690751837824 M_G 20.73, 4.645"
+Gaia sources (within 5.9")
++ 4067641686409533312 M_G 18.38, 1.474"
++ 4067641690717858048 M_G 18.41, 3.255"
++ 4067641690762865024 M_G 19.43, 5.735"
+
+2MASS sources (within 5.9")
++ 17540801-2438281 M_J 12.62, 3.169"
+
+AllWISE sources (within 5.9")
++ J175408.02-243828.8 M_W4 >8.445, 3.888"  
 
 XMM observations with source in FoV:
 + 0840910501
-+ 0886090801 - Alert. First det. Spectral.
++ **0886090801 - Alert. First det. Spectral.**
 
 
 
@@ -24,23 +32,41 @@ XMM observations with source in FoV:
 RA/DEC: 18:00:02, -24:59:42 (3.75")
 
 No SIMBAD association.  
-Gaia (within 18.75")
-+ 4064471936145342720 M_G 19.24, 3.983"
-+ 4064471931828654976 M_G 18.21, 4.349"
-+ 4064471931837757056 M_G 20.69, 5.581"
-+ 4064471936149395968 M_G 20.57, 6.098"
-+ 4064471936149390848 M_G 20.45, 7.303"
-+ 4064471936149399680 M_G 20.50, 7.374"
-+ 4064471936149407104 M_G 20.43, 7.632"
-+ 4064471936158105472 M_G 18.65, 10.737"
-+ 4064471936149395456 M_G 19.94, 11.350"
-+ 4064471936147435264 M_G 19.97, 11.615"
-+ 10 other
+Gaia sources (within 18.75")
++ 4064471936147442944 M_G 19.99, 4.866"
++ 4064471936147435264 M_G 19.97, 7.465"
++ 4064471936145355776 M_G 19.90, 8.153"
++ 4064471931828671616 M_G 18.66, 9.451"
++ 4064471931828667776 M_G 17.14, 10.28"
++ 4064471936145366272 M_G 18.52, 11.26"
++ 4064471936145374464 M_G 18.97, 11.27"
++ 4064471936151206400 M_G 20.92, 12.23"
++ 4064471936149424256 M_G 20.64, 12.50"
++ 4064471936145350016 M_G 18.90, 12.75"
++ 8 other  
+
+2MASS sources (within 18.75")
++ 18000158-2459351 M_J 16.30, 8.878"
++ 18000129-2459441 M_J 14.99, 9.819"
++ 18000165-2459510 M_J 16.88, 10.13"
++ 18000259-2459484 M_J 14.48, 10.36"
++ 18000240-2459312 M_J 13.93, 12.10"
++ 18000294-2459409 M_J 12.45, 12.84"
++ 18000275-2459335 M_J 15.27, 13.35"
++ 18000103-2459477 M_J 14.89, 14.25"
++ 18000256-2459548 M_J 15.39, 14.96"
++ 18000273-2459286 M_J 14.98, 16.72"
++ 18000164-2459581 M_J 16.95, 16.86"
+
+AllWISE sources (within 18.75")
++ J180001.20-245945.1 M_W4 >8.17, 11.23"
++ J180002.40-245931.0 M_W4 >7.57, 12.28"
++ J180002.94-245940.6 M_W4 >7.72, 12.94"  
 
 XMM observations with source in FoV:
 + 0103261901
-+ 0886091201 - Alert. First det. Spectral.
-+ 0886100301
++ **0886091201 - Alert. First det. Spectral.**
++ **0886100301**
 
 
 ## Source 43 - No 4XMM name ##
@@ -48,14 +74,18 @@ XMM observations with source in FoV:
 RA/DEC: 17:56:49, -25:15:07 (0.52")
 
 No SIMBAD association.  
-Gaia (within 5")
-+ 4067361349606347776 M_G 20.42, 4.181"
-+ 4067361349622040832 M_G 13.77, 4.640"
+Gaia sources (within 5")
++ 4067361349622041984 M_G 16.09, 2.699"  
+
+2MASS sources (within 5")
++ 17564890-2515090 M_J 14.07, 2.445"  
+
+No AllWISE sources within 5"  
 
 XMM observations with source in FoV:
 + 0830190401
-+ 0886091101
-+ 0886100201 - Alert. First det. Spectral.
++ **0886091101**
++ **0886100201 - Alert. First det. Spectral.**
 
 
 ## Source 44 - 4XMM J180026.5-244254 ##
@@ -63,15 +93,14 @@ XMM observations with source in FoV:
 RA/DEC: 18:00:26, -24:42:53 (1.20")
 
 No SIMBAD association.
-Gaia (within 6")
-+ 4065995373911549056 M_G 19.45, 2.432"
-+ 4065995378222732544 M_G 20.72, 4.665"
-+ 4065995373905803392 M_G 18.27, 4.855"
+No Gaia sources within 6"  
+No 2MASS sources within 6"  
+No AllWISE sources within 6"  
 
 XMM observations with source in FoV:
 + 0103261901
-+ 0886100301
-+ 0886100801 - Alert. First det. Spectral.
++ **0886100301**
++ **0886100801 - Alert. First det. Spectral.**
 
 
 ## Source 45 - 4XMM J180043.2-240149 ##
@@ -79,17 +108,21 @@ XMM observations with source in FoV:
 RA/DEC: 18:00:43, -24:01:51 (0.84")
 
 No SIMBAD association.  
-Gaia (within 5")
-+ 4069056723517706368 M_G 15.49, 1.972"
-+ 4069056727826769280 M_G 17.60, 3.480"
-+ 4069056727811793280 M_G 18.94, 4.020"
+Gaia sources (within 5")
++ 4069056727811793280 M_G 18.94, 3.020"
++ 4069056723517706368 M_G 15.49, 4.116"
++ 4069056727811803008 M_G 18.60, 4.441"  
+
+No 2MASS sources within 5"  
+No AllWISE sources within 5"
+
 
 XMM observations with source in FoV:
 + 0503850101
-+ 0886090501
-+ 0886091501
-+ 0886101301 - Alert. High flux.
-+ 0932201101
++ **0886090501**
++ **0886091501**
++ **0886101301 - Alert. High flux.**
++ **0932201101**
 
 
 ## Source 46 - 4XMM J175812.3-234256 ##
@@ -97,26 +130,29 @@ XMM observations with source in FoV:
 RA/DEC: 17:58:12, -23:42:59 (2.76")
 
 No SIMBAD association.  
-Gaia (within 13.8")
-+ 4069293260248505472 M_G 19.08, 2.063"
-+ 4069293260248497664 M_G 19.75, 4.960"
-+ 4069293260254331648 M_G 20.83, 5.300"
-+ 4069293255959019008 M_G 19.73, 6.814"
-+ 4069293260252861312 M_G 20.76, 6.974"
-+ 4069293255959020928 M_G 20.50, 8.327"
-+ 4069293255959020032 M_G 18.42, 8.536"
-+ 4069293260251097088 M_G 20.22, 11.228"
-+ 4069293260248491264 M_G 19.84, 11.362"
-+ 4069293260248502144 M_G 19.85, 11.375"
-+ 4069293260287342080 M_G 19.75, 11.447"
-+ 4069293255959020544 M_G 20.91, 11.448"
-+ 4069293260248516480 M_G 20.51, 12.323"
+Gaia sources (within 13.8")
++ 4069293260248516480 M_G 20.51, 0.819"
++ 4069293255959020544 M_G 20.91, 3.723"
++ 4069293255959019904 M_G 19.72, 5.700"
++ 4069293260251097088 M_G 20.22, 6.424"
++ 4069293328972341632 M_G 20.55, 9.883"
++ 4069293260248505472 M_G 19.08, 11.21"
++ 4069294806439324032 M_G 20.45, 12.43"
+
+2MASS sources (within 13.8")
++ 17581224-2343013 M_J 15.01, 4.061"
++ 17581188-2342533 M_J 15.25, 5.868"
++ 17581160-2343022 M_J 14.12, 6.374"
++ 17581173-2343070 M_J 13.37, 8.840"
+
+AllWISE sources (within 13.8")
++ J175811.71-234307.0 M_W4 >6.42, 8.890"
 
 XMM observations with source in FoV:
 + 0795750101
-+ 0886101201
-+ 0886110201
-+ 0886110301 - Alert. First det. Spectral.
++ **0886101201**
++ **0886110201**
++ **0886110301 - Alert. First det. Spectral.**
 
 
 ## Source 47 - 4XMM J180136.0-234204 ##
@@ -124,15 +160,21 @@ XMM observations with source in FoV:
 RA/DEC: 18:01:36, -23:42:03 (1.06")
 
 No SIMBAD association.  
-Gaia (within 5.3")
-+ 4069071433795086592 M_G 15.28, 3.791"
+Gaia sources (within 5.3")
++ 4069071433795086592 M_G 15.28, 1.014"
++ 4069071433795086208 M_G 18.98, 4.989"  
+
+2MASS sources (within 5.3")
++ 18013603-2342032 M_J 12.25, 0.572"  
+
+No AllWISE sources within 5.3"
 
 XMM observations with source in FoV:
-+ 0886090501
-+ 0886091501
-+ 0886110401
-+ 0886110501 - Alert. Low flux.
-+ 0886111401
++ **0886090501**
++ **0886091501**
++ **0886110401**
++ **0886110501 - Alert. Low flux.**
++ **0886111401**
 
 
 ## Source 48 - No 4XMM name ##
@@ -140,17 +182,21 @@ XMM observations with source in FoV:
 RA/DEC: 18:02:26, -23:25:37 (1.22")
 
 No SIMBAD association.  
-Gaia (within 6.1")
-+ 4069175848735622784 M_G 19.14, 2.979"
-+ 4069175848735622272 M_G 20.02, 5.104"
+Gaia sources (within 6.1")
++ 4069175853023860224 M_G 19.71, 3.472"  
+
+2MASS sources (within 6.1")
++ 18022589-2325341 M_J 16.23, 3.141"  
+
+No AllWISE sources within 6.1"  
 
 XMM observations with source in FoV:
 + 0135742401
 + 0145970101
 + 0145970401
-+ 0886110501
-+ 0886110901 - Alert. First det. Spectral.
-+ 0886111401
++ **0886110501**
++ **0886110901 - Alert. First det. Spectral.**
++ **0886111401**
 
 
 ## Source 49 - 4XMM J175136.8-275858 ##
@@ -158,14 +204,20 @@ XMM observations with source in FoV:
 RA/DEC: 17:51:37, -27:58:59 (0.24")
 
 No SIMBAD association.  
-Gaia (within 5")
-+ 4057461690578026496 M_G 20.72, 4.051"
-+ 4057461690566899456 M_G 19.09, 4.120"
+Gaia sources (within 5")
++ 4057461686227145088 M_G 19.60, 2.632"
++ 4057461484419592832 M_G 21.11, 3.535"
+
+2MASS sources (within 5")
++ 17513680-2758583 M_J 13.42, 2.700"  
+
+No AllWISE sources within 5"  
 
 XMM observations with source in FoV:
-+ 0886080801
-+ 0886120901
-+ 0886121001 - Alert. High flux. Spectral.
++ **0886080801**
++ **0886120901**
++ **0886121001 - Alert. High flux. Spectral.**
+
 
 
 ## Source 50 - 4XMM J174659.5-275749 ##
@@ -173,9 +225,16 @@ XMM observations with source in FoV:
 RA/DEC: 17:46:59, -27:57:50 (1.01")
 
 No SIMBAD association.  
-No Gaia sources within 5.05"
+Gaia sources (within 5.05")
++ 4057693206434818816 M_G 18.52, 3.480"  
+
+2MASS sources (within 5.05")
++ 17465895-2757506 M_J 15.45, 0.862"
++ 17465876-2757517 M_J 15.74, 3.591"  
+
+No AllWISE sources within 5.05"  
 
 XMM observations with source in FoV:
 + 0112970201
 + 0144220101
-+ 0886121101 - Alert. First det. Spectral.
++ **0886121101 - Alert. First det. Spectral.**
