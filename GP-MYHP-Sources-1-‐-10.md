@@ -5,7 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 11 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 1 - 4XMM J173828.0-292842 ##
+## Source 1 - [4XMM J173828.0-292842](http://xmm-catalog.irap.omp.eu/source/208860101010012) ##
 
 RA/DEC: 264.62, -29.48 (0.72")
 
@@ -22,7 +22,7 @@ XMM observations with source in FoV:
 + **0886010101 - Alert. First detection. Spectral.**
 
 
-## Source 2 - 4XMM J174525.0-304750 ##
+## Source 2 - [4XMM J174525.0-304750](http://xmm-catalog.irap.omp.eu/source/208860104010003) ##
 
 RA/DEC: 266.35, -30.8 (0.38")
 
@@ -37,7 +37,7 @@ XMM observations with source in FoV:
 + **0886010401 - Alert. First detection. Spectral.**
 
 
-## Source 3 - 4XMM J174555.4-304240 ##
+## Source 3 - [4XMM J174555.4-304240](http://xmm-catalog.irap.omp.eu/source/208860104010004) ##
 
 RA/DEC: 266.48, -30.71 (0.55")
 
@@ -52,7 +52,7 @@ XMM observations with source in FoV:
 + **0886010401 - Alert. First detection. Spectral.**
 
 
-## Source 4 - 4XMM J174623.4-303758 ##
+## Source 4 - [4XMM J174623.4-303758](http://xmm-catalog.irap.omp.eu/source/208860104010009) ##
 
 RA/DEC: 266.6, -30.63 (0.79")
 
@@ -68,7 +68,7 @@ XMM observations with source in FoV:
 + **0886010401 - Alert. High flux. Spectral.**
 
 
-## Source 5 - 4XMM J174405.0-303952 ##
+## Source 5 - [4XMM J174405.0-303952](http://xmm-catalog.irap.omp.eu/source/208860105010003) ##
 
 RA/DEC: 266.02, -30.67 (0.49")
 
@@ -82,7 +82,7 @@ XMM observations with source in FoV:
 + **0886010501 - Alert. First detection. Spectral**
 
 
-## Source 6 - 4XMM J173841.4-301458 ##
+## Source 6 - [4XMM J173841.4-301458](http://xmm-catalog.irap.omp.eu/source/205547201010050) ##
 
 RA/DEC: 264.67, -30.25 (0.85")
 
@@ -102,7 +102,7 @@ XMM observations with source in FoV:
 + **0886121201 - Alert. High flux. Spectral.**
 
 
-## Source 7 - 4XMM J173959.5-303847 ##
+## Source 7 - [4XMM J173959.5-303847](http://xmm-catalog.irap.omp.eu/source/208860110010010) ##
 
 RA/DEC: 265.0, -30.65 (1.17")
 
@@ -115,7 +115,7 @@ XMM observations with source in FoV:
 + **0886011001 - Alert. Low flux.**
 
 
-## Source 8 - 4XMM J173947.4-310152 ##
+## Source 8 - [4XMM J173947.4-310152](http://xmm-catalog.irap.omp.eu/source/208860205010023) ##
 
 RA/DEC: 264.95, -31.03 (1.33")
 
@@ -136,7 +136,7 @@ XMM observations with source in FoV:
 + **0886020501 - Alert. First det. Spectral.**
 
 
-## Source 9 - 4XMM J173409.6-322946 ##
+## Source 9 - [4XMM J173409.6-322946](http://xmm-catalog.irap.omp.eu/source/208860402010001) ##
 
 RA/DEC: 263.54, -32.5 (0.55")
 
@@ -156,7 +156,7 @@ XMM observations with source in FoV:
 + **0934201001**
 
 
-## Source 10 - 4XMM J173406.1-322857 ##
+## Source 10 - [4XMM J173406.1-322857](http://xmm-catalog.irap.omp.eu/source/208860402010020) ##
 
 RA/DEC: 263.53, -32.48 (2.25")
 
