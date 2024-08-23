@@ -10,7 +10,7 @@ For basic details of alert sources 1 - 10 and 21 - 76 see [[Galactic Plane MYHP 
 RA/DEC: 17:35:58, -33:01:17 (1.38")
 
 No SIMBAD association.  
-Gaia (within 6.90")
+Gaia sources (within 6.90")
 + 4054543479273066624 M_G 20.46, 1.725"
 + 4054543483576887296 M_G 20.45, 2.643" 
 + 4054543483568024704 M_G 20.05, 3.285"
@@ -18,7 +18,7 @@ Gaia (within 6.90")
 + 4054543483562931584 M_G 20.66, 4.913"
 + 4054543483581281792 M_G 20.68, 5.432"  
  
-2MASS (within 6.90")
+2MASS sources (within 6.90")
 + 17355788-3301174 M_J 14.27, 1.553"  
 
 No AllWISE sources within 6.90"
@@ -40,7 +40,7 @@ RA/DEC: 17:25:53, -34:16:54 (0.37")
 
 SIMBAD Star (2MASS J17255367-3416554)  
 No Gaia sources within 5"  
-2MASS (within 5") 
+2MASS sources (within 5") 
 + 17255322-3416509 M_J 16.83, 4.154"  
 
 No AllWISE sources within 5"
@@ -54,10 +54,10 @@ XMM observations with source in FoV:
 RA/DEC: 17:26:01, -34:16:21 (0.88")
 
 SIMBAD Star (2MASS J17260107-3416216)  
-Gaia (within 5")  
+Gaia sources (within 5")  
 + 5976041581831377920 M_G 17.18, 1.171"  
 
-2MASS (within 5") 
+2MASS sources (within 5") 
 + 17260107-3416216 M_J 12.85, 1.067"
 + 17260081-3416183 M_J 14.11, 3.563"  
 
@@ -72,12 +72,12 @@ XMM observations with source in FoV:
 RA/DEC: 17:24:42, -34:19:36 (0.45")
 
 SIMBAD Unknown (2MASS J17244188-3419364)  
-Gaia (within 5")
+Gaia sources (within 5")
 + 5976038321955178752 M_G 15.80, 1.006"
 + 5976038317656220160 M_G 18.07, 1.687"  
 + 5976038321951779456 M_G 19.58, 2.833"  
 
-2MASS (within 5")
+2MASS sources (within 5")
 + 17244208-3419361 M_J 13.60, 1.063"
 + 17244188-3419364 M_J 13.24, 1.469"  
 
@@ -93,7 +93,7 @@ RA/DEC: 17:24:41, -34:11:27 (0.95")
  
 SIMBAD Star (2MASS J17244173-3411299)  
 No Gaia sources within 5"  
-2MASS (within 5")
+2MASS sources (within 5")
 + 17244082-3411264 M_J 15.272, 2.178"
 
 No AllWISE sources within 5"
@@ -120,7 +120,7 @@ XMM observations with source in FoV:
 RA/DEC: 17:26:10, -34:15:00 (0.82")
 
 No SIMBAD association.  
-Gaia (within 5")  
+Gaia sources (within 5")  
 + 5975854424348709888 M_G 20.81, 1.996"  
 
 2MASS sources (within 5")
