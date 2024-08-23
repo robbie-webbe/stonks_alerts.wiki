@@ -11,23 +11,17 @@ RA/DEC: 17:35:58, -33:01:17 (1.38")
 
 No SIMBAD association.  
 Gaia (within 6.90")
-+ 4054543483562961792 M_G 19.54, 2.874"
-+ 4054543483581281792 M_G 20.68, 3.005" 
-+ 4054543483580343552 M_G 17.57, 3.917"
-+ 4054543483580344064 M_G 19.92, 3.986"
-+ 4054543483568028032 M_G 20.39, 5.402"
-+ 4054543483562947584 M_G 20.30, 6.161"
-+ 4054543483562942720 M_G 18.75, 6.400"
-+ 4054543479273066624 M_G 20.46, 6.448"
-+ 4054543483562970112 M_G 19.69, 6.816" 
++ 4054543479273066624 M_G 20.46, 1.725"
++ 4054543483576887296 M_G 20.45, 2.643" 
++ 4054543483568024704 M_G 20.05, 3.285"
++ 4054543483562931712 M_G 18.91, 4.475"
++ 4054543483562931584 M_G 20.66, 4.913"
++ 4054543483581281792 M_G 20.68, 5.432"  
  
 2MASS (within 6.90")
-+ 17355773-3301085 M_J 14.338, 3.855"
-+ 17355729-3301128 M_J 12.818, 3.887"
-+ 17355788-3301174 M_J 14.269, 6.495"  
++ 17355788-3301174 M_J 14.27, 1.553"  
 
-AllWISE (within 6.90")
-+ J173557.28-330114.9 M_W4 7.802, 4.995"
+No AllWISE sources within 6.90"
 
 XMM observations with source in FoV:
 + 0654190101
@@ -46,7 +40,9 @@ RA/DEC: 17:25:53, -34:16:54 (0.37")
 
 SIMBAD Star (2MASS J17255367-3416554)  
 No Gaia sources within 5"  
-No 2MASS sources within 5"  
+2MASS (within 5") 
++ 17255322-3416509 M_J 16.83, 4.154"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -58,8 +54,13 @@ XMM observations with source in FoV:
 RA/DEC: 17:26:01, -34:16:21 (0.88")
 
 SIMBAD Star (2MASS J17260107-3416216)  
-No Gaia sources within 5"  
-No 2MASS sources within 5"  
+Gaia (within 5")  
++ 5976041581831377920 M_G 17.18, 1.171"  
+
+2MASS (within 5") 
++ 17260107-3416216 M_J 12.85, 1.067"
++ 17260081-3416183 M_J 14.11, 3.563"  
+
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -72,15 +73,15 @@ RA/DEC: 17:24:42, -34:19:36 (0.45")
 
 SIMBAD Unknown (2MASS J17244188-3419364)  
 Gaia (within 5")
-+ 5976038248942325376 M_G 20.38, 2.938"
-+ 5976038248936881664 M_G 18.56, 4.615"  
++ 5976038321955178752 M_G 15.80, 1.006"
++ 5976038317656220160 M_G 18.07, 1.687"  
++ 5976038321951779456 M_G 19.58, 2.833"  
 
 2MASS (within 5")
-+ 17244331-3419454 M_J 15.511, 2.971"
-+ 17244348-3419510 M_J 12.569, 4.622"  
++ 17244208-3419361 M_J 13.60, 1.063"
++ 17244188-3419364 M_J 13.24, 1.469"  
 
-AllWISE (within 5")
-+ J172443.48-341950.8 M_W4 3.918, 4.521"
+No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + **0886040401 - Alert. High flux.**
@@ -91,13 +92,9 @@ XMM observations with source in FoV:
 RA/DEC: 17:24:41, -34:11:27 (0.95")
  
 SIMBAD Star (2MASS J17244173-3411299)  
-Gaia (within 5")
-+ 5976051275573217408 M_G 20.36, 2.897"
-+ 5976051271285732352 M_G 19.57, 4.345"  
-
+No Gaia sources within 5"  
 2MASS (within 5")
-+ 17244082-3411264 M_J 15.272, 2.478"
-+ 17244110-3411216 M_J 15.421, 4.427"  
++ 17244082-3411264 M_J 15.272, 2.178"
 
 No AllWISE sources within 5"
 
@@ -111,9 +108,7 @@ RA/DEC: 17:25:53, -34:17:31 (0.74")
 
 SIMBAD Unknown ([BGM2021] 409)  
 No Gaia sources within 5"  
-2MASS sources (within 5")
-+ 17255287-3417258 M_J 17.099, 2.122"  
-
+No 2MASS sources within 5"  
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
@@ -125,9 +120,12 @@ XMM observations with source in FoV:
 RA/DEC: 17:26:10, -34:15:00 (0.82")
 
 No SIMBAD association.  
-No Gaia sources within 5"  
+Gaia (within 5")  
++ 5975854424348709888 M_G 20.81, 1.996"  
+
 2MASS sources (within 5")
-+ 17260968-3414589 M_J 16.626, 1.501"  
++ 17261015-3415005 M_J 14.56, 1.978"  
++ 17260968-3414589 M_J 16.63, 4.096"  
 
 No AllWISE sources within 5"
 
@@ -170,12 +168,13 @@ XMM observations with source in FoV:
 RA/DEC: 17:28:16, -35:02:29 (0.90")
 
 No SIMBAD association.  
-No Gaia sources within 5"  
-2MASS sources (within 5")
-+ 17281661-3502244 M_J 15.719, 2.343"  
+Gaia sources (within 5")
++ 5975759076068976896 M_G 19.69, 2.010"  
 
-AllWISE sources (within 5")
-+ J172816.57-350223.8 M_W4 4.805, 2.711"
+2MASS sources (within 5")
++ 17281598-3502269 M_J 13.54, 2.088"  
+
+No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0150220101
