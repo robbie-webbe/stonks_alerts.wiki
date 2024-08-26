@@ -10,7 +10,15 @@ For basic details of alert sources 1 - 70 see [[Galactic Plane MYHP Alert Source
 RA/DEC: 17:42:23, -31:15:59 (1.23")
 
 No SIMBAD association.  
-No Gaia sources within 6.15"
+Gaia sources (within 6.15")
++ 4055121581865641856 M_G 18.36, 4.775"
+
+2MASS sources (within 6.15")
++ 17422275-3116012 M_J 15.51, 3.882"
++ 17422312-3116043 M_J 14.85, 5.598"
+
+AllWISE sources (within 6.15")
++ J174223.00-311603.1 M_W4 5.680, 4.143"
 
 XMM observations with source in FoV:
 + 0886011301
@@ -25,9 +33,12 @@ RA/DEC: 17:39:41, -29:29:37 (0.56")
 
 No SIMBAD association.  
 Gaia (within 5")
-+ 4057036553164966400 M_G 19.65, 2.536"
-+ 4057036557462601216 M_G 17.84, 3.948"
-+ 4057036557462601088 M_G 20.56, 4.143"
++ 4057036553166169600 M_G 18.41, 0.653"
+
+2MASS sources (within 5")
++ 17394096-2929374 M_J 13.45, 0.625"
+
+No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0304220301
@@ -42,7 +53,14 @@ RA/DEC: 17:39:24, -29:33:01 (1.07")
 
 No SIMBAD association.  
 Gaia (within 5.35")
-+ 4057030162253566336 M_G 16.38, 1.710"
++ 4057030162253566336 M_G 16.38, K, 0.727"
+
+2MASS sources
++ 17392398-2933017 M_J 12.25, 0.770"
++ 17392370-2932597 M_J 13.02, 4.093"
+
+AllWISE sources (within 5.35")
++ J173923.86-293302.9 M_W4 7.875, 2.617"
 
 XMM observations with source in FoV:
 + 0304220301
@@ -56,8 +74,9 @@ XMM observations with source in FoV:
 RA/DEC: 17:33:48, -32:28:37 (0.47")
 
 SIMBAD Unknown (2MASS J17334862-3228389)  
-Gaia (within 5")
-+ 4054634399435293184 M_G 20.14, 2.529"
+No Gaia sources within 5"  
+No 2MASS sources within 5"  
+No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0001730201
@@ -73,9 +92,12 @@ XMM observations with source in FoV:
 RA/DEC: 17:20:54, -37:13:34 (1.14")
 
 No SIMBAD association.
-Gaia (within 5.7")
-+ 5974399014541969024 M_G 18.05, 0.718"
-+ 5974398812676333312 M_G 19.87, 4.817"
+No Gaia sources within 5.7"  
+2MASS sources (within 5.7")
++ 17205366-3713367 M_J 12.98, 4.822"
+
+AllWISE sources (within 5.7")
++ J172053.66-371336.7 M_W4 >8.050, 4.829"
 
 XMM observations with source in FoV:
 + 0402040101
@@ -94,7 +116,11 @@ XMM observations with source in FoV:
 RA/DEC: 17:46:43, -29:28:29 (0.59")
 
 No SIMBAD association.
-No Gaia sources within 5"
+No Gaia sources within 5"  
+2MASS sources (within 5")
++ 17464326-2928298 M_J 15.93, 3.565"  
+
+No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0302883001
