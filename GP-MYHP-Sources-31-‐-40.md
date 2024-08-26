@@ -152,7 +152,7 @@ XMM observations with source in FoV:
 
 ## Source 37 - 4XMM J175949.9-235609 ##
 
-RA/DEC: 17:59:50, -23:56:08 (1.64")17595003-2356129
+RA/DEC: 17:59:50, -23:56:08 (1.64")  
 
 No SIMBAD association.  
 Gaia sources (within 8.2")
