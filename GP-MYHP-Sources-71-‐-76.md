@@ -91,7 +91,7 @@ XMM observations with source in FoV:
 
 RA/DEC: 17:20:54, -37:13:34 (1.14")
 
-No SIMBAD association.
+No SIMBAD association.  
 No Gaia sources within 5.7"  
 2MASS sources (within 5.7")
 + 17205366-3713367 M_J 12.98, 4.822"
