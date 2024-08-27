@@ -34,7 +34,7 @@ XMM observations with source in FoV:
 
 
 
-## Source 12 - 4XMM J172553.8-341654 ##
+## Source 12 - [4XMM J172553.8-341654](http://xmm-catalog.irap.omp.eu/source/208860404010015) ##
 
 RA/DEC: 17:25:53, -34:16:54 (0.37")
 
@@ -49,7 +49,7 @@ XMM observations with source in FoV:
 + **0886040401 - Alert. High flux. Spectral.**
 
 
-## Source 13 - 4XMM J172601.2-341621 ##
+## Source 13 - [4XMM J172601.2-341621](http://xmm-catalog.irap.omp.eu/source/208860404010023) ##
 
 RA/DEC: 17:26:01, -34:16:21 (0.88")
 
@@ -67,7 +67,7 @@ XMM observations with source in FoV:
 + **0886040401 - Alert. Low flux.**
 
 
-## Source 14 - 4XMM J172442.0-341936 ##
+## Source 14 - [4XMM J172442.0-341936](http://xmm-catalog.irap.omp.eu/source/208860404010024) ##
 
 RA/DEC: 17:24:42, -34:19:36 (0.45")
 
@@ -87,7 +87,7 @@ XMM observations with source in FoV:
 + **0886040401 - Alert. High flux.**
 
 
-## Source 15 - 4XMM J172441.7-341127 ##
+## Source 15 - [4XMM J172441.7-341127](http://xmm-catalog.irap.omp.eu/source/208860404010032) ##
 
 RA/DEC: 17:24:41, -34:11:27 (0.95")
  
@@ -102,7 +102,7 @@ XMM observations with source in FoV:
 + **0886040401 - Alert. Past variability.**
 
 
-## Source 16 - 4XMM J172553.2-341731 ##
+## Source 16 - [4XMM J172553.2-341731](http://xmm-catalog.irap.omp.eu/source/208860404010053) ##
 
 RA/DEC: 17:25:53, -34:17:31 (0.74")
 
@@ -115,7 +115,7 @@ XMM observations with source in FoV:
 + **0886040401 - Alert. High flux. Spectral.**
 
 
-## Source 17 - 4XMM J172610.4-341459 ##
+## Source 17 - [4XMM J172610.4-341459](http://xmm-catalog.irap.omp.eu/source/208860404010057) ##
 
 RA/DEC: 17:26:10, -34:15:00 (0.82")
 
@@ -135,7 +135,7 @@ XMM observations with source in FoV:
 + **0916811001**
 
 
-## Source 18 - 4XMM J172555.9-341233 ##
+## Source 18 - [4XMM J172555.8-341231](http://xmm-catalog.irap.omp.eu/source/208860404010059) ##
 
 RA/DEC: 17:25:55, -34:12:31 (0.94")
 
@@ -149,7 +149,7 @@ XMM observations with source in FoV:
 + **0916810201**
 
 
-## Source 19 - 4XMM J172600.8-341423 ##
+## Source 19 - [4XMM J172600.8-341423](http://xmm-catalog.irap.omp.eu/source/208860404010068) ##
 
 RA/DEC: 17:26:00, -34:14:23 (1.03")
 
@@ -163,7 +163,7 @@ XMM observations with source in FoV:
 + **0916810201**
 
 
-## Source 20 - 4XMM J172815.9-350230 ##
+## Source 20 - [4XMM J172815.9-350230](http://xmm-catalog.irap.omp.eu/source/208860407010008) ##
 
 RA/DEC: 17:28:16, -35:02:29 (0.90")
 
