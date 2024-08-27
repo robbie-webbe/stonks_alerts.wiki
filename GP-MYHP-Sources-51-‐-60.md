@@ -5,7 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 50 and 61 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 51 - 4XMM J174611.2-274028 ##
+## Source 51 - [4XMM J174611.2-274028]() ##
 
 RA/DEC: 17:46:11, -27:40:27 (2.26")
 
@@ -28,7 +28,7 @@ XMM observations with source in FoV:
 
 
 
-## Source 52 - 4XMM J173819.1-302355 ##
+## Source 52 - [4XMM J173819.1-302355](http://xmm-catalog.irap.omp.eu/source/205547201010003) ##
 
 RA/DEC: 17:38:19, -30:23:56 (0.59")
 
@@ -49,7 +49,7 @@ XMM observations with source in FoV:
 + **0886121201 - Alert. Past var. Spectral.**
 
 
-## Source 53 - 4XMM J173527.5-325554 ##
+## Source 53 - [4XMM J173527.5-325554](http://xmm-catalog.irap.omp.eu/source/206939002010001) ##
 
 RA/DEC: 17:35:27, -32:55:53 (0.48")
 
@@ -67,7 +67,7 @@ XMM observations with source in FoV:
 + **0916791201 - Alert. Past var. Spectral.**
 
 
-## Source 54 - 4XMM J173408.7-332848 ##
+## Source 54 - [4XMM J173408.7-332848]() ##
 
 RA/DEC: 17:34:08, -33:28:49 (6.17")
 
@@ -116,7 +116,7 @@ XMM observations with source in FoV:
 + **0916790501**
 
 
-## Source 55 - 4XMM J173155.0-332836 ##
+## Source 55 - [4XMM J173155.0-332836]() ##
 
 RA/DEC: 17:31:55, -33:28:37 (1.10")
 
@@ -139,7 +139,7 @@ XMM observations with source in FoV:
 + **0934200101**
 
 
-## Source 56 - 4XMM J173114.9-332559 ##
+## Source 56 - [4XMM J173114.9-332559]() ##
 
 RA/DEC: 17:31:14, -33:25:59 (0.63")
 
@@ -160,7 +160,7 @@ XMM observations with source in FoV:
 + **0934200101**
 
 
-## Source 57 - 4XMM J173147.1-335906 ##
+## Source 57 - [4XMM J173147.1-335906]() ##
 
 RA/DEC: 17:31:47, -33:59:06 (1.55")
 
@@ -196,7 +196,7 @@ XMM observations with source in FoV:
 + **0934210501**
 
 
-## Source 58 - 4XMM J173030.7-343220 ##
+## Source 58 - [4XMM J173030.7-343220](http://xmm-catalog.irap.omp.eu/source/208222101010001) ##
 
 RA/DEC: 17:30:30, -34:32:20 (0.25")
 
@@ -213,7 +213,7 @@ XMM observations with source in FoV:
 + **0916811901 - Alert. Low flux**
 
 
-## Source 59 - 4XMM J173013.2-343540 ##
+## Source 59 - [4XMM J173013.2-343540]() ##
 
 RA/DEC: 17:30:12, -34:35:39 (0.62")
 
@@ -232,7 +232,7 @@ XMM observations with source in FoV:
 + **0916811501**
 
 
-## Source 60 - 4XMM J173110.1-344043 ##
+## Source 60 - [4XMM J173110.1-344043]() ##
 
 RA/DEC: 17:31:10, -34:40:42 (2.06")
 
