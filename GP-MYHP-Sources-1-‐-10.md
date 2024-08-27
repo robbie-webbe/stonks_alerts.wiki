@@ -154,8 +154,8 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0001730201 - 2001-03-09
-+ 0001730301 - No source detection
-+ 0001730401 - No source detection
++ 0001730301 - 2001-03-09 - No source detection
++ 0001730401 - 2001-03-09 - No source detection
 + **0886040201 - 2022-10-03 - Alert. First det.**
 + **0934200401 - 2024-03-17**
 + **0934201001 - 2024-03-28**
@@ -182,8 +182,8 @@ No AllWISE sources within 11.25"
 
 XMM observations with source in FoV:
 + 0001730201 - 2001-03-09
-+ 0001730301 - No source detection
-+ 0001730401 - No source detection
++ 0001730301 - 2001-03-09 - No source detection
++ 0001730401 - 2001-03-09 - No source detection
 + **0886040201 - 2022-10-03 - Alert. First det. Spectral.**
 + **0934200401 - 2024-03-17**
 + **0934201001 - 2024-03-29**
