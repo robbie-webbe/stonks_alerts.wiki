@@ -39,7 +39,7 @@ XMM observations with source in FoV:
 + **0886070901**
 
 
-## Source 23 - 4XMM J172447.5-362403 ##
+## Source 23 - [4XMM J172447.6-362404](http://xmm-catalog.irap.omp.eu/source/202063804010013) ##
 
 RA/DEC: 17:24:47, -36:24:03 (0.57")  
 
@@ -70,7 +70,7 @@ XMM observations with source in FoV:
 + **0886071501**
 
 
-## Source 24 - 4XMM J172422.1-360805 ##
+## Source 24 - [4XMM J172422.1-360804](http://xmm-catalog.irap.omp.eu/source/204056402010022) ##
 
 RA/DEC: 17:24:22, -36:08:06 (0.75")
 
@@ -100,7 +100,7 @@ XMM observations with source in FoV:
 + **0886071501**
 
 
-## Source 25 - 4XMM J172452.6-361420 ##
+## Source 25 - [4XMM J172452.6-361420](http://xmm-catalog.irap.omp.eu/source/202063804010018) ##
 
 RA/DEC: 17:24:52, -36:14:21 (1.41")
 
@@ -126,7 +126,7 @@ XMM observations with source in FoV:
 + **0886071501**
 
 
-## Source 26 - 4XMM J172111.1-355507 ##
+## Source 26 - [4XMM J172111.1-355507]() ##
 
 RA/DEC: 17:21:11, -35:55:07 (0.66")
 
@@ -148,7 +148,7 @@ XMM observations with source in FoV:
 + **0886070901 - Alert. High flux. Spectral.**
 
 
-## Source 27 - 4XMM J172236.2-361514 ##
+## Source 27 - [4XMM J172236.2-361514]() ##
 
 RA/DEC: 17:22:36, -36:15:14 (0.66")
 
@@ -163,7 +163,7 @@ XMM observations with source in FoV:
 + **0886071001 - Alert. High flux. Sepctral.**
 
 
-## Source 28 - 4XMM J171932.1-360939 ##
+## Source 28 - [4XMM J171932.1-360939]() ##
 
 RA/DEC: 17:19:32, -36:09:40 (0.57")
 
@@ -181,7 +181,7 @@ XMM observations with source in FoV:
 + **0886080201 - Alert. High flux. Spectral.**
 
 
-## Source 29 - 4XMM J171940.2-360728 ##
+## Source 29 - [4XMM J171940.2-360728]() ##
 
 RA/DEC: 17:19:40, -36:07:30 (0.67")
 
@@ -197,7 +197,7 @@ XMM observations with source in FoV:
 + **0886080201 - Alert. High flux. Spectral.**
 
 
-## Source 30 - 4XMM J172406.7-372757 ##
+## Source 30 - [4XMM J172406.7-372757]() ##
 
 RA/DEC: 17:24:06, -37:27:56 (0.37")
 
