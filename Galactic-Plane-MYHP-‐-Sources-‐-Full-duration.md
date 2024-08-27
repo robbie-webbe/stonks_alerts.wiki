@@ -452,7 +452,7 @@ Spectral alert
 
 RA/DEC: 17:19:40, -36:07:30 (0.67")  
 Not in SIMBAD  
-No Gaia sources within 5"
+No Gaia sources within 5"  
 No 2MASS - 17194024-3607284 M_J 16.66, 3.312"  
 No AllWISE sources within 5"
 
@@ -1201,4 +1201,4 @@ Spectral alert
 + Observation 0934210301 Source 6
 
 
-Go to [[top|Galactic Plane MYHP ‐ Alerts ‐ Full duration]].
+Go to [[top|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
