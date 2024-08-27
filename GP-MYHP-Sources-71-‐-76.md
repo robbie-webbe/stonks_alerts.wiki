@@ -5,7 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 70 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 71 - ?4XMM J174223.3-311610? ##
+## Source 71 - [?4XMM J174223.3-311610?]() ##
 
 RA/DEC: 17:42:23, -31:15:59 (1.23")
 
@@ -21,13 +21,13 @@ AllWISE sources (within 6.15")
 + J174223.00-311603.1 M_W4 5.680, 4.143"
 
 XMM observations with source in FoV:
-+ 0886011301
-+ 0886020201
-+ 0934200701 - Alert. First det.
++ **0886011301 - 2021-04-05**
++ **0886020201 - 2021-04-03**
++ **0934200701 - 2024-03-19 - Alert. First det.**
 
 
 
-## Source 72 - ?4XMM J173941.1-292939? ##
+## Source 72 - [?4XMM J173941.1-292939?]() ##
 
 RA/DEC: 17:39:41, -29:29:37 (0.56")
 
@@ -41,13 +41,13 @@ Gaia (within 5")
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0304220301
-+ 0722550401
-+ 0886010101
-+ 0934200801 - Alert. First det.
++ 0304220301 - 2005-08-29
++ 0722550401 - 2016-02-26
++ **0886010101 - 2021-03-13**
++ **0934200801 - 2024-03-17 - Alert. First det.**
 
 
-## Source 73 - 4XMM J173923.9-293301 ##
+## Source 73 - [4XMM J173923.9-293301](http://xmm-catalog.irap.omp.eu/source/203042203010007) ##
 
 RA/DEC: 17:39:24, -29:33:01 (1.07")
 
@@ -63,13 +63,13 @@ AllWISE sources (within 5.35")
 + J173923.86-293302.9 M_W4 7.875, 2.617"
 
 XMM observations with source in FoV:
-+ 0304220301
-+ 0722550401
-+ 0886010101
-+ 0934200801 - Alert. Past var. Spectral.
++ 0304220301 - 2005-08-29
++ 0722550401 - 2016-02-26
++ **0886010101 - 2021-03-13**
++ **0934200801 - 2024-03-17 - Alert. Past var. Spectral.**
 
 
-## Source 74 - No 4XMM name ##
+## Source 74 - [No 4XMM name]() ##
 
 RA/DEC: 17:33:48, -32:28:37 (0.47")
 
@@ -79,15 +79,15 @@ No 2MASS sources within 5"
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0001730201
-+ 0001730301
-+ 0001730401
-+ 0886040201
-+ 0934200401
-+ 0934201001 - Alert. First det. Spectral.
++ 0001730201 - 2001-03-09
++ 0001730301 - 2001-03-09 - No source detection
++ 0001730401 - 2001-03-09 - No source detection
++ **0886040201 - 2022-10-04**
++ **0934200401 - 2024-03-17**
++ **0934201001 - 2024-03-28 - Alert. First det. Spectral.**
 
 
-## Source 75 - No XMM name ##
+## Source 75 - [No XMM name]() ##
 
 RA/DEC: 17:20:54, -37:13:34 (1.14")
 
@@ -100,18 +100,18 @@ AllWISE sources (within 5.7")
 + J172053.66-371336.7 M_W4 >8.050, 4.829"
 
 XMM observations with source in FoV:
-+ 0402040101
-+ 0902780101
-+ 0902780201
-+ 0902780501
-+ 0902780701
-+ 0902780901
-+ 0902781001
-+ 0902791101
-+ 0934210201 - Alert. Alert. High flux. Spectral.
++ 0402040101 - 2007-02-23
++ 0902780101 - 2022-09-01
++ 0902780201 - 2022-09-05
++ 0902780501 - 2023-03-02
++ 0902780701 - 2023-02-22
++ 0902780901 - 2022-09-01 - No source detection
++ 0902781001 - 2022-09-05 - No source detection
++ 0902791101 - 2023-03-01 - No source detection
++ **0934210201 - 2024-03-15 - Alert. High flux. Spectral.**
 
 
-## Source 76 - 4XMM J174643.8-292831 ##
+## Source 76 - [4XMM J174643.8-292831](http://xmm-catalog.irap.omp.eu/source/205110011010024) ##
 
 RA/DEC: 17:46:43, -29:28:29 (0.59")
 
@@ -123,10 +123,10 @@ No Gaia sources within 5"
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0302883001
-+ 0302884401
-+ 0504940601
-+ 0511001101
-+ 0511001201
-+ 0934210301 - Alert. High flux. Spectral.
++ 0302883001 - 2006-02-27
++ 0302884401 - 2006-09-09
++ 0504940601 - 2007-09-06
++ 0511001101 - 2008-03-04
++ 0511001201 - 2008-09-27
++ **0934210301 - 2024-04-06 - Alert. High flux. Spectral.**
 
