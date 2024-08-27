@@ -5,7 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 30 and 41 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 31 - 4XMM J172337.4-373443 ##
+## Source 31 - [4XMM J172337.4-373443]() ##
 
 RA/DEC: 17:23:37, -37:34:42 (1.06")
 
@@ -20,7 +20,7 @@ XMM observations with source in FoV:
 
 
 
-## Source 32 - 4XMM J174941.8-281700 ##
+## Source 32 - [4XMM J174941.8-281700](http://xmm-catalog.irap.omp.eu/source/204105804010005) ##
 
 RA/DEC: 17:49:41, -28:17:04 (1.89")
 
@@ -49,7 +49,7 @@ XMM observations with source in FoV:
 + **0886080701 - Alert. Past var. Spectral.**
 
 
-## Source 33 - 4XMM J175440.8-271954 ##
+## Source 33 - [4XMM J175440.8-271954](http://xmm-catalog.irap.omp.eu/source/208860810010007) ##
 
 RA/DEC: 17:54:40, -27:19:56 (0.84")
 
@@ -69,7 +69,7 @@ XMM observations with source in FoV:
 + **0886081401**
 
 
-## Source 34 - 4XMM J175448.0-262523 ##
+## Source 34 - [4XMM J175448.0-262523](http://xmm-catalog.irap.omp.eu/source/201480905010017) ##
 
 RA/DEC: 17:54:48, -26:25:22 (2.24")
 
@@ -99,7 +99,7 @@ XMM observations with source in FoV:
 + **0886081201 - Alert. Past var.**
 
 
-## Source 35 - 4XMM J175500.2-262101 ##
+## Source 35 - [4XMM J175500.2-262102](http://xmm-catalog.irap.omp.eu/source/206798104010010) ##
 
 RA/DEC: 17:55:00, -26:21:01 (1.68")
 
@@ -125,7 +125,7 @@ XMM observations with source in FoV:
 + **0886081201 - Alert. High flux. Spectral.**
 
 
-## Source 36 - 4XMM J175428.7-261603 ##
+## Source 36 - [4XMM J175428.7-261603](http://xmm-catalog.irap.omp.eu/source/207446001010121) ##
 
 RA/DEC: 17:54:28, -26:16:03 (1.22")
 
@@ -150,7 +150,7 @@ XMM observations with source in FoV:
 + **0886081301 - Alert. High flux.**
 
 
-## Source 37 - 4XMM J175949.9-235609 ##
+## Source 37 - [4XMM J175949.9-235609]() ##
 
 RA/DEC: 17:59:50, -23:56:08 (1.64")  
 
@@ -178,7 +178,7 @@ XMM observations with source in FoV:
 + **0932201101**
 
 
-## Source 38 - Source 38 - 4XMM J180046.0-240118 ##
+## Source 38 - Source 38 - [4XMM J180046.0-240118]() ##
 
 RA/DEC: 18:00:46, -24:01:17 (1.54")
 
@@ -199,7 +199,7 @@ XMM observations with source in FoV:
 + **0932201101**
 
 
-## Source 39 - 4XMM J180032.4-240234 ##
+## Source 39 - [4XMM J180032.6-240238](http://xmm-catalog.irap.omp.eu/source/205038501010171) ##
 
 RA/DEC: 18:00:32, -24:02:33 (2.13")
 
@@ -222,7 +222,7 @@ XMM observations with source in FoV:
 + **0932201101**
 
 
-## Source 40 - 4XMM J175328.4-244627 ##
+## Source 40 - [4XMM J175328.4-244627](http://xmm-catalog.irap.omp.eu/source/208409105010001) ##
 
 RA/DEC: 17:53:28, -24:46:27 (0.05")
 
