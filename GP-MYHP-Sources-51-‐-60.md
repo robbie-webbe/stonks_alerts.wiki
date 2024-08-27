@@ -5,7 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 50 and 61 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 51 - [4XMM J174611.2-274028]() ##
+## Source 51 - [4XMM J174611.2-274028](http://xmm-catalog.irap.omp.eu/source/208861211010052) ##
 
 RA/DEC: 17:46:11, -27:40:27 (2.26")
 
@@ -23,8 +23,8 @@ AllWISE sources (within 11.3")
 + 17461174-2740290 M_J 14.94, 10.09"  
 
 XMM observations with source in FoV:
-+ 0824930901
-+ **0886121101 - Alert. First det.**
++ 0824930901 - 2019-03-25
++ **0886121101 - 2023-10-03 - Alert. First det.**
 
 
 
@@ -43,10 +43,10 @@ AllWISE sources (within 5")
 + J173819.14-302354.8 M_W4 >8.246, 2.161"  
 
 XMM observations with source in FoV:
-+ 0554720101
-+ 0561580101
-+ **0886011201**
-+ **0886121201 - Alert. Past var. Spectral.**
++ 0554720101 - 2008-10-01
++ 0561580101 - 2009-03-11
++ **0886011201 - 2021-03-31**
++ **0886121201 - 2022-10-06 - Alert. Past var. Spectral.**
 
 
 ## Source 53 - [4XMM J173527.5-325554](http://xmm-catalog.irap.omp.eu/source/206939002010001) ##
@@ -59,15 +59,15 @@ No 2MASS sources within 5"
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0654190101
-+ 0693900201
-+ 0701230101
-+ 0701230701
-+ **0886040301**
-+ **0916791201 - Alert. Past var. Spectral.**
++ 0654190101 - 2011-03-06
++ 0693900201 - 2013-03-15
++ 0701230101 - 2013-03-29
++ 0701230701 - 2013-03-31
++ **0886040301 - 2022-10-06**
++ **0916791201 - 2023-02-26 - Alert. Past var. Spectral.**
 
 
-## Source 54 - [4XMM J173408.7-332848]() ##
+## Source 54 - [4XMM J173408.7-332848](http://xmm-catalog.irap.omp.eu/source/209167913010010) ##
 
 RA/DEC: 17:34:08, -33:28:49 (6.17")
 
@@ -108,15 +108,15 @@ AllWISE sources (within 30.85")
 + J173406.47-332825.6 M_W4 8.066, 30.15"  
 
 XMM observations with source in FoV:
-+ 0553850101
-+ 0653320101
-+ 0692960101
-+ 0770580601
-+ **0916791301 - Alert. First Det. Spectral.**
-+ **0916790501**
++ 0553850101 - 2009-03-09
++ 0653320101 - 2011-03-11
++ 0692960101 - 2013-03-24
++ 0770580601 - 2015-10-06
++ **0916791301 - 2023-02-26 - Alert. First Det. Spectral.**
++ **0916790501 - 2023-02-27**
 
 
-## Source 55 - [4XMM J173155.0-332836]() ##
+## Source 55 - [4XMM J173155.0-332836](http://xmm-catalog.irap.omp.eu/source/209168004010013) ##
 
 RA/DEC: 17:31:55, -33:28:37 (1.10")
 
@@ -132,14 +132,14 @@ Gaia sources (within 5.5")
 No AllWISE sources within 5.5"
 
 XMM observations with source in FoV:
-+ 0743610101
-+ **0916791101**
-+ **0916800401 - Alert. High flux. Spectral.**
-+ **0916800801**
-+ **0934200101**
++ 0743610101 - 2014-08-28
++ **0916791101 - 2023-02-26**
++ **0916800401 - 2023-03-29 - Alert. High flux. Spectral.**
++ **0916800801 - 2023-03-06**
++ **0934200101 - 2024-02-25**
 
 
-## Source 56 - [4XMM J173114.9-332559]() ##
+## Source 56 - [4XMM J173114.9-332559](http://xmm-catalog.irap.omp.eu/source/209168008010003) ##
 
 RA/DEC: 17:31:14, -33:25:59 (0.63")
 
@@ -153,14 +153,14 @@ Gaia sources (within 5")
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0743610101
-+ **0916800401**
-+ **0916800701**
-+ **0916800801 - Alert. First det.**
-+ **0934200101**
++ 0743610101 - 2014-08-28
++ **0916800401 - 2023-03-29**
++ **0916800701 - 2023-03-06**
++ **0916800801 - 2023-03-06 - Alert. First det.**
++ **0934200101 - 2024-02-25**
 
 
-## Source 57 - [4XMM J173147.1-335906]() ##
+## Source 57 - [4XMM J173147.1-335906](http://xmm-catalog.irap.omp.eu/source/209168109010036) ##
 
 RA/DEC: 17:31:47, -33:59:06 (1.55")
 
@@ -176,24 +176,24 @@ Gaia (within 7.75")
 No AllWISE sources within 7.75"  
 
 XMM observations with source in FoV:
-+ 0149810101
-+ 0671180201
-+ 0671180301
-+ 0671180401
-+ 0671180501
-+ 0671180601
-+ 0701190101
-+ 0824150201
-+ 0824150301
-+ 0824150401
-+ 0824150501
-+ 0824150601
-+ 0824150701
-+ 0831791401
-+ 0884860101
-+ **0916801001**
-+ **0916810901 - Alert. First det. Spectral.**
-+ **0934210501**
++ 0149810101 - 2002-10-03
++ 0671180201 - 2011-08-28 - No source detection
++ 0671180301 - 2011-09-05 - No source detection
++ 0671180401 - 2011-09-16 - No source detection
++ 0671180501 - 2011-09-27 - No source detection
++ 0671180601 - 2011-10-06 - No source detection
++ 0701190101 - 2013-10-02
++ 0824150201 - 2018-09-01
++ 0824150301 - 2018-09-08
++ 0824150401 - 2018-09-18
++ 0824150501 - 2018-09-25
++ 0824150601 - 2018-09-29
++ 0824150701 - 2018-10-06
++ 0831791401 - 2019-03-23
++ 0884860101 - 2021-09-10
++ **0916801001 - 2023-03-06**
++ **0916810901 - 2023-03-12 - Alert. First det. Spectral.**
++ **0934210501 - 2024-03-17**
 
 
 ## Source 58 - [4XMM J173030.7-343220](http://xmm-catalog.irap.omp.eu/source/208222101010001) ##
@@ -206,14 +206,14 @@ No 2MASS sources within 5"
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0822210101
-+ **0916810801**
-+ **0916811401 - Alert. Low flux. Spectral.**
-+ **0916811501 - Alert. Low flux. Spectral.**
-+ **0916811901 - Alert. Low flux**
++ 0822210101 - 2019-03-13
++ **0916810801 - 2023-08-31**
++ **0916811401 - 2023-08-31 - Alert. Low flux. Spectral.**
++ **0916811501 - 2023-03-27 - Alert. Low flux. Spectral.**
++ **0916811901 - 2023-09-29 - Alert. Low flux**
 
 
-## Source 59 - [4XMM J173013.2-343540]() ##
+## Source 59 - [4XMM J173013.2-343540](http://xmm-catalog.irap.omp.eu/source/208222101010011) ##
 
 RA/DEC: 17:30:12, -34:35:39 (0.62")
 
@@ -227,12 +227,12 @@ AllWISE sources (within 5")
 + J173011.89-343535.5 M_W4 >6.903, 3.708"
 
 XMM observations with source in FoV:
-+ 0822210101
-+ **0916811401 - Alert. High flux. Spectral.**
-+ **0916811501**
++ 0822210101 - 2019-03-13
++ **0916811401 - 2023-08-31 - Alert. High flux. Spectral.**
++ **0916811501 - 2023-03-27**
 
 
-## Source 60 - [4XMM J173110.1-344043]() ##
+## Source 60 - [4XMM J173110.1-344043](http://xmm-catalog.irap.omp.eu/source/206940301010048) ##
 
 RA/DEC: 17:31:10, -34:40:42 (2.06")
 
@@ -249,8 +249,8 @@ AllWISE sources (within 10.3")
 + J173110.52-344038.7 M_W4 >8.285, 7.250"
 
 XMM observations with source in FoV:
-+ 0679330101
-+ 0694030101
-+ 0722190201
-+ **0916811401 - Alert. High flux state.**
-+ **0916811501**
++ 0679330101 - 2012-03-02
++ 0694030101 - 2013-03-07
++ 0722190201 - 2014-02-24
++ **0916811401 - 2023-08-31 - Alert. High flux state.**
++ **0916811501 - 2023-03-27**
