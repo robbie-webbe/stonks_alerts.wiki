@@ -5,7 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 40 and 51 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 41 - 4XMM J175408.7-243825 ##
+## Source 41 - [4XMM J175408.7-243825]() ##
 
 RA/DEC: 17:54:08, -24:38:25 (1.18")
 
@@ -27,7 +27,7 @@ XMM observations with source in FoV:
 
 
 
-## Source 42 - 4XMM J180002.7-245941 ##
+## Source 42 - [4XMM J180002.7-245941]() ##
 
 RA/DEC: 18:00:02, -24:59:42 (3.75")
 
@@ -88,7 +88,7 @@ XMM observations with source in FoV:
 + **0886100201 - Alert. First det. Spectral.**
 
 
-## Source 44 - 4XMM J180026.5-244254 ##
+## Source 44 - [4XMM J180026.5-244254]() ##
 
 RA/DEC: 18:00:26, -24:42:53 (1.20")
 
@@ -103,7 +103,7 @@ XMM observations with source in FoV:
 + **0886100801 - Alert. First det. Spectral.**
 
 
-## Source 45 - 4XMM J180043.2-240149 ##
+## Source 45 - [4XMM J180043.2-240149](http://xmm-catalog.irap.omp.eu/source/205038501010174) ##
 
 RA/DEC: 18:00:43, -24:01:51 (0.84")
 
@@ -125,7 +125,7 @@ XMM observations with source in FoV:
 + **0932201101**
 
 
-## Source 46 - 4XMM J175812.3-234256 ##
+## Source 46 - [4XMM J175812.3-234256]() ##
 
 RA/DEC: 17:58:12, -23:42:59 (2.76")
 
@@ -155,7 +155,7 @@ XMM observations with source in FoV:
 + **0886110301 - Alert. First det. Spectral.**
 
 
-## Source 47 - 4XMM J180136.0-234204 ##
+## Source 47 - [4XMM J180136.0-234204]() ##
 
 RA/DEC: 18:01:36, -23:42:03 (1.06")
 
@@ -199,7 +199,7 @@ XMM observations with source in FoV:
 + **0886111401**
 
 
-## Source 49 - 4XMM J175136.8-275858 ##
+## Source 49 - [4XMM J175136.9-275858](http://xmm-catalog.irap.omp.eu/source/208861209010009) ##
 
 RA/DEC: 17:51:37, -27:58:59 (0.24")
 
@@ -220,7 +220,7 @@ XMM observations with source in FoV:
 
 
 
-## Source 50 - 4XMM J174659.5-275749 ##
+## Source 50 - [4XMM J174659.5-275749]() ##
 
 RA/DEC: 17:46:59, -27:57:50 (1.01")
 
