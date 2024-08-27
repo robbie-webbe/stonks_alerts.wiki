@@ -99,8 +99,8 @@ No AllWISE sources within 6"
 
 XMM observations with source in FoV:
 + 0103261901 - 2002-03-16
-+ **0886100301 - 2023-10-11**
 + **0886100801 - 2023-09-30 - Alert. First det. Spectral.**
++ **0886100301 - 2023-10-11**
 
 
 ## Source 45 - [4XMM J180043.2-240149](http://xmm-catalog.irap.omp.eu/source/205038501010174) ##
@@ -119,8 +119,8 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0503850101 - 2008-04-03
-+ **0886090501 - 2023-10-11**
 + **0886091501 - 2023-10-11 - No source detection**
++ **0886090501 - 2023-10-11**
 + **0886101301 - 2024-03-11 - Alert. High flux.**
 + **0932201101 - 2024-04-04**
 
@@ -151,8 +151,8 @@ AllWISE sources (within 13.8")
 XMM observations with source in FoV:
 + 0795750101 - 2018-09-03
 + **0886101201 - 2023-10-08**
-+ **0886110201 - 2024-03-16**
 + **0886110301 - 2023-10-10 - Alert. First det. Spectral.**
++ **0886110201 - 2024-03-16**
 
 
 ## Source 47 - [4XMM J180136.0-234204](http://xmm-catalog.irap.omp.eu/source/208860905010143) ##
@@ -170,11 +170,13 @@ Gaia sources (within 5.3")
 No AllWISE sources within 5.3"
 
 XMM observations with source in FoV:
-+ **0886090501 - 2023-10-11**
 + **0886091501 - 2023-10-11 - No source detection**
-+ **0886110401 - 2023-10-13**
-+ **0886110501 - 2023-10-13 - Alert. Low flux.**
++ **0886090501 - 2023-10-11**
 + **0886111401 - 2023-10-13 - No source detection**
++ **0886110501 - 2023-10-13 - Alert. Low flux.**
++ **0886110401 - 2023-10-13**
+
+
 
 
 ## Source 48 - No 4XMM name ##
@@ -191,12 +193,12 @@ Gaia sources (within 6.1")
 No AllWISE sources within 6.1"  
 
 XMM observations with source in FoV:
-+ 0135742401 - 2003-03-20
 + 0145970101 - 2002-09-23
++ 0135742401 - 2003-03-20
 + 0145970401 - 2003-10-07
++ **0886111401 - 2023-10-13 - No source detection**
 + **0886110501 - 2023-10-13**
 + **0886110901 - 2024-04-02 - Alert. First det. Spectral.**
-+ **0886111401 - 2023-10-13 - No source detection**
 
 
 ## Source 49 - [4XMM J175136.9-275858](http://xmm-catalog.irap.omp.eu/source/208861209010009) ##
@@ -214,10 +216,9 @@ Gaia sources (within 5")
 No AllWISE sources within 5"  
 
 XMM observations with source in FoV:
-+ **0886080801 - 2023-04-03**
 + **0886120901 - 2022-10-08**
 + **0886121001 - 2022-10-08 - Alert. High flux. Spectral.**
-
++ **0886080801 - 2023-04-03**
 
 
 ## Source 50 - [4XMM J174659.5-275749](http://xmm-catalog.irap.omp.eu/source/208861211010002) ##
