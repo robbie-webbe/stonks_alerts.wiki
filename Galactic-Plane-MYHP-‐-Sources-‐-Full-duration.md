@@ -119,8 +119,8 @@ Low flux state
 
 RA/DEC: 17:39:47, -31:01:51 (1.33")  
 Not in SIMBAD  
-No Gaia sources within 6.65" 
-No 2MASS sources within 6.65"
+No Gaia sources within 6.65"  
+No 2MASS sources within 6.65"  
 No AllWISE sources within 6.65"
 
 First detection  
