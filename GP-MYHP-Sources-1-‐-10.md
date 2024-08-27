@@ -23,8 +23,8 @@ Gaia sources (within 5")
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0304220301
-+ **0886010101 - Alert. First detection. Spectral.**
++ 0304220301 - 2005-08-29
++ **0886010101 - 2021-03-13 - Alert. First detection. Spectral.**
 
 
 ## Source 2 - [4XMM J174525.0-304750](http://xmm-catalog.irap.omp.eu/source/208860104010003) ##
@@ -42,9 +42,9 @@ Gaia sources (within 5")
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0103261301
-+ 0782170601
-+ **0886010401 - Alert. First detection. Spectral.**
++ 0103261301 - 2001-03-21
++ 0782170601 - 2017-04-03
++ **0886010401 - 2021-03-17 - Alert. First detection. Spectral.**
 
 
 ## Source 3 - [4XMM J174555.4-304240](http://xmm-catalog.irap.omp.eu/source/208860104010004) ##
@@ -60,9 +60,9 @@ No 2MASS sources within 5"
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0103261301
-+ 0782170601
-+ **0886010401 - Alert. First detection. Spectral.**
++ 0103261301 - 2001-03-22
++ 0782170601 - 2017-04-03
++ **0886010401 - 2021-03-17 - Alert. First detection. Spectral.**
 
 
 ## Source 4 - [4XMM J174623.4-303758](http://xmm-catalog.irap.omp.eu/source/208860104010009) ##
@@ -75,8 +75,8 @@ No 2MASS sources within 5"
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0103261301
-+ **0886010401 - Alert. High flux. Spectral.**
++ 0103261301 - 2001-03-21
++ **0886010401 - 2021-03-16 - Alert. High flux. Spectral.**
 
 
 ## Source 5 - [4XMM J174405.0-303952](http://xmm-catalog.irap.omp.eu/source/208860105010003) ##
@@ -92,8 +92,8 @@ No Gaia sources within 5"
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0782170601
-+ **0886010501 - Alert. First detection. Spectral**
++ 0782170601 - 2017-04-03
++ **0886010501 - 2021-03-17 - Alert. First detection. Spectral**
 
 
 ## Source 6 - [4XMM J173841.4-301458](http://xmm-catalog.irap.omp.eu/source/205547201010050) ##
@@ -110,15 +110,15 @@ Gaia sources (within 5")
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
-+ 0554720101
-+ 0561580101
-+ **0886010801 - Alert. High flux. Spectral.**
-+ **0886121201 - Alert. High flux. Spectral.**
++ 0554720101 - 2008-10-01
++ 0561580101 - 2009-03-11
++ **0886010801 - 2021-03-25 - Alert. High flux. Spectral.**
++ **0886121201 - 2022-10-06 - Alert. High flux. Spectral.**
 
 
 ## Source 7 - [4XMM J173959.5-303847](http://xmm-catalog.irap.omp.eu/source/208860110010010) ##
 
-RA/DEC: 17:39:59, 30:38:46 (1.17")
+RA/DEC: 17:39:59, -30:38:46 (1.17")
 
 SIMBAD Star (HD 316176)  
 No Gaia sources within 5.85"  
@@ -126,7 +126,7 @@ No 2MASS sources within 5.85"
 No AllWISE sources within 5.85"
 
 XMM observations with source in FoV:
-+ **0886011001 - Alert. Low flux.**
++ **0886011001 - 2021-03-28 - Alert. Low flux.**
 
 
 ## Source 8 - [4XMM J173947.4-310152](http://xmm-catalog.irap.omp.eu/source/208860205010023) ##
@@ -139,8 +139,8 @@ No 2MASS sources within 6.65"
 No AllWISE sources within 6.65"
 
 XMM observations with source in FoV:
-+ 0301730101
-+ **0886020501 - Alert. First det. Spectral.**
++ 0301730101 - 2006-03-05
++ **0886020501 - 2021-09-10 - Alert. First det. Spectral.**
 
 
 ## Source 9 - [4XMM J173409.6-322946](http://xmm-catalog.irap.omp.eu/source/208860402010001) ##
@@ -153,12 +153,12 @@ No 2MASS sources within 5"
 No AllWISE sources within 5"  
 
 XMM observations with source in FoV:
-+ 0001730201
-+ 0001730301
-+ 0001730401
-+ **0886040201 - Alert. First det.**
-+ **0934200401**
-+ **0934201001**
++ 0001730201 - 2001-03-09
++ 0001730301 - No source detection
++ 0001730401 - No source detection
++ **0886040201 - 2022-10-03 - Alert. First det.**
++ **0934200401 - 2024-03-17**
++ **0934201001 - 2024-03-28**
 
 
 ## Source 10 - [4XMM J173406.1-322857](http://xmm-catalog.irap.omp.eu/source/208860402010020) ##
@@ -181,9 +181,9 @@ Gaia sources (within 11.25")
 No AllWISE sources within 11.25"  
 
 XMM observations with source in FoV:
-+ 0001730201
-+ 0001730301
-+ 0001730401
-+ **0886040201 - Alert. First det. Spectral.**
-+ **0934200401**
-+ **0934201001**
++ 0001730201 - 2001-03-09
++ 0001730301 - No source detection
++ 0001730401 - No source detection
++ **0886040201 - 2022-10-03 - Alert. First det. Spectral.**
++ **0934200401 - 2024-03-17**
++ **0934201001 - 2024-03-29**
