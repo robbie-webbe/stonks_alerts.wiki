@@ -5,7 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 10 and 21 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 11 - 4XMM J173558.1-330116 ##
+## Source 11 - [4XMM J173558.1-330116](http://xmm-catalog.irap.omp.eu/source/208860403010015) ##
 
 RA/DEC: 17:35:58, -33:01:17 (1.38")
 
