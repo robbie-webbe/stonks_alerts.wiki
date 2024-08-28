@@ -32,6 +32,8 @@ XMM observations with source in FoV:
 + **0916791201 - 2023-02-26**
 + **0916790301 - 2023-03-26**
 
+Other X-ray observations
++ No Chandra
 
 
 ## Source 12 - [4XMM J172553.8-341654](http://xmm-catalog.irap.omp.eu/source/208860404010015) ##
@@ -47,6 +49,9 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + **0886040401 - 2022-09-28 - Alert. High flux. Spectral.**
+
+Other X-ray observations
++ No Chandra
 
 
 ## Source 13 - [4XMM J172601.2-341621](http://xmm-catalog.irap.omp.eu/source/208860404010023) ##
@@ -65,6 +70,9 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + **0886040401 - 2022-09-28 - Alert. Low flux.**
+
+Other X-ray observations
++ No Chandra
 
 
 ## Source 14 - [4XMM J172442.0-341936](http://xmm-catalog.irap.omp.eu/source/208860404010024) ##
@@ -86,6 +94,9 @@ No AllWISE sources within 5"
 XMM observations with source in FoV:
 + **0886040401 - 2022-09-28 - Alert. High flux.**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 15 - [4XMM J172441.7-341127](http://xmm-catalog.irap.omp.eu/source/208860404010032) ##
 
@@ -101,6 +112,9 @@ No AllWISE sources within 5"
 XMM observations with source in FoV:
 + **0886040401 - 2022-09-28 - Alert. Past variability.**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 16 - [4XMM J172553.2-341731](http://xmm-catalog.irap.omp.eu/source/208860404010053) ##
 
@@ -113,6 +127,9 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + **0886040401 - 2022-09-28 - Alert. High flux. Spectral.**
+
+Other X-ray observations
++ No Chandra
 
 
 ## Source 17 - [4XMM J172610.4-341459](http://xmm-catalog.irap.omp.eu/source/208860404010057) ##
@@ -134,6 +151,9 @@ XMM observations with source in FoV:
 + **0916810201 - 2023-03-08**
 + **0916811001 - 2023-03-13**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 18 - [4XMM J172555.8-341231](http://xmm-catalog.irap.omp.eu/source/208860404010059) ##
 
@@ -148,6 +168,9 @@ XMM observations with source in FoV:
 + **0886040401 - 2022-09-28 - Alert. Past var.**
 + **0916810201 - 2023-03-08**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 19 - [4XMM J172600.8-341423](http://xmm-catalog.irap.omp.eu/source/208860404010068) ##
 
@@ -161,6 +184,9 @@ No AllWISE sources within 5.15"
 XMM observations with source in FoV:
 + **0886040401 - 2022-09-28 - Alert. Past var. Spectral.**
 + **0916810201 - 2023-03-08**
+
+Other X-ray observations
++ No Chandra
 
 
 ## Source 20 - [4XMM J172815.9-350230](http://xmm-catalog.irap.omp.eu/source/208860407010008) ##
@@ -181,3 +207,5 @@ XMM observations with source in FoV:
 + **0886040701 - 2022-09-30 - Alert. First det. Spectral.**
 + **0886040601 - 2022-10-04**
 
+Other X-ray observations
++ No Chandra
