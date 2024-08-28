@@ -25,6 +25,8 @@ XMM observations with source in FoV:
 + 0840910501 - 2019-03-22
 + **0886090801 - 2023-10-02 - Alert. First det. Spectral.**
 
+Other X-ray observations
++ No Chandra
 
 
 ## Source 42 - [4XMM J180002.7-245941](http://xmm-catalog.irap.omp.eu/source/208860912010217) ##
@@ -68,6 +70,9 @@ XMM observations with source in FoV:
 + **0886091201 - 2023-10-11 - Alert. First det. Spectral.**
 + **0886100301 - 2023-10-11**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 43 - No 4XMM name ##
 
@@ -87,6 +92,9 @@ XMM observations with source in FoV:
 + **0886091101 - 2023-10-04**
 + **0886100201 - 2023-10-08 - Alert. First det. Spectral.**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 44 - [4XMM J180026.5-244254](http://xmm-catalog.irap.omp.eu/source/208861008010263) ##
 
@@ -101,6 +109,9 @@ XMM observations with source in FoV:
 + 0103261901 - 2002-03-16
 + **0886100801 - 2023-09-30 - Alert. First det. Spectral.**
 + **0886100301 - 2023-10-11**
+
+Other X-ray observations
++ No Chandra
 
 
 ## Source 45 - [4XMM J180043.2-240149](http://xmm-catalog.irap.omp.eu/source/205038501010174) ##
@@ -123,6 +134,9 @@ XMM observations with source in FoV:
 + **0886090501 - 2023-10-11**
 + **0886101301 - 2024-03-11 - Alert. High flux.**
 + **0932201101 - 2024-04-04**
+
+Other X-ray observations
++ No Chandra
 
 
 ## Source 46 - [4XMM J175812.3-234256](http://xmm-catalog.irap.omp.eu/source/208861103010051) ##
@@ -154,6 +168,9 @@ XMM observations with source in FoV:
 + **0886110301 - 2023-10-10 - Alert. First det. Spectral.**
 + **0886110201 - 2024-03-16**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 47 - [4XMM J180136.0-234204](http://xmm-catalog.irap.omp.eu/source/208860905010143) ##
 
@@ -176,7 +193,8 @@ XMM observations with source in FoV:
 + **0886110501 - 2023-10-13 - Alert. Low flux.**
 + **0886110401 - 2023-10-13**
 
-
+Other X-ray observations
++ No Chandra
 
 
 ## Source 48 - No 4XMM name ##
@@ -200,6 +218,9 @@ XMM observations with source in FoV:
 + **0886110501 - 2023-10-13**
 + **0886110901 - 2024-04-02 - Alert. First det. Spectral.**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 49 - [4XMM J175136.9-275858](http://xmm-catalog.irap.omp.eu/source/208861209010009) ##
 
@@ -220,6 +241,9 @@ XMM observations with source in FoV:
 + **0886121001 - 2022-10-08 - Alert. High flux. Spectral.**
 + **0886080801 - 2023-04-03**
 
+Other X-ray observations
++ No Chandra
+
 
 ## Source 50 - [4XMM J174659.5-275749](http://xmm-catalog.irap.omp.eu/source/208861211010002) ##
 
@@ -239,3 +263,6 @@ XMM observations with source in FoV:
 + 0112970201 - 2000-09-23
 + 0144220101 - 2003-03-12
 + **0886121101 - 2023-10-03 - Alert. First det. Spectral.**
+
+Other X-ray observations
++ No Chandra
