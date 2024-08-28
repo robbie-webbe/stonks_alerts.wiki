@@ -296,6 +296,6 @@ XMM observations with source in FoV:
 + **0916811501 - 2023-03-27**
 
 Other X-ray observations
-+ 9139 Chandra
-+ 11234 Chandra
-+ 22423 Chandra
++ 9139 Chandra 2008-04-28
++ 11234 Chandra 2010-05-18
++ 22423 Chandra 2021-04-07
