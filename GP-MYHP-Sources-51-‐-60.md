@@ -27,7 +27,8 @@ XMM observations with source in FoV:
 + **0886121101 - 2023-10-03 - Alert. First det.**
 
 Other X-ray observations
-+ No Chandra
++ 24066 Chandra 2022-06-15
++ 24195 Chandra 2022-06-30
 
 
 ## Source 52 - [4XMM J173819.1-302355](http://xmm-catalog.irap.omp.eu/source/205547201010003) ##
@@ -51,7 +52,9 @@ XMM observations with source in FoV:
 + **0886121201 - 2022-10-06 - Alert. Past var. Spectral.**
 
 Other X-ray observations
-+ No Chandra
++ 1908 Chandra 2001-10-15
++ 24083 Chandra 2022-04-05
++ 24148 Chandra 2022-09-24
 
 
 ## Source 53 - [4XMM J173527.5-325554](http://xmm-catalog.irap.omp.eu/source/206939002010001) ##
@@ -72,7 +75,7 @@ XMM observations with source in FoV:
 + **0916791201 - 2023-02-26 - Alert. Past var. Spectral.**
 
 Other X-ray observations
-+ No Chandra
++ 9050 Chandra 2009-02-06
 
 
 ## Source 54 - [4XMM J173408.7-332848](http://xmm-catalog.irap.omp.eu/source/209167913010010) ##
@@ -124,7 +127,12 @@ XMM observations with source in FoV:
 + **0916790501 - 2023-02-27**
 
 Other X-ray observations
-+ No Chandra
++ 678 Chandra 1999-10-24
++ 674 Chandra 2000-08-02
++ 16694 Chandra 2015-05-22
++ 20195 Chandra 2018-04-30
++ 22392 Chandra 2020-05-04
++ 23242 Chandra 2020-05-04
 
 
 ## Source 55 - [4XMM J173155.0-332836](http://xmm-catalog.irap.omp.eu/source/209168004010013) ##
@@ -213,7 +221,13 @@ XMM observations with source in FoV:
 + **0934210501 - 2024-03-17**
 
 Other X-ray observations
-+ No Chandra
++ 2748 Chandra 2002-03-04
++ 6568 Chandra 2006-07-17
++ 6567 Chandra 2006-07-18
++ 7371 Chandra 2006-07-22
++ 19452 Chandra 2017-07-05
++ 20106 Chandra 2017-07-08
++ 20107 Chandra 2017-07-09
 
 
 ## Source 58 - [4XMM J173030.7-343220](http://xmm-catalog.irap.omp.eu/source/208222101010001) ##
@@ -282,4 +296,6 @@ XMM observations with source in FoV:
 + **0916811501 - 2023-03-27**
 
 Other X-ray observations
-+ No Chandra
++ 9139 Chandra
++ 11234 Chandra
++ 22423 Chandra
