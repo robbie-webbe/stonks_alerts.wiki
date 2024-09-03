@@ -24,7 +24,7 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0304220301 - 2005-08-29
-+ **0886010101 - 2021-03-13 - Alert. First detection. Spectral. 2.58 x 10^{-13}**
++ **0886010101 - 2021-03-13 - Alert. First detection. Spectral. $2.58 x 10^{-13}$**
 
 Other X-ray observations
 + 8680 Chandra - 2008-05-18
