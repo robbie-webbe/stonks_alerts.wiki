@@ -23,7 +23,7 @@ AllWISE sources (within 6.15")
 XMM observations with source in FoV:
 + **0886011301 - 2021-04-05**
 + **0886020201 - 2021-04-03**
-+ **0934200701 - 2024-03-19 - Alert. First det.**
++ **0934200701 - 2024-03-19 - Alert. First det.** $3.76 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 24174 Chandra 2022-08-29
@@ -47,7 +47,7 @@ XMM observations with source in FoV:
 + 0304220301 - 2005-08-29
 + 0722550401 - 2016-02-26
 + **0886010101 - 2021-03-13**
-+ **0934200801 - 2024-03-17 - Alert. First det.**
++ **0934200801 - 2024-03-17 - Alert. First det.** $2.00 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 18993 Chandra 2017-05-19
@@ -77,7 +77,7 @@ XMM observations with source in FoV:
 + 0304220301 - 2005-08-29
 + 0722550401 - 2016-02-26
 + **0886010101 - 2021-03-13**
-+ **0934200801 - 2024-03-17 - Alert. Past var. Spectral.**
++ **0934200801 - 2024-03-17 - Alert. Past var. Spectral.** $4.17 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 665 Chandra 2000-05-31
@@ -104,7 +104,7 @@ XMM observations with source in FoV:
 + 0001730401 - 2001-03-09 - No source detection
 + **0886040201 - 2022-10-04**
 + **0934200401 - 2024-03-17**
-+ **0934201001 - 2024-03-28 - Alert. First det. Spectral.**
++ **0934201001 - 2024-03-28 - Alert. First det. Spectral.** $8.22 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + No Chandra
@@ -131,7 +131,7 @@ XMM observations with source in FoV:
 + 0902780901 - 2022-09-01 - No source detection
 + 0902781001 - 2022-09-05 - No source detection
 + 0902791101 - 2023-03-01 - No source detection
-+ **0934210201 - 2024-03-15 - Alert. High flux. Spectral.**
++ **0934210201 - 2024-03-15 - Alert. High flux. Spectral.** $2.07 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 10520 Chandra 2009-06-19
@@ -154,7 +154,7 @@ XMM observations with source in FoV:
 + 0504940601 - 2007-09-06
 + 0511001101 - 2008-03-04
 + 0511001201 - 2008-09-27
-+ **0934210301 - 2024-04-06 - Alert. High flux. Spectral.**
++ **0934210301 - 2024-04-06 - Alert. High flux. Spectral.** $2.55 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 6198 Chandra 2005-06-05
