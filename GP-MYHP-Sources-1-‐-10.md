@@ -53,7 +53,7 @@ No AllWISE sources within 5"
 XMM observations with source in FoV:
 + 0103261301 - 2001-03-21
 + 0782170601 - 2017-04-03
-+ **0886010401 - 2021-03-17 - Alert. First detection. Spectral. $2.46 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886010401 - 2021-03-17 - Alert. First detection. Spectral.** $2.46 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 8748 Chandra - 2008-05-15
@@ -78,7 +78,7 @@ No AllWISE sources within 5"
 XMM observations with source in FoV:
 + 0103261301 - 2001-03-22
 + 0782170601 - 2017-04-03
-+ **0886010401 - 2021-03-17 - Alert. First detection. Spectral. $8.99 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886010401 - 2021-03-17 - Alert. First detection. Spectral.** $8.99 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 8748 Chandra 2008-05-15
@@ -100,7 +100,7 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0103261301 - 2001-03-21
-+ **0886010401 - 2021-03-16 - Alert. High flux. Spectral. $1.60 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886010401 - 2021-03-16 - Alert. High flux. Spectral.** $1.60 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 8747 Chandra 2008-05-15
@@ -122,7 +122,7 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0782170601 - 2017-04-03
-+ **0886010501 - 2021-03-17 - Alert. First detection. Spectral. $4.57 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886010501 - 2021-03-17 - Alert. First detection. Spectral.** $4.57 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 24122 Chandra 2022-04-13
@@ -147,8 +147,8 @@ No AllWISE sources within 5"
 XMM observations with source in FoV:
 + 0554720101 - 2008-10-01
 + 0561580101 - 2009-03-11
-+ **0886010801 - 2021-03-25 - Alert. High flux. Spectral. $2.08 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
-+ **0886121201 - 2022-10-06 - Alert. High flux. Spectral. $2.35 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886010801 - 2021-03-25 - Alert. High flux. Spectral.** $2.08 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
++ **0886121201 - 2022-10-06 - Alert. High flux. Spectral.** $2.35 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 1908 Chandra 2001-10-15
@@ -167,7 +167,7 @@ No 2MASS sources within 5.85"
 No AllWISE sources within 5.85"
 
 XMM observations with source in FoV:
-+ **0886011001 - 2021-03-28 - Alert. Low flux. $2.75 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886011001 - 2021-03-28 - Alert. Low flux.** $2.75 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 24120 Chandra 2022-04-13
@@ -188,7 +188,7 @@ No AllWISE sources within 6.65"
 
 XMM observations with source in FoV:
 + 0301730101 - 2006-03-05
-+ **0886020501 - 2021-09-10 - Alert. First det. Spectral. $4.12 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886020501 - 2021-09-10 - Alert. First det. Spectral.** $4.12 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 2687 Chandra 2002-05-07
@@ -209,7 +209,7 @@ XMM observations with source in FoV:
 + 0001730201 - 2001-03-09
 + 0001730301 - 2001-03-09 - No source detection
 + 0001730401 - 2001-03-09 - No source detection
-+ **0886040201 - 2022-10-03 - Alert. First det. $1.85 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886040201 - 2022-10-03 - Alert. First det.** $1.85 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0934200401 - 2024-03-17**
 + **0934201001 - 2024-03-28**
 
@@ -240,9 +240,9 @@ XMM observations with source in FoV:
 + 0001730201 - 2001-03-09
 + 0001730301 - 2001-03-09 - No source detection
 + 0001730401 - 2001-03-09 - No source detection
-+ **0886040201 - 2022-10-03 - Alert. First det. Spectral. $1.54 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
-+ **0934200401 - 2024-03-17 - Alert. First det. Spectral. $5.02 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
-+ **0934201001 - 2024-03-29 - Alert. First det. Spectral. $3.03 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$ **
++ **0886040201 - 2022-10-03 - Alert. First det. Spectral.** $1.54 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
++ **0934200401 - 2024-03-17 - Alert. First det. Spectral.** $5.02 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
++ **0934201001 - 2024-03-29 - Alert. First det. Spectral.** $3.03 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + No Chandra
