@@ -24,7 +24,7 @@ AllWISE sources (within 11.3")
 
 XMM observations with source in FoV:
 + 0824930901 - 2019-03-25
-+ **0886121101 - 2023-10-03 - Alert. First det.**
++ **0886121101 - 2023-10-03 - Alert. First det.** $9.50 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 24066 Chandra 2022-06-15
@@ -49,7 +49,7 @@ XMM observations with source in FoV:
 + 0554720101 - 2008-10-01
 + 0561580101 - 2009-03-11
 + **0886011201 - 2021-03-31**
-+ **0886121201 - 2022-10-06 - Alert. Past var. Spectral.**
++ **0886121201 - 2022-10-06 - Alert. Past var. Spectral.** $5.04 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 1908 Chandra 2001-10-15
@@ -72,7 +72,7 @@ XMM observations with source in FoV:
 + 0701230101 - 2013-03-29
 + 0701230701 - 2013-03-31
 + **0886040301 - 2022-10-06**
-+ **0916791201 - 2023-02-26 - Alert. Past var. Spectral.**
++ **0916791201 - 2023-02-26 - Alert. Past var. Spectral.** $2.38 \times 10^{-12} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + 9050 Chandra 2009-02-06
@@ -123,7 +123,7 @@ XMM observations with source in FoV:
 + 0653320101 - 2011-03-11
 + 0692960101 - 2013-03-24
 + 0770580601 - 2015-10-06
-+ **0916791301 - 2023-02-26 - Alert. First Det. Spectral.**
++ **0916791301 - 2023-02-26 - Alert. First Det. Spectral.** $1.61 \times 10^{-12} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0916790501 - 2023-02-27**
 
 Other X-ray observations
@@ -153,7 +153,7 @@ No AllWISE sources within 5.5"
 XMM observations with source in FoV:
 + 0743610101 - 2014-08-28
 + **0916791101 - 2023-02-26**
-+ **0916800401 - 2023-03-29 - Alert. High flux. Spectral.**
++ **0916800401 - 2023-03-29 - Alert. High flux. Spectral.** $6.49 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0916800801 - 2023-03-06**
 + **0934200101 - 2024-02-25**
 
@@ -178,7 +178,7 @@ XMM observations with source in FoV:
 + 0743610101 - 2014-08-28
 + **0916800401 - 2023-03-29**
 + **0916800701 - 2023-03-06**
-+ **0916800801 - 2023-03-06 - Alert. First det.**
++ **0916800801 - 2023-03-06 - Alert. First det.** $2.95 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0934200101 - 2024-02-25**
 
 Other X-ray observations
@@ -217,7 +217,7 @@ XMM observations with source in FoV:
 + 0831791401 - 2019-03-23
 + 0884860101 - 2021-09-10
 + **0916801001 - 2023-03-06**
-+ **0916810901 - 2023-03-12 - Alert. First det. Spectral.**
++ **0916810901 - 2023-03-12 - Alert. First det. Spectral.** $1.54 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0934210501 - 2024-03-17**
 
 Other X-ray observations
@@ -242,9 +242,9 @@ No AllWISE sources within 5"
 XMM observations with source in FoV:
 + 0822210101 - 2019-03-13
 + **0916810801 - 2023-08-31**
-+ **0916811401 - 2023-08-31 - Alert. Low flux. Spectral.**
-+ **0916811501 - 2023-03-27 - Alert. Low flux. Spectral.**
-+ **0916811901 - 2023-09-29 - Alert. Low flux**
++ **0916811401 - 2023-08-31 - Alert. Low flux. Spectral.** $1.68 \times 10^{-12} \text{erg s}^{-1} \text{cm}^{-2}$
++ **0916811501 - 2023-03-27 - Alert. Low flux. Spectral.** $1.73 \times 10^{-12} \text{erg s}^{-1} \text{cm}^{-2}$
++ **0916811901 - 2023-09-29 - Alert. Low flux** $2.40 \times 10^{-12} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
 + No Chandra
@@ -265,7 +265,7 @@ AllWISE sources (within 5")
 
 XMM observations with source in FoV:
 + 0822210101 - 2019-03-13
-+ **0916811401 - 2023-08-31 - Alert. High flux. Spectral.**
++ **0916811401 - 2023-08-31 - Alert. High flux. Spectral.** $9.76 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0916811501 - 2023-03-27**
 
 Other X-ray observations
@@ -292,7 +292,7 @@ XMM observations with source in FoV:
 + 0679330101 - 2012-03-02
 + 0694030101 - 2013-03-07
 + 0722190201 - 2014-02-24
-+ **0916811401 - 2023-08-31 - Alert. High flux state.**
++ **0916811401 - 2023-08-31 - Alert. High flux state.** $2.43 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0916811501 - 2023-03-27**
 
 Other X-ray observations
