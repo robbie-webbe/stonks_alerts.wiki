@@ -5,99 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 40 and 51 - 76 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 41 - [4XMM J175408.7-243825](http://xmm-catalog.irap.omp.eu/source/208860908010022) ##
-
-RA/DEC: 17:54:08, -24:38:25 (1.18")
-
-No SIMBAD association.  
-Gaia sources (within 5.9")
-+ 4067641686409533312 M_G 18.38, 1.474"
-+ 4067641690717858048 M_G 18.41, 3.255"
-+ 4067641690762865024 M_G 19.43, 5.735"
-
-2MASS sources (within 5.9")
-+ 17540801-2438281 M_J 12.62, 3.169"
-
-AllWISE sources (within 5.9")
-+ J175408.02-243828.8 M_W4 >8.445, 3.888"  
-
-XMM observations with source in FoV:
-+ 0840910501 - 2019-03-22
-+ **0886090801 - 2023-10-02 - Alert. First det. Spectral.** $2.82 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
-
-Other X-ray observations
-+ No Chandra
-
-
-## Source 42 - [4XMM J180002.7-245941](http://xmm-catalog.irap.omp.eu/source/208860912010217) ##
-
-RA/DEC: 18:00:02, -24:59:42 (3.75")
-
-No SIMBAD association.  
-Gaia sources (within 18.75")
-+ 4064471936147442944 M_G 19.99, 4.866"
-+ 4064471936147435264 M_G 19.97, 7.465"
-+ 4064471936145355776 M_G 19.90, 8.153"
-+ 4064471931828671616 M_G 18.66, 9.451"
-+ 4064471931828667776 M_G 17.14, 10.28"
-+ 4064471936145366272 M_G 18.52, 11.26"
-+ 4064471936145374464 M_G 18.97, 11.27"
-+ 4064471936151206400 M_G 20.92, 12.23"
-+ 4064471936149424256 M_G 20.64, 12.50"
-+ 4064471936145350016 M_G 18.90, 12.75"
-+ 8 other  
-
-2MASS sources (within 18.75")
-+ 18000158-2459351 M_J 16.30, 8.878"
-+ 18000129-2459441 M_J 14.99, 9.819"
-+ 18000165-2459510 M_J 16.88, 10.13"
-+ 18000259-2459484 M_J 14.48, 10.36"
-+ 18000240-2459312 M_J 13.93, 12.10"
-+ 18000294-2459409 M_J 12.45, 12.84"
-+ 18000275-2459335 M_J 15.27, 13.35"
-+ 18000103-2459477 M_J 14.89, 14.25"
-+ 18000256-2459548 M_J 15.39, 14.96"
-+ 18000273-2459286 M_J 14.98, 16.72"
-+ 18000164-2459581 M_J 16.95, 16.86"
-
-AllWISE sources (within 18.75")
-+ J180001.20-245945.1 M_W4 >8.17, 11.23"
-+ J180002.40-245931.0 M_W4 >7.57, 12.28"
-+ J180002.94-245940.6 M_W4 >7.72, 12.94"  
-
-XMM observations with source in FoV:
-+ 0103261901 - 2002-03-16
-+ **0886091201 - 2023-10-11 - Alert. First det. Spectral.** $6.11 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
-+ **0886100301 - 2023-10-11**
-
-Other X-ray observations
-+ No Chandra
-
-
-## Source 43 - No 4XMM name ##
-
-RA/DEC: 17:56:49, -25:15:07 (0.52")
-
-No SIMBAD association.  
-Gaia sources (within 5")
-+ 4067361349622041984 M_G 16.09, F, 2.699"  
-
-2MASS sources (within 5")
-+ 17564890-2515090 M_J 14.07, 2.445"  
-
-No AllWISE sources within 5"  
-
-XMM observations with source in FoV:
-+ 0830190401 - 2018-04-08
-+ **0886091101 - 2023-10-04**
-+ **0886100201 - 2023-10-08 - Alert. First det. Spectral.** $2.95 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
-
-Other X-ray observations
-+ 8564 Chandra 2007-07-06
-+ 10084 Chandra 2009-07-27
-
-
-## Source 44 - [4XMM J180026.5-244254](http://xmm-catalog.irap.omp.eu/source/208861008010263) ##
+## Source 41 - [4XMM J180026.5-244254](http://xmm-catalog.irap.omp.eu/source/208861008010263) ##
 
 RA/DEC: 18:00:26, -24:42:53 (1.20")
 
@@ -115,7 +23,7 @@ Other X-ray observations
 + 753 Chandra 2000-04-12
 
 
-## Source 45 - [4XMM J180043.2-240149](http://xmm-catalog.irap.omp.eu/source/205038501010174) ##
+## Source 42 - [4XMM J180043.2-240149](http://xmm-catalog.irap.omp.eu/source/205038501010174) ##
 
 RA/DEC: 18:00:43, -24:01:51 (0.84")
 
@@ -140,7 +48,7 @@ Other X-ray observations
 + 10997 Chandra 2010-07-30
 
 
-## Source 46 - [4XMM J175812.3-234256](http://xmm-catalog.irap.omp.eu/source/208861103010051) ##
+## Source 43 - [4XMM J175812.3-234256](http://xmm-catalog.irap.omp.eu/source/208861103010051) ##
 
 RA/DEC: 17:58:12, -23:42:59 (2.76")
 
@@ -173,7 +81,7 @@ Other X-ray observations
 + 20173 Chandra 2018-08-23
 
 
-## Source 47 - [4XMM J180136.0-234204](http://xmm-catalog.irap.omp.eu/source/208860905010143) ##
+## Source 44 - [4XMM J180136.0-234204](http://xmm-catalog.irap.omp.eu/source/208860905010143) ##
 
 RA/DEC: 18:01:36, -23:42:03 (1.06")
 
@@ -198,7 +106,7 @@ Other X-ray observations
 + No Chandra
 
 
-## Source 48 - No 4XMM name ##
+## Source 45 - No 4XMM name ##
 
 RA/DEC: 18:02:26, -23:25:37 (1.22")
 
@@ -223,7 +131,7 @@ Other X-ray observations
 + No Chandra
 
 
-## Source 49 - [4XMM J175136.9-275858](http://xmm-catalog.irap.omp.eu/source/208861209010009) ##
+## Source 46 - [4XMM J175136.9-275858](http://xmm-catalog.irap.omp.eu/source/208861209010009) ##
 
 RA/DEC: 17:51:37, -27:58:59 (0.24")
 
@@ -248,7 +156,7 @@ Other X-ray observations
 + 24220 Chandra 2022-07-24
 
 
-## Source 50 - [4XMM J174659.5-275749](http://xmm-catalog.irap.omp.eu/source/208861211010002) ##
+## Source 47 - [4XMM J174659.5-275749](http://xmm-catalog.irap.omp.eu/source/208861211010002) ##
 
 RA/DEC: 17:46:59, -27:57:50 (1.01")
 
@@ -273,3 +181,99 @@ Other X-ray observations
 + 24191 Chandra 2022-03-12
 + 24134 Chandra 2022-04-13
 + 24062 Chandra 2022-05-26
+
+
+## Source 48 - [4XMM J173819.1-302355](http://xmm-catalog.irap.omp.eu/source/205547201010003) ##
+
+RA/DEC: 17:38:19, -30:23:56 (0.59")
+
+No SIMBAD association.  
+Gaia sources (within 5")
++ 4055466867195979392 M_G 11.89, B, 1.615"  
+
+2MASS sources (within 5")
++ 17381910-3023549 M_J 10.63, 1.756"  
+
+AllWISE sources (within 5")
++ J173819.14-302354.8 M_W4 >8.246, 2.161"  
+
+XMM observations with source in FoV:
++ 0554720101 - 2008-10-01
++ 0561580101 - 2009-03-11
++ **0886011201 - 2021-03-31**
++ **0886121201 - 2022-10-06 - Alert. Past var. Spectral.** $5.04 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
+
+Other X-ray observations
++ 1908 Chandra 2001-10-15
++ 24083 Chandra 2022-04-05
++ 24148 Chandra 2022-09-24
+
+
+## Source 49 - [4XMM J173527.5-325554](http://xmm-catalog.irap.omp.eu/source/206939002010001) ##
+
+RA/DEC: 17:35:27, -32:55:53 (0.48")
+
+SIMBAD CompactObject (IGR J17354-3255)  
+No Gaia sources within 5"  
+No 2MASS sources within 5"  
+No AllWISE sources within 5"
+
+XMM observations with source in FoV:
++ 0654190101 - 2011-03-06
++ 0693900201 - 2013-03-15
++ 0701230101 - 2013-03-29
++ 0701230701 - 2013-03-31
++ **0886040301 - 2022-10-06**
++ **0916791201 - 2023-02-26 - Alert. Past var. Spectral.** $2.38 \times 10^{-12} \text{erg s}^{-1} \text{cm}^{-2}$
+
+Other X-ray observations
++ 9050 Chandra 2009-02-06
+
+
+## Source 50 - [4XMM J173408.7-332848](http://xmm-catalog.irap.omp.eu/source/209167913010010) ##
+
+RA/DEC: 17:34:08, -33:28:49 (6.17")
+
+No SIMBAD association.  
+Gaia (within 30.85")
++ 4054413358939411328 M_G 18.99, 3.314"
++ 4054413363240066304 M_G 19.50, 3.894"
++ 4054413328880315392 M_G 19.16, 5.419"
++ 4054413363245681408 M_G 20.76, 5.975"
++ 4054413363240022144 M_G 18.44, 6.720"
++ 4054413363248340352 M_G 20.94, 7.160"
++ 4054413363240074112 M_G 19.31, 8.863"
++ 4054413363240004480 M_G 19.24, 9.093"
++ 4054413363240004352 M_G 20.37, 9.421"
++ 4054413324586658816 M_G 19.09, 10.23"
++ 131 other  
+
+2MASS sources (within 30.85")
++ 17340789-3328458 M_J 13.21, 3.416" 
++ 17340754-3328575 M_J 13.40, 10.25"
++ 17340881-3328512 M_J 13.73, 10.39"
++ 17340832-3329017 M_J 14.00, 13.39"
++ 17340914-3328448 M_J 12.27, 14.89"
++ 17340874-3328364 M_J 14.01, 15.59"
++ 17340672-3328499 M_J 13.44, 16.01"
++ 17340698-3328388 M_J 14.03, 16.22"
++ 17340898-3329014 M_J 14.24, 17.55"
++ 17340933-3328549 M_J 11.54, 17.79"
++ 23 other  
+
+AllWISE sources (within 30.85")
++ J173407.88-332845.9 M_W4 >7.593, 3.403"
++ J173409.21-332844.6 M_W4 8.092, 15.47"
++ J173409.33-332855.2 M_W4 >7.491, 17.87"
++ J173406.27-332844.1 M_W4 5.861, 22.13"
++ J173407.28-332827.9 M_W4 7.477, 22.83"
++ J173408.69-332826.1 M_W4 7.709, 24.47"
++ J173406.47-332825.6 M_W4 8.066, 30.15"  
+
+XMM observations with source in FoV:
++ 0553850101 - 2009-03-09
++ 0653320101 - 2011-03-11
++ 0692960101 - 2013-03-24
++ 0770580601 - 2015-10-06
++ **0916791301 - 2023-02-26 - Alert. First Det. Spectral.** $1.61 \times 10^{-12} \text{erg s}^{-1} \text{cm}^{-2}$
++ **0916790501 - 2023-02-27**
