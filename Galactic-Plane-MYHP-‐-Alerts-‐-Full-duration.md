@@ -14,7 +14,7 @@ For a listing of the basic details on these alerts see [[Galactic Plane MYHP Ale
 
 Total Alerts: 141
 
-Real alerts (Total alerts): 84 (141)
+Real alerts (Total alerts): 79 (141)
 
 Unique sources (Real alerts): 76 (84)
 
@@ -22,7 +22,7 @@ Unique sources (Real alerts): 76 (84)
 ### Alert classification ###
 
 
-Real first detection alerts (Total first detection alerts): 31 (88)
+Real first detection alerts (Total first detection alerts): 26 (88)
 
 High state alerts (Total high state alerts): 29
 
@@ -30,7 +30,7 @@ Low state alerts (Total low state alerts): 15
 
 Past variability alerts: 9
 
-Real alerts with additional spectral alert (Total spectral alerts): 59 (116)
+Real alerts with additional spectral alert (Total spectral alerts): 55 (116)
 
 
 ### Alert Listing ###
