@@ -164,7 +164,7 @@ Spectral alert
 
 
 
-### [[Source 12 - 4XMM J172553.8-341654|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 11 - 4XMM J172553.8-341654|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:25:53, -34:16:54 (0.37")  
 SIMBAD Star (2MASS J17255367-3416554)  
@@ -180,7 +180,7 @@ Spectral alert
 
 
 
-### [[Source 13 - 4XMM J172601.2-341621|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 12 - 4XMM J172601.2-341621|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:26:01, -34:16:21 (0.88")  
 SIMBAD Star (2MASS J17260107-3416216)  
@@ -195,7 +195,7 @@ Low flux state
 
 
 
-### [[Source 14 - 4XMM J172442.0-341936|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 13 - 4XMM J172442.0-341936|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:24:42, -34:19:36 (0.45")  
 SIMBAD Unknown (2MASS J17244188-3419364)  
@@ -210,7 +210,7 @@ High flux state
 
 
 
-### [[Source 15 - 4XMM J172441.7-341127|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 14 - 4XMM J172441.7-341127|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:24:41, -34:11:27 (0.95")  
 SIMBAD Star (2MASS J17244173-3411299)  
@@ -225,7 +225,7 @@ Past variability
 
 
 
-### [[Source 16 - 4XMM J172553.2-341731|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 15 - 4XMM J172553.2-341731|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:25:53, -34:17:31 (0.74")  
 SIMBAD Unknown ([BGM2021] 409)  
@@ -241,7 +241,7 @@ Spectral alert
 
 
 
-### [[Source 17 - 4XMM J172610.4-341459|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 16 - 4XMM J172610.4-341459|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:26:10, -34:15:00 (0.82")  
 Not in SIMBAD  
@@ -257,7 +257,7 @@ Spectral alert
 
 
 
-### [[Source 18 - 4XMM J172555.9-341233|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 17 - 4XMM J172555.9-341233|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:25:55, -34:12:31 (0.94")  
 Not in SIMBAD  
@@ -272,7 +272,7 @@ Past variability
 
 
 
-### [[Source 19 - 4XMM J172600.8-341423|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 18 - 4XMM J172600.8-341423|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:26:00, -34:14:23 (1.03")  
 SIMBAD Unknown (2MASS J17260064-3414270)  
@@ -288,7 +288,7 @@ Spectral alert
 
 
 
-### [[Source 20 - 4XMM J172815.9-350230|GP MYHP Sources 11 ‐ 20]] ###
+### [[Source 19 - 4XMM J172815.9-350230|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:28:16, -35:02:29 (0.90")  
 Not in SIMBAD  
@@ -304,7 +304,7 @@ Spectral alert
 
 
 
-### [[Source 21 - 4XMM J172558.5-353231|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 20 - 4XMM J172558.5-353231|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:25:58, -35:32:30 (1.36")  
 SIMBAD CompactObject (SV* HV 7898)  
@@ -320,7 +320,7 @@ Past variability/Low flux state
 
 
 
-### [[Source 22 - 4XMM J172107.8-355012|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 21 - 4XMM J172107.8-355012|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:21:07, -35:50:14 (1.26")  
 SIMBAD Star (2MASS J17210777-3550123)  
@@ -335,7 +335,7 @@ High flux state
 
 
 
-### [[Source 23 - 4XMM J172447.5-362403|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 22 - 4XMM J172447.5-362403|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:24:47, -36:24:03 (0.57")  
 Not in SIMBAD  
@@ -351,7 +351,7 @@ Spectral alert
 
 
 
-### [[Source 24 - 4XMM J172422.1-360805|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 23 - 4XMM J172422.1-360805|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:24:22, -36:08:06 (0.75")  
 SIMBAD Unknown (GPSR5 351.527-0.134)  
@@ -367,7 +367,7 @@ Spectral alert
 
 
 
-### [[Source 25 - 4XMM J172452.6-361420|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 24 - 4XMM J172452.6-361420|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:24:52, -36:14:21 (1.41")  
 Not in SIMBAD  
@@ -383,7 +383,7 @@ Spectral alert
 
 
 
-### [[Source 26 - 4XMM J172111.1-355507|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 25 - 4XMM J172111.1-355507|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:21:11, -35:55:07 (0.66")  
 SIMBAD Star (2MASS J17211117-3555083)  
@@ -400,7 +400,7 @@ Spectral alert
 
 
 
-### [[Source 27 - 4XMM J172236.2-361514|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 26 - 4XMM J172236.2-361514|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:22:36, -36:15:14 (0.66")  
 Not in SIMBAD  
@@ -416,7 +416,7 @@ Spectral alert
 
 
 
-### [[Source 28 - 4XMM J171932.1-360939|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 27 - 4XMM J171932.1-360939|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:19:32, -36:09:40 (0.57")  
 Not in SIMBAD  
@@ -432,7 +432,7 @@ Spectral alert
 
 
 
-### [[Source 29 - 4XMM J171940.2-360728|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 28 - 4XMM J171940.2-360728|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:19:40, -36:07:30 (0.67")  
 Not in SIMBAD  
@@ -448,7 +448,7 @@ Spectral alert
 
 
 
-### [[Source 30 - 4XMM J172406.7-372757|GP MYHP Sources 21 ‐ 30]] ###
+### [[Source 29 - 4XMM J172406.7-372757|GP MYHP Sources 21 ‐ 30]] ###
 
 RA/DEC: 17:24:06, -37:27:56 (0.37")  
 SIMBAD Unknown (SCR J1724-3727)  
@@ -464,7 +464,7 @@ Spectral alert
 
 
 
-### [[Source 31 - 4XMM J172337.4-373443|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 30 - 4XMM J172337.4-373443|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 17:23:37, -37:34:42 (1.06")  
 SIMBAD Star (2MASS J17233751-3734419)  
@@ -479,7 +479,7 @@ Low flux state
 
 
 
-### [[Source 32 - 4XMM J174941.8-281700|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 31 - 4XMM J174941.8-281700|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 17:49:41, -28:17:04 (1.89")  
 Not in SIMBAD  
@@ -495,7 +495,7 @@ Spectral alert
 
 
 
-### [[Source 33 - 4XMM J175440.8-271954|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 32 - 4XMM J175440.8-271954|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 17:54:40, -27:19:56 (0.84")  
 Not in SIMBAD  
@@ -511,7 +511,7 @@ Spectral alert
 
 
 
-### [[Source 34 - 4XMM J175448.0-262523|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 33 - 4XMM J175448.0-262523|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 17:54:48, -26:25:22 (2.24")  
 Not in SIMBAD  
@@ -526,7 +526,7 @@ Past variability
 
 
 
-### [[Source 35 - 4XMM J175500.2-262101|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 34 - 4XMM J175500.2-262101|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 17:55:00, -26:21:01 (1.68")  
 Not in SIMBAD  
@@ -542,7 +542,7 @@ Spectral alert
 
 
 
-### [[Source 36 - 4XMM J175428.7-261603|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 35 - 4XMM J175428.7-261603|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 17:54:28, -26:16:03 (1.22")  
 Not in SIMBAD  
@@ -557,7 +557,7 @@ High flux state
 
 
 
-### [[Source 38 - 4XMM J180046.0-240118|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 36 - 4XMM J180046.0-240118|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 18:00:46, -24:01:17 (1.54")  
 Not in SIMBAD  
@@ -573,7 +573,7 @@ Spectral alert
 
 
 
-### [[Source 39 - 4XMM J180032.4-240234|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 37 - 4XMM J180032.4-240234|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 18:00:32, -24:02:33 (2.13")  
 SIMBAD Star (AGAL G005.911-00.387)  
@@ -589,7 +589,7 @@ Spectral alert
 
 
 
-### [[Source 40 - 4XMM J175328.4-244627|GP MYHP Sources 31 ‐ 40]] ###
+### [[Source 38 - 4XMM J175328.4-244627|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 17:53:28, -24:46:27 (0.05")  
 SIMBAD Star (HD 162718)  
@@ -604,7 +604,7 @@ High flux state
 
 
 
-### [[Source 41 - 4XMM J175408.7-243825|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 39 - 4XMM J175408.7-243825|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 17:54:08, -24:38:25 (1.18")  
 Not in SIMBAD  
@@ -620,7 +620,7 @@ Spectral alert
 
 
 
-### [[Source 43 - No 4XMM name|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 40 - No 4XMM name|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 17:56:49, -25:15:07 (0.52")  
 Not in SIMBAD  
@@ -636,7 +636,7 @@ Spectral alert
 
 
 
-### [[Source 44 - 4XMM J180026.5-244254|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 41 - 4XMM J180026.5-244254|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 18:00:26, -24:42:53 (1.20")  
 Not in SIMBAD  
@@ -652,7 +652,7 @@ Spectral alert
 
 
 
-### [[Source 45 - 4XMM J180043.2-240149|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 42 - 4XMM J180043.2-240149|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 18:00:43, -24:01:51 (0.84")  
 Not in SIMBAD  
@@ -667,7 +667,7 @@ High flux state
 
 
 
-### [[Source 46 - 4XMM J175812.3-234256|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 43 - 4XMM J175812.3-234256|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 17:58:12, -23:42:59 (2.76")  
 Not in SIMBAD  
@@ -683,7 +683,7 @@ Spectral alert
 
 
 
-### [[Source 47 - 4XMM J180136.0-234204|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 44 - 4XMM J180136.0-234204|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 18:01:36, -23:42:03 (1.06")  
 Not in SIMBAD  
@@ -698,7 +698,7 @@ Low flux state
 
 
 
-### [[Source 48 - No 4XMM name|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 45 - No 4XMM name|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 18:02:26, -23:25:37 (1.22")  
 Not in SIMBAD  
@@ -714,7 +714,7 @@ Spectral alert
 
 
 
-### [[Source 49 - 4XMM J175136.8-275858|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 46 - 4XMM J175136.8-275858|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 17:51:37, -27:58:59 (0.24")  
 Not in SIMBAD  
@@ -730,7 +730,7 @@ Spectral alert
 
 
 
-### [[Source 50 - 4XMM J174659.5-275749|GP MYHP Sources 41 ‐ 50]] ###
+### [[Source 47 - 4XMM J174659.5-275749|GP MYHP Sources 41 ‐ 50]] ###
 
 RA/DEC: 17:46:59, -27:57:50 (1.01")  
 Not in SIMBAD  
@@ -746,7 +746,7 @@ Spectral alert
 
 
 
-### [[Source 52 - 4XMM J173819.1-302355|GP MYHP Sources 51 ‐ 60]] ###
+### [[Source 48 - 4XMM J173819.1-302355|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:38:19, -30:23:56 (0.59")  
 Not in SIMBAD  
@@ -762,7 +762,7 @@ Spectral alert
 
 
 
-### [[Source 53 - 4XMM J173527.5-325554|GP MYHP Sources 51 ‐ 60]] ###
+### [[Source 49 - 4XMM J173527.5-325554|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:35:27, -32:55:53 (0.48")  
 SIMBAD CompactObject (IGR J17354-3255)  
@@ -778,7 +778,7 @@ Spectral alert
 
 
 
-### [[Source 54 - 4XMM J173408.7-332848|GP MYHP Sources 51 ‐ 60]] ###
+### [[Source 50 - 4XMM J173408.7-332848|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:34:08, -33:28:49 (6.17")  
 Not in SIMBAD  
@@ -794,7 +794,7 @@ Spectral alert
 
 
 
-### [[Source 55 - 4XMM J173155.0-332836|GP MYHP Sources 51 ‐ 60]] ###
+### [[Source 51 - 4XMM J173155.0-332836|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:31:55, -33:28:37 (1.10")  
 Not in SIMBAD  
@@ -810,7 +810,7 @@ Spectral alert
 
 
 
-### [[Source 56 - 4XMM J173114.9-332559|GP MYHP Sources 51 ‐ 60]] ###
+### [[Source 52 - 4XMM J173114.9-332559|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:31:14, -33:25:59 (0.63")  
 Not in SIMBAD  
@@ -825,7 +825,7 @@ First detection
 
 
 
-### [[Source 58 - 4XMM J173030.7-343220|GP MYHP Sources 51 ‐ 60]] ###
+### [[Source 53 - 4XMM J173030.7-343220|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:30:30, -34:32:20 (0.25")  
 SIMBAD Unknown (V* V1017 Sco)  
@@ -843,7 +843,7 @@ Spectral alert
 
 
 
-### [[Source 59 - 4XMM J173013.2-343540|GP MYHP Sources 51 ‐ 60]] ###
+### [[Source 54 - 4XMM J173013.2-343540|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:30:12, -34:35:39 (0.62")  
 Not in SIMBAD  
@@ -859,7 +859,7 @@ Spectral alert
 
 
 
-### [[Source 60 - 4XMM J173110.1-344043|GP MYHP Sources 51 ‐ 60]] ###
+### [[Source 55 - 4XMM J173110.1-344043|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:31:10, -34:40:42 (2.06")  
 Not in SIMBAD  
@@ -874,7 +874,7 @@ High flux state
 
 
 
-### [[Source 61 - 4XMM J173009.3-343643|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 56 - 4XMM J173009.3-343643|GP MYHP Sources 61 ‐ 70]] ###
 
 RA/DEC: 17:30:09, -34:36:44 (0.28")  
 SIMBAD Unknown (SWIFT J1729.9-3437)  
@@ -890,7 +890,7 @@ Spectral alert
 
 
 
-### [[Source 62 - 4XMM J174952.6-270535|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 57 - 4XMM J174952.6-270535|GP MYHP Sources 61 ‐ 70]] ###
 
 RA/DEC: 17:49:52, -27:05:35 (1.22")  
 Not in SIMBAD  
@@ -906,7 +906,7 @@ Spectral alert
 
 
 
-### [[Source 63 - 4XMM J175208.6-271028|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 58 - 4XMM J175208.6-271028|GP MYHP Sources 61 ‐ 70]] ###
 
 RA/DEC: 17:52:08, -27:10:28 (0.57")  
 SIMBAD Star (HD 314680B)  
@@ -923,7 +923,7 @@ Spectral alert
 
 
 
-### [[Source 64 - 4XMM J175033.4-264858|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 59 - 4XMM J175033.4-264858|GP MYHP Sources 61 ‐ 70]] ###
 
 RA/DEC: 17:50:33, -26:48:58 (0.25")  
 SIMBAD Unknown (IRAS 17474-2648)  
@@ -939,7 +939,7 @@ Spectral alert
 
 
 
-### [[Source 65 - 4XMM J175316.7-265249|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 60 - 4XMM J175316.7-265249|GP MYHP Sources 61 ‐ 70]] ###
 
 RA/DEC: 17:53:16, -26:52:50 (0.74")  
 SIMBAD Unknown (SWIFT J175317.1-265250)  
@@ -954,7 +954,7 @@ Low flux state
 
 
 
-### [[Source 66 - 4XMM J175221.8-262811|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 61 - 4XMM J175221.8-262811|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:52:21, -26:28:11 (0.39")  
 Not in SIMBAD  
@@ -969,7 +969,7 @@ First detection
 
 
 
-### [[Source 67 - 4XMM J175239.8-263850|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 62 - 4XMM J175239.8-263850|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:52:39, -26:38:52 (1.11")  
 Not in SIMBAD  
@@ -985,7 +985,7 @@ Spectral alert
 
 
 
-### [[Source 68 - ?4XMM J180011.7-240428?|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 63 - ?4XMM J180011.7-240428?|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 18:00:12, -24:03:59 (0.48")  
 Not in SIMBAD  
@@ -1000,7 +1000,7 @@ High flux state
 
 
 
-### [[Source 69 - ?4XMM J175947.8-240354?|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 64 - ?4XMM J175947.8-240354?|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:59:46, -24:03:26 (0.77")  
 Not in SIMBAD  
@@ -1015,7 +1015,7 @@ First detection
 
 
 
-### [[Source 70 - 4XMM J173057.6-333048|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 65 - 4XMM J173057.6-333048|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:30:57, -33:30:48 (0.88")  
 Not in SIMBAD  
@@ -1030,7 +1030,7 @@ Low flux state
 
 
 
-### [[Source 71 - ?4XMM J174223.3-311610?|GP MYHP Sources 71 ‐ 76]] ###
+### [[Source 66 - ?4XMM J174223.3-311610?|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:42:23, -31:15:59 (1.23")  
 Not in SIMBAD  
@@ -1045,7 +1045,7 @@ First detection
 
 
 
-### [[Source 72 - ?4XMM J173941.1-292939?|GP MYHP Sources 71 ‐ 76]] ###
+### [[Source 67 - ?4XMM J173941.1-292939?|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:39:41, -29:29:37 (0.56")  
 Not in SIMBAD  
@@ -1060,7 +1060,7 @@ First detection
 
 
 
-### [[Source 73 - 4XMM J173923.9-293301|GP MYHP Sources 71 ‐ 76]] ###
+### [[Source 68 - 4XMM J173923.9-293301|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:39:24, -29:33:01 (1.07")  
 Not in SIMBAD  
@@ -1076,7 +1076,7 @@ Spectral alert
 
 
 
-### [[Source 74 - No 4XMM name|GP MYHP Sources 71 ‐ 76]] ###
+### [[Source 69 - No 4XMM name|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:33:48, -32:28:37 (0.47")  
 SIMBAD Unknown (2MASS J17334862-3228389)  
@@ -1092,7 +1092,7 @@ Spectral alert
 
 
 
-### [[Source 75 - No 4XMM name|GP MYHP Sources 71 ‐ 76]] ###
+### [[Source 70 - No 4XMM name|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:20:54, -37:13:34 (1.14")  
 Not in SIMBAD  
@@ -1108,7 +1108,7 @@ Spectral alert
 
 
 
-### [[Source 76 - 4XMM J174643.8-292831|GP MYHP Sources 71 ‐ 76]] ###
+### [[Source 71 - 4XMM J174643.8-292831|GP MYHP Sources 61 ‐ 71]] ###
 
 RA/DEC: 17:46:43, -29:28:29 (0.59")  
 Not in SIMBAD  
