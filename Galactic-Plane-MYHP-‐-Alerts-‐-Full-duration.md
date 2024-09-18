@@ -48,7 +48,7 @@ Real alerts with additional spectral alert (Total spectral alerts): 59 (116)
 | 0886020501 | 23 | x |  |  |  | x |  |
 | 0886040201 | 1 | x |  |  |  |  |  |
 | "   " | 20 | x |  |  |  | x |  |
-| 0886040301 | 15 | x |  |  |  | x |  |
+| 0886040301 | 15 | x |  |  |  | x | x |
 | 0886040401 | 15 |  | x |  |  | x |  |
 | "   " | 23 |  |  | x |  |  |  |
 | "   " | 24 |  | x |  |  |  |  |
@@ -86,7 +86,7 @@ Real alerts with additional spectral alert (Total spectral alerts): 59 (116)
 | "   " | 60 |  | x |  |  | x |  |
 | 0886081301 | 33 |  | x |  |  |  |  |
 | 0886090501 | 104 | x |  |  |  | x | x |
-| "   " | 109 | x |  |  |  | x |  |
+| "   " | 109 | x |  |  |  | x | x |
 | "   " | 141 | x |  |  |  | x |  |
 | "   " | 166 | x |  |  |  | x |  |
 | 0886090801 | 1 |  | x |  |  |  |  |
@@ -98,7 +98,7 @@ Real alerts with additional spectral alert (Total spectral alerts): 59 (116)
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
 | 0886090901 | 370 | x |  |  |  | x | x |
 | 0886091201 | 205 | x |  |  |  | x | x |
-| "   " | 217 | x |  |  |  | x |  |
+| "   " | 217 | x |  |  |  | x | x |
 | 0886100201 | 79 | x |  |  |  | x |  |
 | 0886100301 | 23 | x |  |  |  | x | x |
 | "   " | 31 | x |  |  |  | x | x |
@@ -128,7 +128,7 @@ Real alerts with additional spectral alert (Total spectral alerts): 59 (116)
 | 0886110901 | 33 | x |  |  |  | x |  |
 | 0886121001 | 3 |  | x |  |  | x |  |
 | 0886121101 | 2 | x |  |  |  | x |  |
-| "   " | 52 | x |  |  |  |  |  |
+| "   " | 52 | x |  |  |  |  | x |
 | 0886121201 | 4 |  |  |  | x | x |  |
 
 
@@ -167,7 +167,7 @@ Real alerts with additional spectral alert (Total spectral alerts): 59 (116)
 | "   " | 14 | x |  |  |  | x | x |
 | "   " | 16 | x |  |  |  | x | x |
 | "   " | 17 | x |  |  |  | x | x |
-| "   " | 36 | x |  |  |  | x |  |
+| "   " | 36 | x |  |  |  | x | x |
 
 
 | OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
