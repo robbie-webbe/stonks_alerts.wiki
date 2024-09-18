@@ -164,22 +164,6 @@ Spectral alert
 
 
 
-### [[Source 11 - 4XMM J173558.1-330116|GP MYHP Sources 11 ‐ 20]] ###
-
-RA/DEC: 17:35:58, -33:01:17 (1.38")  
-Not in SIMBAD  
-Nearest Gaia - 4054543479273066624 M_G 20.46, 1.725"  
-Nearest 2MASS - 17355788-3301174 M_J 14.27, 1.553"  
-No AllWISE sources within 6.90"
-
-First detection  
-Spectral alert
-+ Observation 0886040301 Source 15
-
-
-
-
-
 ### [[Source 12 - 4XMM J172553.8-341654|GP MYHP Sources 11 ‐ 20]] ###
 
 RA/DEC: 17:25:53, -34:16:54 (0.37")  
@@ -573,22 +557,6 @@ High flux state
 
 
 
-### [[Source 37 - 4XMM J175949.9-235609|GP MYHP Sources 31 ‐ 40]] ###
-
-RA/DEC: 17:59:50, -23:56:08 (1.64")  
-Not in SIMBAD  
-Nearest Gaia - 4069084692342894208 M_G 17.83, 5.615"  
-Nearest 2MASS - 17595008-2356084 M_J 15.20, 1.277"  
-Nearest AllWISE - J175949.64-235607.2 M_W4 >7.282, 4.961"
-
-First detection  
-Spectral alert
-+ Observation 0886090501 Source 109
-
-
-
-
-
 ### [[Source 38 - 4XMM J180046.0-240118|GP MYHP Sources 31 ‐ 40]] ###
 
 RA/DEC: 18:00:46, -24:01:17 (1.54")  
@@ -647,22 +615,6 @@ Nearest AllWISE - J175408.02-243828.8 M_W4 >8.445, 3.888"
 First detection  
 Spectral alert
 + Observation 0886090801 Source 22
-
-
-
-
-
-### [[Source 42 - 4XMM J180002.7-245941|GP MYHP Sources 41 ‐ 50]] ###
-
-RA/DEC: 18:00:02, -24:59:42 (3.75")  
-Not in SIMBAD  
-Nearest Gaia - 4064471936147442944 M_G 19.99, 4.866"  
-Nearest 2MASS - 18000158-2459351 M_J 16.30, 8.878"  
-Nearest AllWISE - J180001.20-245945.1 M_W4 >8.17, 11.23"
-
-First detection  
-Spectral alert
-+ Observation 0886091201 Source 217
 
 
 
@@ -794,22 +746,6 @@ Spectral alert
 
 
 
-### [[Source 51 - 4XMM J174611.2-274028|GP MYHP Sources 51 ‐ 60]] ###
-
-RA/DEC: 17:46:11, -27:40:27 (2.26")  
-Not in SIMBAD  
-Nearest Gaia - 4060712224828880512 M_G 19.84, 8.800"  
-Nearest 2MASS - J174610.85-274036.5 M_W4 >7.680, 9.769"  
-Nearest AllWISE - 17461087-2740364 M_J 13.38, 9.582"
-
-First detection  
-Alerts
-+ Observation 0886121101 Source 52
-
-
-
-
-
 ### [[Source 52 - 4XMM J173819.1-302355|GP MYHP Sources 51 ‐ 60]] ###
 
 RA/DEC: 17:38:19, -30:23:56 (0.59")  
@@ -884,22 +820,6 @@ No AllWISE sources within 5"
 
 First detection
 + Observation 0916800801 Source 3
-
-
-
-
-
-### [[Source 57 - 4XMM J173147.1-335906|GP MYHP Sources 51 ‐ 60]] ###
-
-RA/DEC: 17:31:47, -33:59:06 (1.55")  
-Not in SIMBAD  
-Nearest Gaia - 4054372543864644224 M_G 20.12, 1.803"  
-Nearest 2MASS - 17314696-3359008 M_J 14.58, 5.185"  
-No AllWISE sources within 7.75"
-
-First detection  
-Spectral alert
-+ Observation 0916810901 Source 36
 
 
 
