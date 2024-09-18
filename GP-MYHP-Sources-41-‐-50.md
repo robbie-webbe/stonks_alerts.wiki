@@ -277,3 +277,11 @@ XMM observations with source in FoV:
 + 0770580601 - 2015-10-06
 + **0916791301 - 2023-02-26 - Alert. First Det. Spectral.** $1.61 \times 10^{-12} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0916790501 - 2023-02-27**
+
+Other X-ray observations
++ 678 Chandra 1999-10-24
++ 674 Chandra 2000-08-02
++ 16694 Chandra 2015-05-22
++ 20195 Chandra 2018-04-30
++ 22392 Chandra 2020-05-04
++ 23242 Chandra 2020-05-04
