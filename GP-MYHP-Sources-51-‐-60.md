@@ -5,33 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 50 and 61 - 71 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 51 - [4XMM J173155.0-332836](http://xmm-catalog.irap.omp.eu/source/209168004010013) ##
-
-RA/DEC: 17:31:55, -33:28:37 (1.10")
-
-No SIMBAD association.  
-Gaia sources (within 5.5")
-+ 4054471225051329920 M_G 18.32, 0.910" 
-+ 4054471156331852928 M_G 20.53, 1.896"
-+ 4054471220739770752 M_G 17.27, K, 2.237"  
-
-2MASS sources (within 5.5")
-+ 17315494-3328368 M_J 13.64, 0.713"  
-
-No AllWISE sources within 5.5"
-
-XMM observations with source in FoV:
-+ 0743610101 - 2014-08-28
-+ **0916791101 - 2023-02-26**
-+ **0916800401 - 2023-03-29 - Alert. High flux. Spectral.** $6.49 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
-+ **0916800801 - 2023-03-06**
-+ **0934200101 - 2024-02-25**
-
-Other X-ray observations
-+ No Chandra
-
-
-## Source 52 - [4XMM J173114.9-332559](http://xmm-catalog.irap.omp.eu/source/209168008010003) ##
+## Source 51 - [4XMM J173114.9-332559](http://xmm-catalog.irap.omp.eu/source/209168008010003) ##
 
 RA/DEC: 17:31:14, -33:25:59 (0.63")
 
@@ -55,7 +29,7 @@ Other X-ray observations
 + No Chandra
 
 
-## Source 53 - [4XMM J173030.7-343220](http://xmm-catalog.irap.omp.eu/source/208222101010001) ##
+## Source 52 - [4XMM J173030.7-343220](http://xmm-catalog.irap.omp.eu/source/208222101010001) ##
 
 RA/DEC: 17:30:30, -34:32:20 (0.25")
 
@@ -75,7 +49,7 @@ Other X-ray observations
 + No Chandra
 
 
-## Source 54 - [4XMM J173013.2-343540](http://xmm-catalog.irap.omp.eu/source/208222101010011) ##
+## Source 53 - [4XMM J173013.2-343540](http://xmm-catalog.irap.omp.eu/source/208222101010011) ##
 
 RA/DEC: 17:30:12, -34:35:39 (0.62")
 
@@ -97,7 +71,7 @@ Other X-ray observations
 + No Chandra
 
 
-## Source 55 - [4XMM J173110.1-344043](http://xmm-catalog.irap.omp.eu/source/206940301010048) ##
+## Source 54 - [4XMM J173110.1-344043](http://xmm-catalog.irap.omp.eu/source/206940301010048) ##
 
 RA/DEC: 17:31:10, -34:40:42 (2.06")
 
@@ -126,7 +100,7 @@ Other X-ray observations
 + 22423 Chandra 2021-04-07
 
 
-## Source 56 - [4XMM J173009.3-343643](http://xmm-catalog.irap.omp.eu/source/208222101010008) ##
+## Source 55 - [4XMM J173009.3-343643](http://xmm-catalog.irap.omp.eu/source/208222101010008) ##
 
 RA/DEC: 17:30:09, -34:36:44 (0.28")
 
@@ -146,7 +120,7 @@ Other X-ray observations
 + No Chandra
 
 
-## [Source 57 - 4XMM J174952.6-270535](http://xmm-catalog.irap.omp.eu/source/209321905010025) ##
+## [Source 56 - 4XMM J174952.6-270535](http://xmm-catalog.irap.omp.eu/source/209321905010025) ##
 
 RA/DEC: 17:49:52, -27:05:35 (1.22")
 
@@ -171,7 +145,7 @@ Other X-ray observations
 + 24071 Chandra 2022-07-23
 
 
-## Source 58 - [4XMM J175208.6-271028](http://xmm-catalog.irap.omp.eu/source/209321906010002) ##
+## Source 57 - [4XMM J175208.6-271028](http://xmm-catalog.irap.omp.eu/source/209321906010002) ##
 
 RA/DEC: 17:52:08, -27:10:28 (0.57")
 
@@ -191,7 +165,7 @@ Other X-ray observations
 + 24207 Chandra 2022-06-24
 
 
-## Source 59 - [4XMM J175033.4-264858](http://xmm-catalog.irap.omp.eu/source/208441011010129) ##
+## Source 58 - [4XMM J175033.4-264858](http://xmm-catalog.irap.omp.eu/source/208441011010129) ##
 
 RA/DEC: 17:50:33, -26:48:58 (0.25")
 
@@ -215,7 +189,7 @@ Other X-ray observations
 + 24075 Chandra 2022-06-28
 
 
-## Source 60 - [4XMM J175316.7-265249](http://xmm-catalog.irap.omp.eu/source/209321909010002) ##
+## Source 59 - [4XMM J175316.7-265249](http://xmm-catalog.irap.omp.eu/source/209321909010002) ##
 
 RA/DEC: 17:53:16, -26:52:50 (0.74")
 
@@ -236,3 +210,22 @@ Other X-ray observations
 + 24212 Chandra 2022-04-07
 + 24213 Chandra 2022-04-07
 + 24077 Chandra 2022-06-28
+
+
+## Source 60 - [4XMM J175221.8-262811](http://xmm-catalog.irap.omp.eu/source/209322001010001) ##
+
+RA/DEC: 17:52:21, -26:28:11 (0.39")
+
+No SIMBAD association.  
+No Gaia sources within 5"  
+No 2MASS sources within 5"  
+No AllWISE sources within 5"
+
+XMM observations with source in FoV:
++ 0135960101 - 2001-09-16
++ **0932200101 - 2023-09-23 - Alert. First det.** $3.44 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
+
+Other X-ray observations
++ 24080 Chandra 2022-04-05
+
+
