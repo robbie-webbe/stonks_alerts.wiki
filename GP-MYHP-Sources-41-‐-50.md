@@ -267,3 +267,31 @@ Other X-ray observations
 + 20195 Chandra 2018-04-30
 + 22392 Chandra 2020-05-04
 + 23242 Chandra 2020-05-04
+
+
+## Source 50 - [4XMM J173155.0-332836](http://xmm-catalog.irap.omp.eu/source/209168004010013) ##
+
+RA/DEC: 17:31:55, -33:28:37 (1.10")
+
+No SIMBAD association.  
+Gaia sources (within 5.5")
++ 4054471225051329920 M_G 18.32, 0.910" 
++ 4054471156331852928 M_G 20.53, 1.896"
++ 4054471220739770752 M_G 17.27, K, 2.237"  
+
+2MASS sources (within 5.5")
++ 17315494-3328368 M_J 13.64, 0.713"  
+
+No AllWISE sources within 5.5"
+
+XMM observations with source in FoV:
++ 0743610101 - 2014-08-28
++ **0916791101 - 2023-02-26**
++ **0916800401 - 2023-03-29 - Alert. High flux. Spectral.** $6.49 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
++ **0916800801 - 2023-03-06**
++ **0934200101 - 2024-02-25**
+
+Other X-ray observations
++ No Chandra
+
+
