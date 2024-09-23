@@ -118,7 +118,7 @@ Real alerts with additional spectral alert (Total spectral alerts): 55 (116)
 | 0886100801 | 34 | x |  |  |  | x | x |
 | "   " | 58 | x |  |  |  | x | x |
 | "   " | 143 | x |  |  |  | x | x |
-| "   " | 263 | x |  |  |  | x |  |
+| "   " | 263 | x |  |  |  | x | x |
 | 0886100901 | 112 | x |  |  |  | x | x |
 | "   " | 207 | x |  |  |  | x | x |
 | "   " | 208 | x |  |  |  | x | x |
