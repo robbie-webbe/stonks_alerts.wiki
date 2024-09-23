@@ -2,7 +2,7 @@ This page lists summary details of the STONKS alert sources 11 - 20 from the Gal
 
 Each source is linked to its relative page in the 4XMM DR14 serendipitous source catalogue, where possible.
 
-For basic details of alert sources 1 - 10 and 21 - 71 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
+For basic details of alert sources 1 - 10 and 21 - 70 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
 ## Source 11 - [4XMM J172553.8-341654](http://xmm-catalog.irap.omp.eu/source/208860404010015) ##
