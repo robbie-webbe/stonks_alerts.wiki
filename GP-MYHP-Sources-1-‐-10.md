@@ -7,7 +7,7 @@ For basic details of alert sources 11 - 70 see [[Galactic Plane MYHP Alert Sourc
 
 ## Source 1 - [4XMM J173828.0-292842](http://xmm-catalog.irap.omp.eu/source/208860101010012) ##
 
-RA/DEC: 17:38:27, -29:28:41 (0.72")
+RA/DEC: 17:38:27.9, -29:28:41.5 (0.72")
 
 SIMBAD Unknown (2MASS J17382849-2928445)  
 Gaia sources (within 5")
@@ -38,7 +38,7 @@ Other X-ray observations
 
 ## Source 2 - [4XMM J174525.0-304750](http://xmm-catalog.irap.omp.eu/source/208860104010003) ##
 
-RA/DEC: 17:45:24, -30:47:50 (0.38")
+RA/DEC: 17:45:24.98, -30:47:50.7 (0.38")
 
 SIMBAD Star (TYC 7377-839-1)  
 Gaia sources (within 5")
@@ -65,7 +65,7 @@ Other X-ray observations
 
 ## Source 3 - [4XMM J174555.4-304240](http://xmm-catalog.irap.omp.eu/source/208860104010004) ##
 
-RA/DEC: 17:45:55, -30:42:40 (0.55")
+RA/DEC: 17:45:55.32, -30:42:40.3 (0.55")
 
 No SIMBAD association.  
 Gaia sources (within 5")
@@ -91,7 +91,7 @@ Other X-ray observations
 
 ## Source 4 - [4XMM J174623.4-303758](http://xmm-catalog.irap.omp.eu/source/208860104010009) ##
 
-RA/DEC: 17:46:23, -30:37:58 (0.79")
+RA/DEC: 17:46:23.4, -30:37:58.2 (0.79")
 
 SIMBAD Unknown ([JBN2011] 1005)  
 No Gaia sources within 5"  
@@ -110,7 +110,7 @@ Other X-ray observations
 
 ## Source 5 - [4XMM J174405.0-303952](http://xmm-catalog.irap.omp.eu/source/208860105010003) ##
 
-RA/DEC: 17:44:05, -30:39:54 (0.49")
+RA/DEC: 17:44:05.0, -30:39:54.2 (0.49")
 
 No SIMBAD association.  
 No Gaia sources within 5"  
@@ -133,7 +133,7 @@ Other X-ray observations
 
 ## Source 6 - [4XMM J173841.4-301458](http://xmm-catalog.irap.omp.eu/source/205547201010050) ##
 
-RA/DEC: 17:38:41, -30:14:59 (0.9")
+RA/DEC: 17:38:41.5, -30:14:58.0 (0.9")
 
 No SIMBAD association  
 Gaia sources (within 5")
@@ -159,7 +159,7 @@ Other X-ray observations
 
 ## Source 7 - [4XMM J173959.5-303847](http://xmm-catalog.irap.omp.eu/source/208860110010010) ##
 
-RA/DEC: 17:39:59, -30:38:46 (1.17")
+RA/DEC: 17:39:59.6, -30:38:46.8 (1.17")
 
 SIMBAD Star (HD 316176)  
 No Gaia sources within 5.85"  
@@ -179,7 +179,7 @@ Other X-ray observations
 
 ## Source 8 - [4XMM J173947.4-310152](http://xmm-catalog.irap.omp.eu/source/208860205010023) ##
 
-RA/DEC: 17:39:47, -31:01:51 (1.33")
+RA/DEC: 17:39:47.4, -31:01:51.3 (1.33")
 
 No SIMBAD association.  
 No Gaia sources within 6.65"  
@@ -198,7 +198,7 @@ Other X-ray observations
 
 ## Source 9 - [4XMM J173409.6-322946](http://xmm-catalog.irap.omp.eu/source/208860402010001) ##
 
-RA/DEC: 17:34:09, -32:29:47 (0.55")
+RA/DEC: 17:34:09.7, -32:29:47.2 (0.55")
 
 No SIMBAD association.  
 No Gaia sources within 5"  
@@ -219,7 +219,7 @@ Other X-ray observations
 
 ## Source 10 - [4XMM J173406.1-322857](http://xmm-catalog.irap.omp.eu/source/208860402010020) ##
 
-RA/DEC: 17:34:06 , -32:28:53 (2.25")
+RA/DEC: 17:34:06.2 , -32:28:57.2 (2.25")
 
 No SIMBAD association.  
 Gaia sources (within 11.25")
