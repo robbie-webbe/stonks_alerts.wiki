@@ -53,7 +53,7 @@ First detection
 
 ### [[Source 4 - 4XMM J174623.4-303758|GP MYHP Sources 1 ‐ 10]] ###
 
-RA/DEC: 17:46:23.34, -30:37:58.6 (0.79")  
+RA/DEC: 17:46:23.4, -30:37:58.2 (0.79")  
 SIMBAD Unknown ([JBN2011] 1005)  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
@@ -337,7 +337,7 @@ High flux state
 
 ### [[Source 22 - 4XMM J172447.5-362403|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:24:47, -36:24:03 (0.57")  
+RA/DEC: 17:24:47.6, -36:24:03.8 (0.57")  
 Not in SIMBAD  
 Nearest Gaia - 5974543948215090304 M_G 16.10, G, 0.265"  
 Nearest 2MASS - 17244717-3624067 M_J 12.50, 4.328"  
@@ -353,7 +353,7 @@ Spectral alert
 
 ### [[Source 23 - 4XMM J172422.1-360805|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:24:22, -36:08:06 (0.75")  
+RA/DEC: 17:24:22.0, -36:08:06.0 (0.75")  
 SIMBAD Unknown (GPSR5 351.527-0.134)  
 Nearest Gaia - 5975301099406768000 M_G 20.63, 4.195"  
 Nearest 2MASS - 17242208-3608023 M_J 16.66, 3.754"  
@@ -369,7 +369,7 @@ Spectral alert
 
 ### [[Source 24 - 4XMM J172452.6-361420|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:24:52, -36:14:21 (1.41")  
+RA/DEC: 17:24:52.6, -36:14:21.7 (1.41")  
 Not in SIMBAD  
 Nearest Gaia - 5974547517336863872 M_G 20.28, 7.024"  
 No 2MASS sources within 7.05"  
@@ -385,7 +385,7 @@ Spectral alert
 
 ### [[Source 25 - 4XMM J172111.1-355507|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:21:11, -35:55:07 (0.66")  
+RA/DEC: 17:21:11.2, -35:55:07.0 (0.66")  
 SIMBAD Star (2MASS J17211117-3555083)  
 Nearest Gaia - 5975273744768341504 M_G 19.68, 2.528"  
 Nearest 2MASS - 17211082-3555082 M_J 11.65, 2.430"  
@@ -402,7 +402,7 @@ Spectral alert
 
 ### [[Source 26 - 4XMM J172236.2-361514|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:22:36, -36:15:14 (0.66")  
+RA/DEC: 17:22:36.2, -36:15:14.5 (0.66")  
 Not in SIMBAD  
 No Gaia sources within 5"  
 Nearest 2MASS - 17223628-3615147 M_J 14.93, 3.585"  
@@ -418,7 +418,7 @@ Spectral alert
 
 ### [[Source 27 - 4XMM J171932.1-360939|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:19:32, -36:09:40 (0.57")  
+RA/DEC: 17:19:32.2, -36:09:39.4 (0.57")  
 Not in SIMBAD  
 No Gaia sources within 5"  
 Nearest 2MASS - 17193226-3609395 M_J 16.22, 3.283"  
@@ -434,7 +434,7 @@ Spectral alert
 
 ### [[Source 28 - 4XMM J171940.2-360728|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:19:40, -36:07:30 (0.67")  
+RA/DEC: 17:19:40.2, -36:07:28.9 (0.67")  
 Not in SIMBAD  
 No Gaia sources within 5"  
 No 2MASS - 17194024-3607284 M_J 16.66, 3.312"  
@@ -450,7 +450,7 @@ Spectral alert
 
 ### [[Source 29 - 4XMM J172406.7-372757|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:24:06, -37:27:56 (0.37")  
+RA/DEC: 17:24:06.8, -37:27:56.0 (0.37")  
 SIMBAD Unknown (SCR J1724-3727)  
 Nearest Gaia - 5974322259185728256 M_G 20.97, 1.631"  
 Nearest 2MASS - 17240604-3727575 M_J 14.07, 1.575"  
@@ -466,7 +466,7 @@ Spectral alert
 
 ### [[Source 30 - 4XMM J172337.4-373443|GP MYHP Sources 21 ‐ 30]] ###
 
-RA/DEC: 17:23:37, -37:34:42 (1.06")  
+RA/DEC: 17:23:37.4, -37:34:43.0 (1.06")  
 SIMBAD Star (2MASS J17233751-3734419)  
 No Gaia sources within 5.3"  
 No 2MASS sources within 5.3"  
@@ -481,7 +481,7 @@ Low flux state
 
 ### [[Source 31 - 4XMM J174941.8-281700|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 17:49:41, -28:17:04 (1.89")  
+RA/DEC: 17:49:41.9, -28:17:04.0 (1.89")  
 Not in SIMBAD  
 Nearest Gaia - 4057614831856368000 M_G 19.21, 2.466"  
 Nearest 2MASS - 17494082-2816595 M_J 14.26, 5.036"  
@@ -497,7 +497,7 @@ Spectral alert
 
 ### [[Source 32 - 4XMM J175440.8-271954|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 17:54:40, -27:19:56 (0.84")  
+RA/DEC: 17:54:40.8, -27:19:56.0 (0.84")  
 Not in SIMBAD  
 Nearest Gaia - 4063606139475575552 M_G 19.17, 4.108"  
 Nearest 2MASS - 17544005-2720004 M_J 13.02, 4.501"  
@@ -513,7 +513,7 @@ Spectral alert
 
 ### [[Source 33 - 4XMM J175448.0-262523|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 17:54:48, -26:25:22 (2.24")  
+RA/DEC: 17:54:48.0, -26:25:22.9 (2.24")  
 Not in SIMBAD  
 Nearest Gaia - 4063904412029002496 M_G 16.73, B, 2.120"  
 Nearest 2MASS - 17544805-2625240 M_J 13.14, 2.216"  
@@ -528,7 +528,7 @@ Past variability
 
 ### [[Source 34 - 4XMM J175500.2-262101|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 17:55:00, -26:21:01 (1.68")  
+RA/DEC: 17:55:00.2, -26:21:01.1 (1.68")  
 Not in SIMBAD  
 Nearest Gaia - 4063910669804658944 M_G 21.21, 7.659"  
 Nearest 2MASS - 17545976-2621001 M_J 14.32, 3.219"  
@@ -544,7 +544,7 @@ Spectral alert
 
 ### [[Source 35 - 4XMM J175428.7-261603|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 17:54:28, -26:16:03 (1.22")  
+RA/DEC: 17:54:28.9, -26:16:03.5 (1.22")  
 Not in SIMBAD  
 Nearest Gaia - 4063915205289610624 M_G 16.16, 2.656"  
 Nearest 2MASS - 17542833-2616030 M_J 15.50, 4.494"  
@@ -559,7 +559,7 @@ High flux state
 
 ### [[Source 36 - 4XMM J180046.0-240118|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 18:00:46, -24:01:17 (1.54")  
+RA/DEC: 18:00:46.1, -24:01:17.8 (1.54")  
 Not in SIMBAD  
 Nearest Gaia - 4069056830899179520 M_G 20.56, 6.793"  
 Nearest 2MASS - 18004557-2401172 M_J 15.74, 5.841"  
@@ -575,7 +575,7 @@ Spectral alert
 
 ### [[Source 37 - 4XMM J180032.4-240234|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 18:00:32, -24:02:33 (2.13")  
+RA/DEC: 18:00:32.4, -24:02:33.6 (2.13")  
 SIMBAD Star (AGAL G005.911-00.387)  
 Nearest Gaia - 4069056551723340416 M_G 21.05, 6.211"  
 Nearest 2MASS - 18003186-2402317 M_J 18.09, 2.232"  
@@ -591,7 +591,7 @@ Spectral alert
 
 ### [[Source 38 - 4XMM J175328.4-244627|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 17:53:28, -24:46:27 (0.05")  
+RA/DEC: 17:53:28.3, -24:46:27.5 (0.05")  
 SIMBAD Star (HD 162718)  
 Nearest Gaia - 4067633306945716224 M_G 20.77, 2.341"  
 No 2MASS sources within 5"  
@@ -606,7 +606,7 @@ High flux state
 
 ### [[Source 39 - 4XMM J175408.7-243825|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 17:54:08, -24:38:25 (1.18")  
+RA/DEC: 17:54:08.6, -24:38:25.4 (1.18")  
 Not in SIMBAD  
 Nearest Gaia - 4067641686409533312 M_G 18.38, 1.474"  
 Nearest 2MASS - 17540801-2438281 M_J 12.62, 3.169"  
@@ -622,7 +622,7 @@ Spectral alert
 
 ### [[Source 40 - No 4XMM name|GP MYHP Sources 31 ‐ 40]] ###
 
-RA/DEC: 17:56:49, -25:15:07 (0.52")  
+RA/DEC: 17:56:49.7, -25:15:07.5 (0.52")  
 Not in SIMBAD  
 Nearest Gaia - 4067361349622041984 M_G 16.09, F, 2.699"  
 Nearest 2MASS - 17564890-2515090 M_J 14.07, 2.445"  
@@ -638,7 +638,7 @@ Spectral alert
 
 ### [[Source 41 - 4XMM J180043.2-240149|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 18:00:43, -24:01:51 (0.84")  
+RA/DEC: 18:00:43.3, -24:01:51.3 (0.84")  
 Not in SIMBAD  
 Nearest Gaia - 4069056727811793280 M_G 18.94, 3.020"  
 No 2MASS sources within 5"  
@@ -653,7 +653,7 @@ High flux state
 
 ### [[Source 42 - 4XMM J175812.3-234256|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 17:58:12, -23:42:59 (2.76")  
+RA/DEC: 17:58:12.3, -23:42:59.5 (2.76")  
 Not in SIMBAD  
 Nearest Gaia - 4069293260248516480 M_G 20.51, 0.819"  
 Nearest 2MASS - 17581224-2343013 M_J 15.01, 4.061"  
@@ -669,7 +669,7 @@ Spectral alert
 
 ### [[Source 43 - 4XMM J180136.0-234204|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 18:01:36, -23:42:03 (1.06")  
+RA/DEC: 18:01:36.1, -23:42:03.5 (1.06")  
 Not in SIMBAD  
 Nearest Gaia - 4069071433795086592 M_G 15.28, M, 1.014"  
 Nearest 2MASS - 18013603-2342032 M_J 12.25, 0.572"  
@@ -684,7 +684,7 @@ Low flux state
 
 ### [[Source 44 - No 4XMM name|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 18:02:26, -23:25:37 (1.22")  
+RA/DEC: 18:02:26.9, -23:25:37.7 (1.22")  
 Not in SIMBAD  
 Nearest Gaia - 4069175853023860224 M_G 19.71, 3.472"  
 Nearest 2MASS - 18022589-2325341 M_J 16.23, 3.141"  
@@ -700,7 +700,7 @@ Spectral alert
 
 ### [[Source 45 - 4XMM J175136.8-275858|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 17:51:37, -27:58:59 (0.24")  
+RA/DEC: 17:51:36.9, -27:58:59.0 (0.24")  
 Not in SIMBAD  
 Nearest Gaia - 4057461686227145088 M_G 19.60, 2.632"  
 Nearest 2MASS - 17513680-2758583 M_J 13.42, 2.700"  
@@ -716,7 +716,7 @@ Spectral alert
 
 ### [[Source 46 - 4XMM J174659.5-275749|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 17:46:59, -27:57:50 (1.01")  
+RA/DEC: 17:46:59.4, -27:57:50.3 (1.01")  
 Not in SIMBAD  
 Nearest Gaia - 4057693206434818816 M_G 18.52, 3.480"  
 Nearest 2MASS - 17465895-2757506 M_J 15.45, 0.862"  
@@ -732,7 +732,7 @@ Spectral alert
 
 ### [[Source 47 - 4XMM J173819.1-302355|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 17:38:19, -30:23:56 (0.59")  
+RA/DEC: 17:38:19.2, -30:23:57.0 (0.59")  
 Not in SIMBAD  
 Nearest Gaia - 4055466867195979392 M_G 11.89, B, 1.615"  
 Nearest 2MASS - 17381910-3023549 M_J 10.63, 1.756"  
@@ -748,7 +748,7 @@ Spectral alert
 
 ### [[Source 48 - 4XMM J173527.5-325554|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 17:35:27, -32:55:53 (0.48")  
+RA/DEC: 17:35:27.4, -32:55:53.2 (0.48")  
 SIMBAD CompactObject (IGR J17354-3255)  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
@@ -764,7 +764,7 @@ Spectral alert
 
 ### [[Source 49 - 4XMM J173408.7-332848|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 17:34:08, -33:28:49 (6.17")  
+RA/DEC: 17:34:08.7, -33:28:49.1 (6.17")  
 Not in SIMBAD  
 Nearest Gaia - 4054413358939411328 M_G 18.99, 3.314"  
 Nearest 2MASS - 17340789-3328458 M_J 13.21, 3.416"  
@@ -780,7 +780,7 @@ Spectral alert
 
 ### [[Source 50 - 4XMM J173155.0-332836|GP MYHP Sources 41 ‐ 50]] ###
 
-RA/DEC: 17:31:55, -33:28:37 (1.10")  
+RA/DEC: 17:31:55.2, -33:28:37.6 (1.10")  
 Not in SIMBAD  
 Nearest Gaia - 4054471225051329920 M_G 18.32, 0.910"  
 Nearest 2MASS - 17315494-3328368 M_J 13.64, 0.713"  
@@ -796,7 +796,7 @@ Spectral alert
 
 ### [[Source 51 - 4XMM J173114.9-332559|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:31:14, -33:25:59 (0.63")  
+RA/DEC: 17:31:14.9, -33:25:59.7 (0.63")  
 Not in SIMBAD  
 Nearest Gaia - 4054452151090448128 M_G 20.62, 3.374"  
 Nearest 2MASS - 17311373-3326021 M_J 14.70, 4.532"  
@@ -811,7 +811,7 @@ First detection
 
 ### [[Source 52 - 4XMM J173030.7-343220|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:30:30, -34:32:20 (0.25")  
+RA/DEC: 17:30:30.7, -34:32:20.0 (0.25")  
 SIMBAD Unknown (V* V1017 Sco)  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
@@ -829,7 +829,7 @@ Spectral alert
 
 ### [[Source 53 - 4XMM J173013.2-343540|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:30:12, -34:35:39 (0.62")  
+RA/DEC: 17:30:13.0, -34:35:39.9 (0.62")  
 Not in SIMBAD  
 No Gaia sources within 5"  
 Nearest 2MASS - 17301222-3435365 M_J 15.03, 3.712"  
@@ -845,7 +845,7 @@ Spectral alert
 
 ### [[Source 54 - 4XMM J173110.1-344043|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:31:10, -34:40:42 (2.06")  
+RA/DEC: 17:31:10.1, -34:40:42.9 (2.06")  
 Not in SIMBAD  
 Nearest Gaia - 5975134867009402112 M_G 16.23, F, 2.374"  
 Nearest 2MASS - 17311018-3440425 M_J 13.95, 2.336"  
@@ -860,7 +860,7 @@ High flux state
 
 ### [[Source 55 - 4XMM J173009.3-343643|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:30:09, -34:36:44 (0.28")  
+RA/DEC: 17:30:09.2, -34:36:44.4 (0.28")  
 SIMBAD Unknown (SWIFT J1729.9-3437)  
 Nearest Gaia - 5975865939143482880 M_G 19.99, 4.902"  
 No 2MASS sources within 5"  
@@ -876,7 +876,7 @@ Spectral alert
 
 ### [[Source 56 - 4XMM J174952.6-270535|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:49:52, -27:05:35 (1.22")  
+RA/DEC: 17:49:52.5, -27:05:35.0 (1.22")  
 Not in SIMBAD  
 Nearest Gaia - 4063757081774691072 M_G 20.21, 5.382"  
 Nearest 2MASS - 17495168-2705310 M_J 12.20, 5.798"  
@@ -892,7 +892,7 @@ Spectral alert
 
 ### [[Source 57 - 4XMM J175208.6-271028|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:52:08, -27:10:28 (0.57")  
+RA/DEC: 17:52:08.6, -27:10:29.0 (0.57")  
 SIMBAD Star (HD 314680B)  
 Nearest Gaia - 4063715162902272768 M_G 20.85, 4.266"  
 No 2MASS sources within 5"  
@@ -909,7 +909,7 @@ Spectral alert
 
 ### [[Source 58 - 4XMM J175033.4-264858|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:50:33, -26:48:58 (0.25")  
+RA/DEC: 17:50:33.50, -26:48:58.3 (0.25")  
 SIMBAD Unknown (IRAS 17474-2648)  
 Nearest Gaia - 4066788057390941696 M_G 16.23, F, 3.882"  
 Nearest 2MASS - 17503273-2648595 M_J 14.22, 3.909"  
@@ -925,7 +925,7 @@ Spectral alert
 
 ### [[Source 59 - 4XMM J175316.7-265249|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:53:16, -26:52:50 (0.74")  
+RA/DEC: 17:53:16.7, -26:52:50.3 (0.74")  
 SIMBAD Unknown (SWIFT J175317.1-265250)  
 No Gaia sources within 5"  
 Nearest 2MASS - 17531604-2652469 M_J 14.32, 3.158"  
@@ -940,7 +940,7 @@ Low flux state
 
 ### [[Source 60 - 4XMM J175221.8-262811|GP MYHP Sources 51 ‐ 60]] ###
 
-RA/DEC: 17:52:21, -26:28:11 (0.39")  
+RA/DEC: 17:52:21.8, -26:28:11.4 (0.39")  
 Not in SIMBAD  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
@@ -955,7 +955,7 @@ First detection
 
 ### [[Source 61 - 4XMM J175239.8-263850|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:52:39, -26:38:52 (1.11")  
+RA/DEC: 17:52:39.8, -26:38:52.1 (1.11")  
 Not in SIMBAD  
 Nearest Gaia - 4063885342372623232 M_G 18.36, 4.285"  
 Nearest 2MASS - 17523926-2638550 M_J 15.40, 4.646"  
@@ -969,9 +969,9 @@ Spectral alert
 
 
 
-### [[Source 62 - ?4XMM J180011.7-240428?|GP MYHP Sources 61 ‐ 70]] ###
+### [[Source 62 - No 4XMM Name|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 18:00:12, -24:03:59 (0.48")  
+RA/DEC: 18:00:12.1, -24:03:59.4 (0.48")  
 Not in SIMBAD  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
@@ -986,7 +986,7 @@ High flux state
 
 ### [[Source 63 - ?4XMM J175947.8-240354?|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:59:46, -24:03:26 (0.77")  
+RA/DEC: 17:59:46.9, -24:03:26.3 (0.77")  
 Not in SIMBAD  
 Nearest Gaia - 4069036661738483328 M_G 17.27, 0.799"  
 Nearest 2MASS 17594587-2403279 M_J 14.23, 2.562"  
@@ -1001,7 +1001,7 @@ First detection
 
 ### [[Source 64 - 4XMM J173057.6-333048|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:30:57, -33:30:48 (0.88")  
+RA/DEC: 17:30:57.6, -33:30:48.8 (0.88")  
 Not in SIMBAD  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
@@ -1016,7 +1016,7 @@ Low flux state
 
 ### [[Source 65 - ?4XMM J174223.3-311610?|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:42:23, -31:15:59 (1.23")  
+RA/DEC: 17:42:23.7, -31:15:59.8 (1.23")  
 Not in SIMBAD  
 Nearest Gaia - 4055121581865641856 M_G 18.36, 4.775"  
 Nearest 2MASS - 17422275-3116012 M_J 15.51, 3.882"  
@@ -1031,7 +1031,7 @@ First detection
 
 ### [[Source 66 - ?4XMM J173941.1-292939?|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:39:41, -29:29:37 (0.56")  
+RA/DEC: 17:39:41.0, -29:29:37.0 (0.56")  
 Not in SIMBAD  
 Nearest Gaia - 4057036553166169600 M_G 18.41, 0.653"  
 Nearest 2MASS - 17394096-2929374 M_J 13.45, 0.625"  
@@ -1046,7 +1046,7 @@ First detection
 
 ### [[Source 67 - 4XMM J173923.9-293301|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:39:24, -29:33:01 (1.07")  
+RA/DEC: 17:39:24.1, -29:33:01.2 (1.07")  
 Not in SIMBAD  
 Nearest Gaia - 4057030162253566336 M_G 16.38, K, 0.727"  
 Nearest 2MASS - 17392398-2933017 M_J 12.25, 0.770"  
@@ -1062,7 +1062,7 @@ Spectral alert
 
 ### [[Source 68 - No 4XMM name|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:33:48, -32:28:37 (0.47")  
+RA/DEC: 17:33:48.5, -32:28:37.7 (0.47")  
 SIMBAD Unknown (2MASS J17334862-3228389)  
 No Gaia sources within 5"  
 No 2MASS sources within 5"  
@@ -1078,7 +1078,7 @@ Spectral alert
 
 ### [[Source 69 - No 4XMM name|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:20:54, -37:13:34 (1.14")  
+RA/DEC: 17:20:54.8, -37:13:34.3 (1.14")  
 Not in SIMBAD  
 No Gaia sources within 5.7"  
 Nearest 2MASS - 17205366-3713367 M_J 12.98, 4.822"  
@@ -1094,7 +1094,7 @@ Spectral alert
 
 ### [[Source 70 - 4XMM J174643.8-292831|GP MYHP Sources 61 ‐ 70]] ###
 
-RA/DEC: 17:46:43, -29:28:29 (0.59")  
+RA/DEC: 17:46:43.5, -29:28:29.4 (0.59")  
 Not in SIMBAD  
 No Gaia sources within 5"  
 Nearest 2MASS - 17464326-2928298 M_J 15.93, 3.565"  
