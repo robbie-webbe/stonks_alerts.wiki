@@ -94,7 +94,7 @@ Gaia sources within 5"
 + 4056007925679267584 M_G 18.80, 4.343"  
 
 2MASS sources within 5"
-+ 17462351-3038029 M_J 15.02  
++ 17462351-3038029 M_J 15.02, 4.953"  
 
 No AllWISE sources within 5"
 
