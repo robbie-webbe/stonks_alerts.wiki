@@ -10,12 +10,8 @@ For basic details of alert sources 1 - 60 see [[Galactic Plane MYHP Alert Source
 RA/DEC: 17:52:39.8, -26:38:52.1 (1.11")
 
 No SIMBAD association.  
-Gaia sources (within 5.55")
-+ 4063885342372623232 M_G 18.36, 4.285"  
-
-2MASS sources (within 5.55")
-+ 17523926-2638550 M_J 15.40, 4.646"  
-
+No Gaia sources within 5.55"  
+No 2MASS sources within 5.55"  
 No AllWISE sources within 5.55"
 
 XMM observations with source in FoV:
@@ -50,14 +46,11 @@ Other X-ray observations
 RA/DEC: 17:59:46.9, -24:03:26.3 (0.77")
 
 No SIMBAD association.
-Gaia sources (within 5")
-+ 4069036661738483328 M_G 17.27, 0.799"
-+ 4069036657428482048 M_G 15.25, 4.144"
-+ 4069036661738512768 M_G 19.95, 4.622"
+Gaia sources within 5"
++ 4069036657434660096 M_G 19.63, 4.834"
 
-2MASS sources (within 5")
-+ 17594587-2403279 M_J 14.23, 2.562"
-+ 17594623-2403281 M_J 13.51, 3.864"
+2MASS sources within 5"
++ 17594688-2403218 M_J >16.23, 4.486"
 
 No AllWISE sources within 5"
 
@@ -75,9 +68,16 @@ Other X-ray observations
 RA/DEC: 17:30:57.6, -33:30:48.8 (0.88")
 
 No SIMBAD association.  
-No Gaia sources within 5"  
-No 2MASS sources within 5"  
-No AllWISE sources within 5"
+Gaia sources within 5"  
++ 4054449990740365696 M_G 11.33, 2.002"
++ 4054449990732887168 M_G 19.69, 2.370"
+
+2MASS sources within 5"  
++ 17305776-3330487 M_J 9.04, 2.045"
+
+AllWISE sources within 5"
++ J173057.79-333048.8 M_W1 7.48, 2.454"
+
 
 XMM observations with source in FoV:
 + 0743610101 - 2014-08-28
@@ -95,15 +95,15 @@ Other X-ray observations
 RA/DEC: 17:42:23.7, -31:15:59.8 (1.23")
 
 No SIMBAD association.  
-Gaia sources (within 6.15")
-+ 4055121581865641856 M_G 18.36, 4.775"
+Gaia sources within 6.15"
++ 4055121581865643520 M_G 17.80, 2.124"
 
-2MASS sources (within 6.15")
-+ 17422275-3116012 M_J 15.51, 3.882"
-+ 17422312-3116043 M_J 14.85, 5.598"
+2MASS sources within 6.15"
++ 17422353-3115599 M_J 14.17, 2.111"
++ 17422391-3115566 M_J 13.47, 4.244"
 
-AllWISE sources (within 6.15")
-+ J174223.00-311603.1 M_W4 5.680, 4.143"
+AllWISE sources within 6.15"
++ J174223.96-311556.6 M_W1 7.69, 4.568"
 
 XMM observations with source in FoV:
 + **0886011301 - 2021-04-05**
@@ -120,11 +120,11 @@ Other X-ray observations
 RA/DEC: 17:39:41.0, -29:29:37.0 (0.56")
 
 No SIMBAD association.  
-Gaia (within 5")
+Gaia sources within 5"
 + 4057036553166169600 M_G 18.41, 0.653"
 
-2MASS sources (within 5")
-+ 17394096-2929374 M_J 13.45, 0.625"
+2MASS sources within 5"
++ 17394096-2929374 M_J 13.45, 0.630"
 
 No AllWISE sources within 5"
 
@@ -148,15 +148,14 @@ Other X-ray observations
 RA/DEC: 17:39:24.1, -29:33:01.2 (1.07")
 
 No SIMBAD association.  
-Gaia (within 5.35")
-+ 4057030162253566336 M_G 16.38, K, 0.727"
+Gaia sources within 5.35"
++ 4057030162253566336 M_G 16.38, 1.594"
 
-2MASS sources
-+ 17392398-2933017 M_J 12.25, 0.770"
-+ 17392370-2932597 M_J 13.02, 4.093"
+2MASS sources within 5.35"
++ 17392398-2933017 M_J >12.25, 1.571"
 
-AllWISE sources (within 5.35")
-+ J173923.86-293302.9 M_W4 7.875, 2.617"
+AllWISE sources within 5.35"
++ J173923.86-293302.9 M_W1 9.77, 3.510"
 
 XMM observations with source in FoV:
 + 0304220301 - 2005-08-29
@@ -179,9 +178,15 @@ Other X-ray observations
 RA/DEC: 17:33:48.5, -32:28:37.7 (0.47")
 
 SIMBAD Unknown (2MASS J17334862-3228389)  
-No Gaia sources within 5"  
-No 2MASS sources within 5"  
-No AllWISE sources within 5"
+Gaia sources within 5"  
++ 4054634399450681344 M_G 16.47, 4.945"
+
+2MASS sources within 5"  
++ 17334862-3228389 M_J >15.26, 1.998"
++ 17334837-3228423 M_J >14.45, 4.920"
+
+AllWISE sources within 5"
++ J173348.61-322839.0 M_W1 11.03, 1.970"
 
 XMM observations with source in FoV:
 + 0001730201 - 2001-03-09
@@ -200,12 +205,16 @@ Other X-ray observations
 RA/DEC: 17:20:54.8, -37:13:34.3 (1.14")
 
 No SIMBAD association.  
-No Gaia sources within 5.7"  
-2MASS sources (within 5.7")
-+ 17205366-3713367 M_J 12.98, 4.822"
+Gaia sources within 5.7"  
++ 5974399018839861632 M_G 19.88, 0.411"
++ 5974399014541970944 M_G 15.36, 3.538"
 
-AllWISE sources (within 5.7")
-+ J172053.66-371336.7 M_W4 >8.050, 4.829"
+2MASS sources within 5.7"
++ 17205476-3713341 M_J >13.11, 0.422"
++ 17205455-3713378 M_J 14.75, 4.610"
+
+AllWISE sources within 5.7"
++ J172054.74-371334.8 M_W1 9.676, 0.884"
 
 XMM observations with source in FoV:
 + 0402040101 - 2007-02-23
@@ -228,8 +237,8 @@ RA/DEC: 17:46:43.5, -29:28:29.4 (0.59")
 
 No SIMBAD association.  
 No Gaia sources within 5"  
-2MASS sources (within 5")
-+ 17464326-2928298 M_J 15.93, 3.565"  
+2MASS sources within 5"
++ 17464326-2928298 M_J >15.93, 3.112"  
 
 No AllWISE sources within 5"
 
