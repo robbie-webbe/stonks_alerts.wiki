@@ -176,7 +176,7 @@ RA/DEC: 17:19:32.2, -36:09:39.4 (0.57")
 
 No SIMBAD association.  
 No Gaia sources within 5"  
-2MASS sources (within 5")
+2MASS sources within 5"
 + 17193226-3609395 M_J 16.22, 0.841"  
 
 AllWISE sources (within 5")
