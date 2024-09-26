@@ -45,7 +45,7 @@ Other X-ray observations
 
 RA/DEC: 17:59:46.9, -24:03:26.3 (0.77")
 
-No SIMBAD association.
+No SIMBAD association.  
 Gaia sources within 5"
 + 4069036657434660096 M_G 19.63, 4.834"
 
