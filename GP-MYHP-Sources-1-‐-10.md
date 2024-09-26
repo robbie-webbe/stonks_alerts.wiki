@@ -40,10 +40,8 @@ Other X-ray observations
 RA/DEC: 17:45:25.0, -30:47:50.7 (0.38")
 
 SIMBAD Star (TYC 7377-839-1)  
-No Gaia sources within 5"
-
-No 2MASS sources within 5"
-
+No Gaia sources within 5"  
+No 2MASS sources within 5"  
 No AllWISE sources within 5"
 
 XMM observations with source in FoV:
