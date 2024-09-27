@@ -28,7 +28,7 @@ Total alerts (Observations with alerts): 141 (70)
 
 
 
-### Observations with source detections and without alerts (140) ###
+### Observations with source detections and without alerts (141) ###
 
 | | | | | |
 | --- | --- | --- | --- | --- |
