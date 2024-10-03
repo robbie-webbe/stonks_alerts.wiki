@@ -165,7 +165,7 @@ Other X-ray observations
 + 4550 Chandra 2004-07-03
 
 
-## Source 36 - Source 38 - [4XMM J180046.0-240118](http://xmm-catalog.irap.omp.eu/source/208860905010141) ##
+## Source 36 - [4XMM J180046.0-240118](http://xmm-catalog.irap.omp.eu/source/208860905010141) ##
 
 RA/DEC: 18:00:46.1, -24:01:17.8 (1.54")
 
