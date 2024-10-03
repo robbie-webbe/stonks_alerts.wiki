@@ -164,7 +164,7 @@ Spectral alert
 
 
 
-### [[Source 11 - 4XMM J172553.8-341654|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 11 - 4XMM J172553.8-341654](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-11---4xmm-j1725538-341654) ###
 
 RA/DEC: 17:25:53.8, -34:16:54.6 (0.37")  
 SIMBAD Star (2MASS J17255367-3416554)  
@@ -180,7 +180,7 @@ Spectral alert
 
 
 
-### [[Source 12 - 4XMM J172601.2-341621|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 12 - 4XMM J172601.2-341621](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-12---4xmm-j1726012-341621) ###
 
 RA/DEC: 17:26:01.2, -34:16:21.7 (0.88")  
 SIMBAD Star (2MASS J17260107-3416216)  
@@ -195,7 +195,7 @@ Low flux state
 
 
 
-### [[Source 13 - 4XMM J172442.0-341936|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 13 - 4XMM J172442.0-341936](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-13---4xmm-j1724420-341936) ###
 
 RA/DEC: 17:24:42.1, -34:19:36.4 (0.45")  
 SIMBAD Unknown (2MASS J17244188-3419364)  
@@ -210,7 +210,7 @@ High flux state
 
 
 
-### [[Source 14 - 4XMM J172441.7-341127|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 14 - 4XMM J172441.7-341127](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-14---4xmm-j1724417-341127) ###
 
 RA/DEC: 17:24:41.8, -34:11:27.6 (0.95")  
 SIMBAD Star (2MASS J17244173-3411299)  
@@ -225,7 +225,7 @@ Past variability
 
 
 
-### [[Source 15 - 4XMM J172553.2-341731|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 15 - 4XMM J172553.2-341731](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-15---4xmm-j1725532-341731) ###
 
 RA/DEC: 17:25:53.2, -34:17:31.9 (0.74")  
 SIMBAD Unknown ([BGM2021] 409)  
@@ -241,7 +241,7 @@ Spectral alert
 
 
 
-### [[Source 16 - 4XMM J172610.4-341459|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 16 - 4XMM J172610.4-341459](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-16---4xmm-j1726104-341459) ###
 
 RA/DEC: 17:26:10.4, -34:15:00.0 (0.82")  
 Not in SIMBAD  
@@ -257,7 +257,7 @@ Spectral alert
 
 
 
-### [[Source 17 - 4XMM J172555.9-341233|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 17 - 4XMM J172555.8-341231](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-17---4xmm-j1725558-341231) ###
 
 RA/DEC: 17:25:55.9, -34:12:32.0 (0.94")  
 Not in SIMBAD  
@@ -272,7 +272,7 @@ Past variability
 
 
 
-### [[Source 18 - 4XMM J172600.8-341423|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 18 - 4XMM J172600.8-341423](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-18---4xmm-j1726008-341423) ###
 
 RA/DEC: 17:26:00.9, -34:14:23.3 (1.03")  
 SIMBAD Unknown (2MASS J17260064-3414270)  
@@ -288,7 +288,7 @@ Spectral alert
 
 
 
-### [[Source 19 - 4XMM J172815.9-350230|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 19 - 4XMM J172815.9-350230](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-19---4xmm-j1728159-350230) ###
 
 RA/DEC: 17:28:16.1, -35:02:29.3 (0.90")  
 Not in SIMBAD  
@@ -304,7 +304,7 @@ Spectral alert
 
 
 
-### [[Source 20 - 4XMM J172558.5-353231|GP MYHP Sources 11 ‐ 20]] ###
+### [Source 20 - 4XMM J172558.5-353231](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-20---4xmm-j1725585-353231) ###
 
 RA/DEC: 17:25:58.5, -35:32:30.9 (1.36")  
 SIMBAD CompactObject (SV* HV 7898)  
@@ -320,7 +320,7 @@ Past variability/Low flux state
 
 
 
-### [[Source 21 - 4XMM J172107.8-355012|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 21 - 4XMM J172107.8-355012](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-21---4xmm-j1721078-355012) ###
 
 RA/DEC: 17:21:07.8, -35:50:14.5 (1.26")  
 SIMBAD Star (2MASS J17210777-3550123)  
@@ -335,7 +335,7 @@ High flux state
 
 
 
-### [[Source 22 - 4XMM J172447.5-362403|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 22 - 4XMM J172447.6-362404](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-22---4xmm-j1724476-362404) ###
 
 RA/DEC: 17:24:47.6, -36:24:03.8 (0.57")  
 Not in SIMBAD  
@@ -351,7 +351,7 @@ Spectral alert
 
 
 
-### [[Source 23 - 4XMM J172422.1-360805|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 23 - 4XMM J172422.1-360804](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-23---4xmm-j1724221-360804) ###
 
 RA/DEC: 17:24:22.0, -36:08:06.0 (0.75")  
 SIMBAD Unknown (GPSR5 351.527-0.134)  
@@ -367,7 +367,7 @@ Spectral alert
 
 
 
-### [[Source 24 - 4XMM J172452.6-361420|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 24 - 4XMM J172452.6-361420](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-24---4xmm-j1724526-361420) ###
 
 RA/DEC: 17:24:52.6, -36:14:21.7 (1.41")  
 Not in SIMBAD  
@@ -383,7 +383,7 @@ Spectral alert
 
 
 
-### [[Source 25 - 4XMM J172111.1-355507|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 25 - 4XMM J172111.1-355507](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-25---4xmm-j1721111-355507) ###
 
 RA/DEC: 17:21:11.2, -35:55:07.0 (0.66")  
 SIMBAD Star (2MASS J17211117-3555083)  
@@ -400,7 +400,7 @@ Spectral alert
 
 
 
-### [[Source 26 - 4XMM J172236.2-361514|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 26 - 4XMM J172236.2-361514](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-26---4xmm-j1722362-361514) ###
 
 RA/DEC: 17:22:36.2, -36:15:14.5 (0.66")  
 Not in SIMBAD  
@@ -416,7 +416,7 @@ Spectral alert
 
 
 
-### [[Source 27 - 4XMM J171932.1-360939|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 27 - 4XMM J171932.1-360939](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-27---4xmm-j1719321-360939) ###
 
 RA/DEC: 17:19:32.2, -36:09:39.4 (0.57")  
 Not in SIMBAD  
@@ -432,7 +432,7 @@ Spectral alert
 
 
 
-### [[Source 28 - 4XMM J171940.2-360728|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 28 - 4XMM J171940.2-360728](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-28---4xmm-j1719402-360728) ###
 
 RA/DEC: 17:19:40.2, -36:07:28.9 (0.67")  
 Not in SIMBAD  
@@ -448,7 +448,7 @@ Spectral alert
 
 
 
-### [[Source 29 - 4XMM J172406.7-372757|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 29 - 4XMM J172406.7-372757](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-29---4xmm-j1724067-372757) ###
 
 RA/DEC: 17:24:06.8, -37:27:56.0 (0.37")  
 SIMBAD Unknown (SCR J1724-3727)  
@@ -464,7 +464,7 @@ Spectral alert
 
 
 
-### [[Source 30 - 4XMM J172337.4-373443|GP MYHP Sources 21 ‐ 30]] ###
+### [Source 30 - 4XMM J172337.4-373443](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-30---4xmm-j1723374-373443) ###
 
 RA/DEC: 17:23:37.4, -37:34:43.0 (1.06")  
 SIMBAD Star (2MASS J17233751-3734419)  
@@ -479,7 +479,7 @@ Low flux state
 
 
 
-### [[Source 31 - 4XMM J174941.8-281700|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 31 - 4XMM J174941.8-281700](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-31---4xmm-j1749418-281700) ###
 
 RA/DEC: 17:49:41.9, -28:17:04.0 (1.89")  
 Not in SIMBAD  
@@ -495,7 +495,7 @@ Spectral alert
 
 
 
-### [[Source 32 - 4XMM J175440.8-271954|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 32 - 4XMM J175440.8-271954](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-32---4xmm-j1754408-271954) ###
 
 RA/DEC: 17:54:40.8, -27:19:56.0 (0.84")  
 Not in SIMBAD  
@@ -511,7 +511,7 @@ Spectral alert
 
 
 
-### [[Source 33 - 4XMM J175448.0-262523|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 33 - 4XMM J175448.0-262523](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-33---4xmm-j1754480-262523) ###
 
 RA/DEC: 17:54:48.0, -26:25:22.9 (2.24")  
 Not in SIMBAD  
@@ -526,7 +526,7 @@ Past variability
 
 
 
-### [[Source 34 - 4XMM J175500.2-262101|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 34 - 4XMM J175500.2-262102](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-34---4xmm-j1755002-262102) ###
 
 RA/DEC: 17:55:00.2, -26:21:01.1 (1.68")  
 Not in SIMBAD  
@@ -542,7 +542,7 @@ Spectral alert
 
 
 
-### [[Source 35 - 4XMM J175428.7-261603|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 35 - 4XMM J175428.7-261603](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-35---4xmm-j1754287-261603) ###
 
 RA/DEC: 17:54:28.9, -26:16:03.5 (1.22")  
 Not in SIMBAD  
@@ -557,7 +557,7 @@ High flux state
 
 
 
-### [[Source 36 - 4XMM J180046.0-240118|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 36 - 4XMM J180046.0-240118](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-36---4xmm-j1800460-240118) ###
 
 RA/DEC: 18:00:46.1, -24:01:17.8 (1.54")  
 Not in SIMBAD  
@@ -573,7 +573,7 @@ Spectral alert
 
 
 
-### [[Source 37 - 4XMM J180032.4-240234|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 37 - 4XMM J180032.6-240238](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-37---4xmm-j1800326-240238) ###
 
 RA/DEC: 18:00:32.4, -24:02:33.6 (2.13")  
 SIMBAD Star (AGAL G005.911-00.387)  
@@ -589,7 +589,7 @@ Spectral alert
 
 
 
-### [[Source 38 - 4XMM J175328.4-244627|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 38 - 4XMM J175328.4-244627](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-38---4xmm-j1753284-244627) ###
 
 RA/DEC: 17:53:28.3, -24:46:27.5 (0.05")  
 SIMBAD Star (HD 162718)  
@@ -604,7 +604,7 @@ High flux state
 
 
 
-### [[Source 39 - 4XMM J175408.7-243825|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 39 - 4XMM J175408.7-243825](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-39---4xmm-j1754087-243825) ###
 
 RA/DEC: 17:54:08.6, -24:38:25.4 (1.18")  
 Not in SIMBAD  
@@ -620,7 +620,7 @@ Spectral alert
 
 
 
-### [[Source 40 - No 4XMM name|GP MYHP Sources 31 ‐ 40]] ###
+### [Source 40 - No 4XMM name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-40---no-4xmm-name) ###
 
 RA/DEC: 17:56:49.7, -25:15:07.5 (0.52")  
 Not in SIMBAD  
@@ -636,7 +636,7 @@ Spectral alert
 
 
 
-### [[Source 41 - 4XMM J180043.2-240149|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 41 - 4XMM J180043.2-240149](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-41---4xmm-j1800432-240149) ###
 
 RA/DEC: 18:00:43.3, -24:01:51.3 (0.84")  
 Not in SIMBAD  
@@ -651,7 +651,7 @@ High flux state
 
 
 
-### [[Source 42 - 4XMM J175812.3-234256|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 42 - 4XMM J175812.3-234256](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-42---4xmm-j1758123-234256) ###
 
 RA/DEC: 17:58:12.3, -23:42:59.5 (2.76")  
 Not in SIMBAD  
@@ -667,7 +667,7 @@ Spectral alert
 
 
 
-### [[Source 43 - 4XMM J180136.0-234204|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 43 - 4XMM J180136.0-234204](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-43---4xmm-j1801360-234204) ###
 
 RA/DEC: 18:01:36.1, -23:42:03.5 (1.06")  
 Not in SIMBAD  
@@ -682,7 +682,7 @@ Low flux state
 
 
 
-### [[Source 44 - No 4XMM name|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 44 - No 4XMM name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-44---no-4xmm-name) ###
 
 RA/DEC: 18:02:26.9, -23:25:37.7 (1.22")  
 Not in SIMBAD  
@@ -698,7 +698,7 @@ Spectral alert
 
 
 
-### [[Source 45 - 4XMM J175136.8-275858|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 45 - 4XMM J175136.9-275858](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-45---4xmm-j1751369-275858) ###
 
 RA/DEC: 17:51:36.9, -27:58:59.0 (0.24")  
 Not in SIMBAD  
@@ -714,7 +714,7 @@ Spectral alert
 
 
 
-### [[Source 46 - 4XMM J174659.5-275749|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 46 - 4XMM J174659.5-275749](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-46---4xmm-j1746595-275749) ###
 
 RA/DEC: 17:46:59.4, -27:57:50.3 (1.01")  
 Not in SIMBAD  
@@ -730,7 +730,7 @@ Spectral alert
 
 
 
-### [[Source 47 - 4XMM J173819.1-302355|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 47 - 4XMM J173819.1-302355](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-47---4xmm-j1738191-302355) ###
 
 RA/DEC: 17:38:19.2, -30:23:57.0 (0.59")  
 Not in SIMBAD  
@@ -746,7 +746,7 @@ Spectral alert
 
 
 
-### [[Source 48 - 4XMM J173527.5-325554|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 48 - 4XMM J173527.5-325554](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-48---4xmm-j1735275-325554) ###
 
 RA/DEC: 17:35:27.4, -32:55:53.2 (0.48")  
 SIMBAD CompactObject (IGR J17354-3255)  
@@ -762,7 +762,7 @@ Spectral alert
 
 
 
-### [[Source 49 - 4XMM J173408.7-332848|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 49 - 4XMM J173408.7-332848](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-49---4xmm-j1734087-332848) ###
 
 RA/DEC: 17:34:08.7, -33:28:49.1 (6.17")  
 Not in SIMBAD  
@@ -778,7 +778,7 @@ Spectral alert
 
 
 
-### [[Source 50 - 4XMM J173155.0-332836|GP MYHP Sources 41 ‐ 50]] ###
+### [Source 50 - 4XMM J173155.0-332836](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-50---4xmm-j1731550-332836) ###
 
 RA/DEC: 17:31:55.2, -33:28:37.6 (1.10")  
 Not in SIMBAD  
