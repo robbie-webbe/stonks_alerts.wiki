@@ -200,7 +200,7 @@ Other X-ray observations
 + No Chandra
 
 
-## Source 69 - [No XMM name]() ##
+## Source 69 - [No 4XMM name]() ##
 
 RA/DEC: 17:20:54.8, -37:13:34.3 (1.14")
 
