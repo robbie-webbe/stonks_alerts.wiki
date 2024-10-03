@@ -20,7 +20,7 @@ Spectral alert
 
 
 
-### [[Source 2 - 4XMM J174525.0-304750|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 2 - 4XMM J174525.0-304750](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-2---4xmm-j1745250-304750) ###
 
 RA/DEC: 17:45:24.98, -30:47:50.7 (0.38")  
 SIMBAD Star (TYC 7377-839-1)  
@@ -36,7 +36,7 @@ Spectral alert
 
 
 
-### [[Source 3 - 4XMM J174555.4-304240|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 3 - 4XMM J174555.4-304240](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-3---4xmm-j1745554-304240) ###
 
 RA/DEC: 17:45:55.32, -30:42:40.3 (0.55")  
 Not in SIMBAD  
@@ -51,7 +51,7 @@ First detection
 
 
 
-### [[Source 4 - 4XMM J174623.4-303758|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 4 - 4XMM J174623.4-303758](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-4---4xmm-j1746234-303758) ###
 
 RA/DEC: 17:46:23.4, -30:37:58.2 (0.79")  
 SIMBAD Unknown ([JBN2011] 1005)  
@@ -67,7 +67,7 @@ Spectral alert
 
 
 
-### [[Source 5 - 4XMM J174405.0-303952|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 5 - 4XMM J174405.0-303952](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-5---4xmm-j1744050-303952) ###
 
 RA/DEC: 17:44:05.0, -30:39:54.2 (0.49")  
 Not in SIMBAD  
@@ -83,7 +83,7 @@ Spectral alert
 
 
 
-### [[Source 6 - 4XMM J173841.4-301458|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 6 - 4XMM J173841.4-301458](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-6---4xmm-j1738414-301458) ###
 
 RA/DEC: 17:38:41.5, -30:14:58 (0.9")  
 Not in SIMBAD  
@@ -100,7 +100,7 @@ Spectral alert
 
 
 
-### [[Source 7 - 4XMM J173959.5-303847|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 7 - 4XMM J173959.5-303847](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-7---4xmm-j1739595-303847) ###
 
 RA/DEC: 17:39:59.6, 30:38:46.8 (1.17")  
 SIMBAD Star (HD 316176)  
@@ -115,7 +115,7 @@ Low flux state
 
 
 
-### [[Source 8 - 4XMM J173947.4-310152|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 8 - 4XMM J173947.4-310152](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-8---4xmm-j1739474-310152) ###
 
 RA/DEC: 17:39:47.4, -31:01:51.3 (1.33")  
 Not in SIMBAD  
@@ -131,7 +131,7 @@ Spectral alert
 
 
 
-### [[Source 9 - 4XMM J173409.6-322946|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 9 - 4XMM J173409.6-322946](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-9---4xmm-j1734096-322946) ###
 
 RA/DEC: 17:34:09.7, -32:29:47.2 (0.55")  
 Not in SIMBAD  
@@ -146,7 +146,7 @@ First detection
 
 
 
-### [[Source 10 - 4XMM J173406.1-322857|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 10 - 4XMM J173406.1-322857](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-10---4xmm-j1734061-322857) ###
 
 RA/DEC: 17:34:06.2 , -32:28:57.2 (2.25")  
 Not in SIMBAD  
