@@ -5,7 +5,7 @@ As the STONKS database is only updated incrementally with each new version of th
 
 ## Unique Sources ##
 
-### [[Source 1 - 4XMM J173828.0-292842|GP MYHP Sources 1 ‐ 10]] ###
+### [Source 1 - 4XMM J173828.0-292842](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-1---4xmm-j1738280-292842) ###
 
 RA/DEC: 17:38:27.9, -29:28:41.5 (0.72")  
 SIMBAD Unknown (2MASS J17382849-2928445)  
