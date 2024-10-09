@@ -29,7 +29,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 10997 Chandra 2010-07-30
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -116,7 +116,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - Dwarf star.
 
 
 
@@ -203,7 +203,7 @@ Other X-ray observations
 + 24083 Chandra 2022-04-05
 + 24148 Chandra 2022-09-24
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -232,7 +232,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 9050 Chandra 2009-02-06
 
-Provisional classification - 
+Provisional classification - High mass X-ray binary.
 
 
 
@@ -323,6 +323,6 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - Star.
 
 
