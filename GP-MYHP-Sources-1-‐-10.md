@@ -34,6 +34,9 @@ Other X-ray observations
 + 24029 Chandra - 2022-08-25
 + 24033 Chandra - 2022-08-25
 
+Provisional classification - 
+
+
 
 ## Source 2 - [4XMM J174525.0-304750](http://xmm-catalog.irap.omp.eu/source/208860104010003) ##
 
@@ -55,6 +58,9 @@ Other X-ray observations
 + 24123 Chandra - 2022-04-13
 + 24124 Chandra - 2022-04-13
 + 23573 Chandra - 2022-05-20
+
+Provisional classification - 
+
 
 
 ## Source 3 - [4XMM J174555.4-304240](http://xmm-catalog.irap.omp.eu/source/208860104010004) ##
@@ -80,6 +86,9 @@ Other X-ray observations
 + 24124 Chandra 2022-04-13
 + 23573 Chandra 2022-05-20
 + 24162 Chandra 2022-10-04
+
+Provisional classification - 
+
 
 
 ## Source 4 - [4XMM J174623.4-303758](http://xmm-catalog.irap.omp.eu/source/208860104010009) ##
@@ -131,6 +140,9 @@ Other X-ray observations
 + 24160 Chandra 2022-04-13
 + 24161 Chandra 2022-04-13
 
+Provisional classification - 
+
+
 
 ## Source 6 - [4XMM J173841.4-301458](http://xmm-catalog.irap.omp.eu/source/205547201010050) ##
 
@@ -152,6 +164,9 @@ Other X-ray observations
 + 24108 Chandra 2022-03-04
 + 24142 Chandra 2022-06-04
 + 24148 Chandra 2022-09-24
+
+Provisional classification - 
+
 
 
 ## Source 7 - [4XMM J173959.5-303847](http://xmm-catalog.irap.omp.eu/source/208860110010010) ##
@@ -178,6 +193,9 @@ Other X-ray observations
 + 24159 Chandra 2022-04-14
 + 24086 Chandra 2022-09-06
 
+Provisional classification - 
+
+
 
 ## Source 8 - [4XMM J173947.4-310152](http://xmm-catalog.irap.omp.eu/source/208860205010023) ##
 
@@ -201,6 +219,9 @@ Other X-ray observations
 + 2687 Chandra 2002-05-07
 + 24094 Chandra 2021-05-20
 + 24166 Chandra 2022-10-07
+
+Provisional classification - 
+
 
 
 ## Source 9 - [4XMM J173409.6-322946](http://xmm-catalog.irap.omp.eu/source/208860402010001) ##
@@ -226,6 +247,9 @@ XMM observations with source in FoV:
 
 Other X-ray observations
 + No Chandra
+
+Provisional classification - 
+
 
 
 ## Source 10 - [4XMM J173406.1-322857](http://xmm-catalog.irap.omp.eu/source/208860402010020) ##
@@ -261,3 +285,7 @@ XMM observations with source in FoV:
 
 Other X-ray observations
 + No Chandra
+
+Provisional classification - 
+
+
