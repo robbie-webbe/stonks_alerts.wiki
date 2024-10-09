@@ -27,7 +27,7 @@ Other X-ray observations
 + 2574 Chandra 2002-08-31
 + 8975 Chandra 2009-01-26
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -134,7 +134,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -162,7 +162,7 @@ Other X-ray observations
 + 2574 Chandra 2022-08-31
 + 8975 Chandra 2009-01-26
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -256,7 +256,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - High proper motion star.
 
 
 
@@ -281,6 +281,6 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 1934 Chandra 2001-09-04
 
-Provisional classification - 
+Provisional classification - Star.
 
 
