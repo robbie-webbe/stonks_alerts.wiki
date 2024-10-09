@@ -27,6 +27,9 @@ Other X-ray observations
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
 
+Provisional classification - 
+
+
 
 ## Source 12 - [4XMM J172601.2-341621](http://xmm-catalog.irap.omp.eu/source/208860404010023) ##
 
@@ -50,6 +53,9 @@ Other X-ray observations
 + 10987 Chandra 2010-07-17
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
+
+Provisional classification - 
+
 
 
 ## Source 13 - [4XMM J172442.0-341936](http://xmm-catalog.irap.omp.eu/source/208860404010024) ##
@@ -78,6 +84,9 @@ Other X-ray observations
 + 26003 Chandra 2022-08-23
 + 26004 Chandra 2022-09-02
 
+Provisional classification - 
+
+
 
 ## Source 14 - [4XMM J172441.7-341127](http://xmm-catalog.irap.omp.eu/source/208860404010032) ##
 
@@ -100,6 +109,9 @@ Other X-ray observations
 + 18453 Chandra 2016-07-05
 + 26003 Chandra 2022-08-23
 
+Provisional classification - 
+
+
 
 ## Source 15 - [4XMM J172553.2-341731](http://xmm-catalog.irap.omp.eu/source/208860404010053) ##
 
@@ -118,6 +130,9 @@ Other X-ray observations
 + 10987 Chandra 2010-07-17
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
+
+Provisional classification - 
+
 
 
 ## Source 16 - [4XMM J172610.4-341459](http://xmm-catalog.irap.omp.eu/source/208860404010057) ##
@@ -143,6 +158,9 @@ Other X-ray observations
 + 10987 Chandra 2010-07-17
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
+
+Provisional classification - 
+
 
 
 ## Source 17 - [4XMM J172555.8-341231](http://xmm-catalog.irap.omp.eu/source/208860404010059) ##
@@ -174,6 +192,9 @@ Other X-ray observations
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
 
+Provisional classification - 
+
+
 
 ## Source 18 - [4XMM J172600.8-341423](http://xmm-catalog.irap.omp.eu/source/208860404010068) ##
 
@@ -200,6 +221,9 @@ Other X-ray observations
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
 
+Provisional classification - 
+
+
 
 ## Source 19 - [4XMM J172815.9-350230](http://xmm-catalog.irap.omp.eu/source/208860407010008) ##
 
@@ -222,6 +246,9 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 4652 Chandra 2004-10-06
 
+Provisional classification - 
+
+
 
 ## Source 20 - [4XMM J172558.5-353231](http://xmm-catalog.irap.omp.eu/source/208860607010014) ##
 
@@ -243,3 +270,7 @@ XMM observations with source in FoV:
 
 Other X-ray observations
 + 10514 Chandra 2009-02-06
+
+Provisional classification - 
+
+
