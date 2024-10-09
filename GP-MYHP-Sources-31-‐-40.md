@@ -257,7 +257,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - $\gamma$ Cas star.
+Provisional classification - $\gamma$-Cas star.
 
 
 
