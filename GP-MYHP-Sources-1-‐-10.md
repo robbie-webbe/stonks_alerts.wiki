@@ -193,7 +193,7 @@ Other X-ray observations
 + 24159 Chandra 2022-04-14
 + 24086 Chandra 2022-09-06
 
-Provisional classification - 
+Provisional classification - High proper motion star.
 
 
 
@@ -248,7 +248,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -286,6 +286,6 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - Star.
 
 
