@@ -43,7 +43,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 10997 Chandra 2010-07-30
 
-Provisional classification - 
+Provisional classification - Cataclysmic variable.
 
 
 
@@ -98,7 +98,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -126,7 +126,7 @@ Other X-ray observations
 + 24174 Chandra 2022-08-29
 + 24103 Chandra 2022-09-13
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -157,7 +157,7 @@ Other X-ray observations
 + 24183 Chandra 2022-06-06
 + 24028 Chandra 2022-10-02
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -190,7 +190,7 @@ Other X-ray observations
 + 24182 Chandra 2022-06-06
 + 24183 Chandra 2022-06-06
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -220,7 +220,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -288,6 +288,6 @@ Other X-ray observations
 + 21582 Chandra 2019-07-02
 + 21590 Chandra 2019-07-02
 
-Provisional classification - 
+Provisional classification - Cataclysmic variable.
 
 
