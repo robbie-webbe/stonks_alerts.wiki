@@ -23,6 +23,9 @@ Other X-ray observations
 + 24080 Chandra 2022-04-05
 + 24216 Chandra 2022-05-27
 
+Provisional classification - 
+
+
 
 ## Source 62 - [No 4XMM Name]() ##
 
@@ -39,6 +42,9 @@ XMM observations with source in FoV:
 
 Other X-ray observations
 + 10997 Chandra 2010-07-30
+
+Provisional classification - 
+
 
 
 ## [Source 63 - ?4XMM J175947.8-240354?]() ##
@@ -61,6 +67,9 @@ XMM observations with source in FoV:
 
 Other X-ray observations
 + 10997 Chandra 2010-07-30
+
+Provisional classification - 
+
 
 
 ## Source 64 - [4XMM J173057.6-333048](http://xmm-catalog.irap.omp.eu/source/207436101010002) ##
@@ -89,6 +98,9 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
+Provisional classification - 
+
+
 
 ## Source 65 - [?4XMM J174223.3-311610?]() ##
 
@@ -113,6 +125,9 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 24174 Chandra 2022-08-29
 + 24103 Chandra 2022-09-13
+
+Provisional classification - 
+
 
 
 ## Source 66 - [?4XMM J173941.1-292939?]() ##
@@ -141,6 +156,9 @@ Other X-ray observations
 + 24182 Chandra 2022-06-06
 + 24183 Chandra 2022-06-06
 + 24028 Chandra 2022-10-02
+
+Provisional classification - 
+
 
 
 ## Source 67 - [4XMM J173923.9-293301](http://xmm-catalog.irap.omp.eu/source/203042203010007) ##
@@ -172,6 +190,9 @@ Other X-ray observations
 + 24182 Chandra 2022-06-06
 + 24183 Chandra 2022-06-06
 
+Provisional classification - 
+
+
 
 ## Source 68 - [No 4XMM name]() ##
 
@@ -198,6 +219,9 @@ XMM observations with source in FoV:
 
 Other X-ray observations
 + No Chandra
+
+Provisional classification - 
+
 
 
 ## Source 69 - [No 4XMM name]() ##
@@ -230,6 +254,9 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 10520 Chandra 2009-06-19
 
+Provisional classification - 
+
+
 
 ## Source 70 - [4XMM J174643.8-292831](http://xmm-catalog.irap.omp.eu/source/205110011010024) ##
 
@@ -260,3 +287,7 @@ Other X-ray observations
 + 9040 Chandra 2008-07-16
 + 21582 Chandra 2019-07-02
 + 21590 Chandra 2019-07-02
+
+Provisional classification - 
+
+
