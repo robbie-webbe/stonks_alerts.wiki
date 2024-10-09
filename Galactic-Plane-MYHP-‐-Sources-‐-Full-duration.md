@@ -73,7 +73,7 @@ Provisional classification -
 RA/DEC: 17:44:05.0, -30:39:54.2 (0.49")  
 Not in SIMBAD  
 Nearest Gaia - 4056674268383146752 M_G 13.31, 4.959"  
-Nearest 2MASS - 17440506-3039522 M_J 13.95, 2.131"  
+Nearest 2MASS - 17440506-3039522 M_J 13.95, 2.131"  https://github.com/robbie-webbe/stonks_alerts/wiki/_new
 Nearest AllWISE - J174405.05-303952.1 M_W1 10.04, 2.204"
 
 First detection  
@@ -112,7 +112,7 @@ Nearest AllWISE - J173959.76-303848.6 M_W1 7.33, 2.820"
 Low flux state
 + Observation 0886011001 Source 10
 
-Provisional classification - 
+Provisional classification - High proper motion star.
 
 
 
@@ -143,7 +143,7 @@ No AllWISE sources within 5"
 First detection
 + Observation 0886040201 Source 1
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -161,7 +161,7 @@ Spectral alert
 + Observation 0934200401 Source 3
 + Observation 0934201001 Source 19
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -177,7 +177,7 @@ High flux state
 Spectral alert
 + Observation 0886040401 Source 15
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -192,7 +192,7 @@ No AllWISE sources within 5"
 Low flux state
 + Observation 0886040401 Source 23
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -207,7 +207,7 @@ No AllWISE sources within 5"
 High flux state
 + Observation 0886040401 Source 24
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -222,7 +222,7 @@ No AllWISE sources within 5"
 Past variability
 + Observation 0886040401 Source 32
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -269,7 +269,7 @@ Nearest AllWISE - J172556.06-341229.1 M_W1 9.41, 3.492"
 Past variability
 + Observation 0886040401 Source 59
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -285,7 +285,7 @@ Past variability
 Spectral alert
 + Observation 0886040401 Source 68
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -317,7 +317,7 @@ Past variability/Low flux state
 + Observation 0886060701 Source 14
 + Observation 0886060901 Source 4
 
-Provisional classification - 
+Provisional classification - Cataclysmic variable.
 
 
 
@@ -332,7 +332,7 @@ No AllWISE sources within 6.3"
 High flux state
 + Observation 0886070501 Source 39
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -380,7 +380,7 @@ Low flux state
 Spectral alert
 + Observation 0886070601 Source 25
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -397,7 +397,7 @@ Spectral alert
 + Observation 0886070701 Source 2
 + Observation 0886070901 Source 28
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -461,7 +461,7 @@ Low flux state
 Spectral alert
 + Observation 0886080501 Source 2
 
-Provisional classification - 
+Provisional classification - High proper motion star.
 
 
 
@@ -476,7 +476,7 @@ Nearest AllWISE - J172337.52-373442.0 M_W1 11.44, 1.726"
 Low flux state
 + Observation 0886080501 Source 12
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -492,7 +492,7 @@ Past variability
 Spectral alert
 + Observation 0886080701 Source 53
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -508,7 +508,7 @@ Low flux state
 Spectral alert
 + Observation 0886081001 Source 7
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -523,7 +523,7 @@ Nearest AllWISE - J175447.55-262532.1 M_W1 9.90, 10.975"
 Past variability
 + Observation 0886081201 Source 49
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -554,7 +554,7 @@ Nearest AllWISE - J175428.75-261603.8 M_W1 11.74, 1.996"
 High flux state
 + Observation 0886081301 Source 33
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -586,7 +586,7 @@ First detection
 Spectral alert
 + Observation 0886090501 Source 166
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -601,7 +601,7 @@ Nearest AllWISE - J175328.44-244627.6 M_W1 5.50, 1.920"
 High flux state
 + Observation 0886090801 Source 1
 
-Provisional classification - 
+Provisional classification - $\gamma$-Cas star.
 
 
 
@@ -648,7 +648,7 @@ Nearest AllWISE - J180043.48-240147.9 M_W1 7.98, 4.186"
 High flux state
 + Observation 0886101301 Source 179
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -695,7 +695,7 @@ First detection
 Spectral alert
 + Observation 0886110901 Source 33
 
-Provisional classification - 
+Provisional classification - Dwarf star.
 
 
 
@@ -743,7 +743,7 @@ Past variability
 Spectral alert
 + Observation 0886121201 Source 4
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -759,7 +759,7 @@ Past variability
 Spectral alert
 + Observation 0916791201 Source 1
 
-Provisional classification - 
+Provisional classification - High mass X-ray binary.
 
 
 
@@ -791,7 +791,7 @@ High flux state
 Spectral alert
 + Observation 0916800401 Source 13
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -824,7 +824,7 @@ Spectral alert
 + Observation 0916811501 Source 1
 + Observation 0916811901 Source 1 (No spectral alert)
 
-Provisional classification - 
+Provisional classification - RS Canum Venaticorum variable star.
 
 
 
@@ -855,7 +855,7 @@ Nearest AllWISE - J173110.52-344038.7 M_W1 10.45, 6.681"
 High flux state
 + Observation 0916811401 Source 17
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -871,7 +871,7 @@ High flux state
 Spectral alert
 + Observation 0916811501 Source 2
 
-Provisional classification - 
+Provisional classification - X-ray binary.
 
 
 
@@ -904,7 +904,7 @@ Spectral alert
 + Observation 0932190601 Source 2
 + Observation 0932190901 Source 1
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -935,7 +935,7 @@ Nearest AllWISE - J175316.71-265250.7 M_W1 8.29, 0.494"
 Low flux state
 + Observation 0932191101 Source 1
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -981,7 +981,7 @@ No AllWISE sources within 5"
 High flux state
 + Observation 0932201101 Source 30
 
-Provisional classification - 
+Provisional classification - Cataclysmic variable.
 
 
 
@@ -1011,7 +1011,7 @@ Nearest AllWISE - J173057.79-333048.8 M_W1 7.48, 2.454"
 Low flux state
 + Observation 0934200101 Source 30
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -1026,7 +1026,7 @@ Nearest AllWISE - J174223.96-311556.6 M_W1 7.69, 4.568"
 First detection
 + Observation 0934200701 Source 3
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -1041,7 +1041,7 @@ No AllWISE sources within 5"
 First detection
 + Observation 0934200801 Source 5
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -1057,7 +1057,7 @@ Past variability
 Spectral alert
 + Observation 0934200801 Source 11
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -1073,7 +1073,7 @@ First detection
 Spectral alert
 + Observation 0934201001 Source 2
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -1105,7 +1105,7 @@ High flux state
 Spectral alert
 + Observation 0934210301 Source 6
 
-Provisional classification - 
+Provisional classification - Cataclysmic variable.
 
 
 
