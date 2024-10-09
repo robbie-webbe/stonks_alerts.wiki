@@ -46,7 +46,7 @@ Other X-ray observations
 + 24067 Chandra 2022-06-15
 + 24069 Chandra 2022-07-20
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -73,7 +73,7 @@ Other X-ray observations
 + 24121 Chandra 2022-06-04
 + 24209 Chandra 2022-06-24
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -111,7 +111,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 4550 Chandra 2004-07-03
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -176,7 +176,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 4550 Chandra 2004-07-03
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -232,7 +232,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 10997 Chandra 2010-07-30
 
-Provisional classification - 
+Provisional classification - Young stellar object.
 
 
 
@@ -257,7 +257,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - 
+Provisional classification - \gamma Cas star.
 
 
 
