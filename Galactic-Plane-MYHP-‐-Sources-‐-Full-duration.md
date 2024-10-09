@@ -48,7 +48,7 @@ No AllWISE sources within 5"
 First detection
 + Observation 0886010401 Source 4
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
