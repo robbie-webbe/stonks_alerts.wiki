@@ -87,7 +87,7 @@ Other X-ray observations
 + 23573 Chandra 2022-05-20
 + 24162 Chandra 2022-10-04
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
