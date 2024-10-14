@@ -51,6 +51,8 @@ We here list the specific sources which comprise each class. Those objects which
 
 ### Star (Main Sequence) ###
 
+[Source 7 - 4XMM J173959.5-303847](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-7---4xmm-j1739595-303847). Low Flux. $2.8 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 9.4\times 10^{27}$ erg s $^{-1}$ at 0.05kpc.
+
 
 
 ### Undetermined ###
