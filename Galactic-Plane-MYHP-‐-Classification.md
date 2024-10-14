@@ -7,8 +7,18 @@ How are sources classed?
 
 ### Class Populations ###
 
-Total Sources: 70
+Total Sources (Previously known X-ray source): 70
 
+Star (Main Sequence):  ()
+Young Stellar Object:  ()
+Cataclysmic Variable:  ()
+Low-Mass X-ray Binary:  ()
+High-Mass X-ray Binary:  ()
+RS CVn Variable:  ()
+$\gamma$-Cas Star:  ()
+Magnetar:  ()
+
+Undetermined: 
 
 
 ## Class Listings ##
