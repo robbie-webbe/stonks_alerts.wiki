@@ -6,6 +6,7 @@ How are sources classed?
 
 
 ### Class Populations ###
+We list here the total numbers of sources within each class as determined by our classification methodology. For each class we note the number of sources which are previously known (either by SIMBAD association or via a previous catalogue through XMM, Chandra Swift etc.) in the bracketed number.
 
 Total Sources (Previously known X-ray source): 70 (45)
 
@@ -13,8 +14,8 @@ Total Sources (Previously known X-ray source): 70 (45)
 [Young Stellar Object](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#young-stellar-object):  ()  
 [Cataclysmic Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#cataclysmic-variable):  ()  
 [Low-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#low-mass-x-ray-binary):  ()  
-[High-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#high-mass-x-ray-binary):  ()  
-[RS CVn Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#rs-cvn-variable-1):  ()  
+[High-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#high-mass-x-ray-binary): 1 (1)  
+[RS CVn Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#rs-cvn-variable-1): 1 (1)  
 [$\gamma$-Cas Star](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#gamma-cas-star-1): 1 (1)  
 [Magnetar](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#magnetar-1): 1 (1)  
 
@@ -37,7 +38,7 @@ We here list the specific sources which comprise each class. Those objects which
 [Source 52 - 4XMM J173030.7-343220](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-52---4xmm-j1730307-343220). Low Flux. Spectral. $\sim2 \times 10^{-12}$ erg s $^{-1}$ cm $^{-2}$. $L_X \sim3\times 10^{31}$ erg s $^{-1}$ at 0.4kpc.
 
 ### High-Mass X-ray Binary ###
-
+[Source 48 - 4XMM J173527.5-325554](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-48---4xmm-j1735275-325554). Past Variability. Spectral. $2.4 \times 10^{-12}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.5\times 10^{35}$ erg s $^{-1}$ at 28kpc.
 
 ### Low-Mass X-ray Binary ###
 
