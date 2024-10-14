@@ -14,7 +14,7 @@ Young Stellar Object:  ()
 Cataclysmic Variable:  ()  
 Low-Mass X-ray Binary:  ()  
 High-Mass X-ray Binary:  ()  
-RS CVn Variable:  ()  
+[RS CVn Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#rs-cvn-variable-1):  ()  
 [$\gamma$-Cas Star](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#gamma-cas-star-1): 1 (1)  
 [Magnetar](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#magnetar-1): 1 (1)  
 
