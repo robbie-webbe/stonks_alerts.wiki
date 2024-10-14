@@ -15,11 +15,7 @@ Cataclysmic Variable:  ()
 Low-Mass X-ray Binary:  ()  
 High-Mass X-ray Binary:  ()  
 RS CVn Variable:  ()  
-$\gamma$-Cas Star: 1 (1)  ## Classification Overview ##
-
-Source classifications.
-
-How are sources classed?
+$\gamma$-Cas Star: 1 (1)
 
 
 ### Class Populations ###
