@@ -11,7 +11,7 @@ Total Sources (Previously known X-ray source): 70 (45)
 
 Star (Main Sequence):  ()  
 Young Stellar Object:  ()  
-Cataclysmic Variable:  ()  
+[Cataclysmic Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#cataclysmic-variable):  ()  
 [Low-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#low-mass-x-ray-binary):  ()  
 [High-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#high-mass-x-ray-binary):  ()  
 [RS CVn Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#rs-cvn-variable-1):  ()  
