@@ -15,19 +15,6 @@ Cataclysmic Variable:  ()
 Low-Mass X-ray Binary:  ()  
 High-Mass X-ray Binary:  ()  
 RS CVn Variable:  ()  
-$\gamma$-Cas Star: 1 (1)
-
-
-### Class Populations ###
-
-Total Sources (Previously known X-ray source): 70 (45)
-
-Star (Main Sequence):  ()  
-Young Stellar Object:  ()  
-Cataclysmic Variable:  ()  
-Low-Mass X-ray Binary:  ()  
-High-Mass X-ray Binary:  ()  
-RS CVn Variable:  ()  
 $\gamma$-Cas Star: 1 (1)  
 Magnetar: 1 (1)  
 
