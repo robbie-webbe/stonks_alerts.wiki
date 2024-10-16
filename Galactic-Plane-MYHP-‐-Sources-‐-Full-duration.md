@@ -112,7 +112,7 @@ Nearest AllWISE - J173959.76-303848.6 M_W1 7.33, 2.820"
 Low flux state
 + Observation 0886011001 Source 10
 
-Provisional classification - High proper motion star.
+Classification - Star (High proper motion).
 
 
 
@@ -177,7 +177,7 @@ High flux state
 Spectral alert
 + Observation 0886040401 Source 15
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -192,7 +192,7 @@ No AllWISE sources within 5"
 Low flux state
 + Observation 0886040401 Source 23
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -207,7 +207,7 @@ No AllWISE sources within 5"
 High flux state
 + Observation 0886040401 Source 24
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -222,7 +222,7 @@ No AllWISE sources within 5"
 Past variability
 + Observation 0886040401 Source 32
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -269,7 +269,7 @@ Nearest AllWISE - J172556.06-341229.1 M_W1 9.41, 3.492"
 Past variability
 + Observation 0886040401 Source 59
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -380,7 +380,7 @@ Low flux state
 Spectral alert
 + Observation 0886070601 Source 25
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -461,7 +461,7 @@ Low flux state
 Spectral alert
 + Observation 0886080501 Source 2
 
-Provisional classification - High proper motion star.
+Classification - Star (High proper motion).
 
 
 
@@ -476,7 +476,7 @@ Nearest AllWISE - J172337.52-373442.0 M_W1 11.44, 1.726"
 Low flux state
 + Observation 0886080501 Source 12
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -508,7 +508,7 @@ Low flux state
 Spectral alert
 + Observation 0886081001 Source 7
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -523,7 +523,7 @@ Nearest AllWISE - J175447.55-262532.1 M_W1 9.90, 10.975"
 Past variability
 + Observation 0886081201 Source 49
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -554,7 +554,7 @@ Nearest AllWISE - J175428.75-261603.8 M_W1 11.74, 1.996"
 High flux state
 + Observation 0886081301 Source 33
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -601,7 +601,7 @@ Nearest AllWISE - J175328.44-244627.6 M_W1 5.50, 1.920"
 High flux state
 + Observation 0886090801 Source 1
 
-Provisional classification - $\gamma$-Cas star.
+Classification - $\gamma$-Cas star.
 
 
 
@@ -648,7 +648,7 @@ Nearest AllWISE - J180043.48-240147.9 M_W1 7.98, 4.186"
 High flux state
 + Observation 0886101301 Source 179
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -743,7 +743,7 @@ Past variability
 Spectral alert
 + Observation 0886121201 Source 4
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -759,7 +759,7 @@ Past variability
 Spectral alert
 + Observation 0916791201 Source 1
 
-Provisional classification - High mass X-ray binary.
+Classification - High mass X-ray binary.
 
 
 
@@ -824,7 +824,7 @@ Spectral alert
 + Observation 0916811501 Source 1
 + Observation 0916811901 Source 1 (No spectral alert)
 
-Provisional classification - RS Canum Venaticorum variable star.
+Classification - RS Canum Venaticorum variable star.
 
 
 
@@ -855,7 +855,7 @@ Nearest AllWISE - J173110.52-344038.7 M_W1 10.45, 6.681"
 High flux state
 + Observation 0916811401 Source 17
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -871,7 +871,7 @@ High flux state
 Spectral alert
 + Observation 0916811501 Source 2
 
-Provisional classification - X-ray binary.
+Classification - X-ray binary.
 
 
 
@@ -935,7 +935,7 @@ Nearest AllWISE - J175316.71-265250.7 M_W1 8.29, 0.494"
 Low flux state
 + Observation 0932191101 Source 1
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -1011,7 +1011,7 @@ Nearest AllWISE - J173057.79-333048.8 M_W1 7.48, 2.454"
 Low flux state
 + Observation 0934200101 Source 30
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -1026,7 +1026,7 @@ Nearest AllWISE - J174223.96-311556.6 M_W1 7.69, 4.568"
 First detection
 + Observation 0934200701 Source 3
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -1041,7 +1041,7 @@ No AllWISE sources within 5"
 First detection
 + Observation 0934200801 Source 5
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
