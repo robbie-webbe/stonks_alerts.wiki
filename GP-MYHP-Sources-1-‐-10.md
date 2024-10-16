@@ -193,7 +193,7 @@ Other X-ray observations
 + 24159 Chandra 2022-04-14
 + 24086 Chandra 2022-09-06
 
-Classification - High proper motion star.
+Classification - Star (High proper motion).
 
 
 
