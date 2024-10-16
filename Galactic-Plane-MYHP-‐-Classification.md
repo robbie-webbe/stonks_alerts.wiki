@@ -57,6 +57,8 @@ We here list the specific sources which comprise each class. Those objects which
 
 [Source 12 - 4XMM J172601.2-341621](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-12---4xmm-j1726012-341621). Low Flux. $4.3 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 5.4\times 10^{31}$ erg s $^{-1}$ at 1.6kpc.
 
+[Source 13 - 4XMM J172442.0-341936](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-13---4xmm-j1724420-341936). High Flux. $2.6 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 2.1\times 10^{31}$ erg s $^{-1}$ at 1.0kpc.
+
 [Source 14 - 4XMM J172441.7-341127](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-14---4xmm-j1724417-341127). Past Var. $1.2 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 3.9\times 10^{31}$ erg s $^{-1}$ at 1.9kpc.
 
 [Source 17 - 4XMM J172555.8-341231](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-17---4xmm-j1725558-341231). Past Var. $8.3 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.1\times 10^{31}$ erg s $^{-1}$ at 1.4kpc.
