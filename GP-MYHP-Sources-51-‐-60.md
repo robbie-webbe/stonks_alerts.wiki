@@ -56,7 +56,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - RS Canum Venaticorum variable star.
+Classification - RS Canum Venaticorum variable star.
 
 
 
@@ -109,7 +109,7 @@ Other X-ray observations
 + 11234 Chandra 2010-05-18
 + 22423 Chandra 2021-04-07
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -134,7 +134,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - X-ray binary.
+Classification - X-ray binary.
 
 
 
@@ -245,7 +245,7 @@ Other X-ray observations
 + 24213 Chandra 2022-04-07
 + 24077 Chandra 2022-06-28
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
