@@ -9,6 +9,8 @@ For a breakdown and listing of the observations involved which do not include al
 
 For a listing of the basic details on these alerts see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
+For a listing of how these sources are classified see [[Galactic Plane MYHP Source Classification|Galactic Plane MYHP ‐ Classification]].
+
 
 ### Alert Population ###
 
