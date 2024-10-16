@@ -10,7 +10,7 @@ We list here the total numbers of sources within each class as determined by our
 
 Total Sources (Previously known X-ray source): 70 (45)
 
-[Star (Main Sequence)](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#star-main-sequence):  ()  
+[Star](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#star):  ()  
 [Young Stellar Object](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#young-stellar-object):  ()  
 [Cataclysmic Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#cataclysmic-variable):  ()  
 [Low-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#low-mass-x-ray-binary):  ()  
@@ -49,7 +49,7 @@ We here list the specific sources which comprise each class. Those objects which
 ### Young Stellar Object ###
 
 
-### Star (Main Sequence) ###
+### Star ###
 
 [Source 3 - 4XMM J174555.4-304240](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-3---4xmm-j1745554-304240). First Det. Spectral. $9.0 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 6.5\times 10^{30}$ erg s $^{-1}$ at 0.81kpc.
 
