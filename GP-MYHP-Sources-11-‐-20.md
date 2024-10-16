@@ -27,7 +27,7 @@ Other X-ray observations
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -54,7 +54,7 @@ Other X-ray observations
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -84,7 +84,7 @@ Other X-ray observations
 + 26003 Chandra 2022-08-23
 + 26004 Chandra 2022-09-02
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -109,7 +109,7 @@ Other X-ray observations
 + 18453 Chandra 2016-07-05
 + 26003 Chandra 2022-08-23
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -192,7 +192,7 @@ Other X-ray observations
 + 26004 Chandra 2022-09-02
 + 26005 Chandra 2022-09-09
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
