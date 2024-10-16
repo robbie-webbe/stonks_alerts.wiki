@@ -51,8 +51,12 @@ We here list the specific sources which comprise each class. Those objects which
 
 ### Star (Main Sequence) ###
 
+[Source 3 - 4XMM J174555.4-304240](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-3---4xmm-j1745554-304240). First Det. Spectral. $9.0 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 6.5\times 10^{30}$ erg s $^{-1}$ at 0.81kpc.
+
 [Source 7 - 4XMM J173959.5-303847](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-7---4xmm-j1739595-303847). Low Flux. $2.8 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 9.4\times 10^{27}$ erg s $^{-1}$ at 0.05kpc.
 
+[Source 11 - 4XMM J172553.8-341654](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-11---4xmm-j1725538-341654). High Flux. Spectral. $2.2 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 6.6\times 10^{31}$ erg s $^{-1}$ at 1.7kpc.
 
+[Source 12 - 4XMM J172601.2-341621](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-12---4xmm-j1726012-341621). Low Flux. $4.3 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 5.4\times 10^{31}$ erg s $^{-1}$ at 1.6kpc.
 
 ### Undetermined ###
