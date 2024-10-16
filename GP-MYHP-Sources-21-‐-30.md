@@ -256,7 +256,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - High proper motion star.
+Classification - Star (High proper motion).
 
 
 
@@ -281,6 +281,6 @@ XMM observations with source in FoV:
 Other X-ray observations
 + 1934 Chandra 2001-09-04
 
-Provisional classification - Star.
+Classification - Star.
 
 
