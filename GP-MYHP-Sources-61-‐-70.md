@@ -98,7 +98,7 @@ XMM observations with source in FoV:
 Other X-ray observations
 + No Chandra
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -126,7 +126,7 @@ Other X-ray observations
 + 24174 Chandra 2022-08-29
 + 24103 Chandra 2022-09-13
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -157,7 +157,7 @@ Other X-ray observations
 + 24183 Chandra 2022-06-06
 + 24028 Chandra 2022-10-02
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
