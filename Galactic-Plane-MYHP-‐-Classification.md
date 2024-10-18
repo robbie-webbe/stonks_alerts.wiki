@@ -45,9 +45,15 @@ We here list the specific sources which comprise each class. Those objects which
 
 ### Cataclysmic Variable ###
 
+[Source 20 - 4XMM J172558.5-353231](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-20---4xmm-j1725585-353231). Past Var/Low Flux. $4-13 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 2-4\times 10^{30}$ erg s $^{-1}$ at 0.87kpc. 
 
 ### Young Stellar Object ###
 
+[Source 18 - 4XMM J172600.8-341423](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-18---4xmm-j1726008-341423). Past Var. $7.1 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 4.9\times 10^{30}$ erg s $^{-1}$ at 0.55kpc. 
+
+[Source 21 - 4XMM J172107.8-355012](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-21---4xmm-j1721078-355012). High flux. $1.4 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 2.3\times 10^{32}$ erg s $^{-1}$ at 3.5kpc. 
+
+[Source 25 - 4XMM J172111.1-355507](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-25---4xmm-j1721111-355507). High Flux. $\sim 3 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X \sim 3\times 10^{31}$ erg s $^{-1}$ at 1.0kpc. 
 
 ### Star ###
 
