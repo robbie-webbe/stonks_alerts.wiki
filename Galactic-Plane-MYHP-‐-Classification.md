@@ -6,7 +6,7 @@ How are sources classed?
 
 
 ### Class Populations ###
-We list here the total numbers of sources within each class as determined by our classification methodology. For each class we note the number of sources which are previously known (either by SIMBAD association or via a previous catalogue through XMM, Chandra Swift etc.) in the bracketed number.
+We list here the total numbers of sources within each class as determined by our classification methodology. For each class we note the number of sources which were not previously known (so are first detections in this analysis) in the bracketed number.
 
 Total Sources (Previously known X-ray source): 70 (45)
 
