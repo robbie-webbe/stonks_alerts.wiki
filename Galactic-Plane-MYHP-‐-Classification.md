@@ -13,7 +13,7 @@ Total Sources (Previously known X-ray source): 70 (45)
 [Star](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#star): 21 ()  
 [Young Stellar Object](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#young-stellar-object): 3 ()  
 [Cataclysmic Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#cataclysmic-variable): 1 ()  
-[Low-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#low-mass-x-ray-binary):  ()  
+[Low-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#low-mass-x-ray-binary): 1 ()  
 [High-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#high-mass-x-ray-binary): 1 ()  
 [RS CVn Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#rs-cvn-variable-1): 1 ()  
 [$\gamma$-Cas Star](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#gamma-cas-star-1): 1 ()  
@@ -42,6 +42,7 @@ We here list the specific sources which comprise each class. Those objects which
 
 ### Low-Mass X-ray Binary ###
 
+[Source 55 - 4XMM J173009.3-343643](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-55---4xmm-j1730093-343643). High Flux. Spectral. $2.8 \times 10^{-12}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.6\times 10^{34}$ erg s $^{-1}$ at 8kpc. 
 
 ### Cataclysmic Variable ###
 
