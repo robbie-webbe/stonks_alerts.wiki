@@ -10,7 +10,7 @@ We list here the total numbers of sources within each class as determined by our
 
 Total Sources (Previously known X-ray source): 70 (45)
 
-[Star](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#star): 18 ()  
+[Star](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#star): 21 ()  
 [Young Stellar Object](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#young-stellar-object): 3 ()  
 [Cataclysmic Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#cataclysmic-variable): 1 ()  
 [Low-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#low-mass-x-ray-binary):  ()  
