@@ -50,7 +50,7 @@ We here list the specific sources which comprise each class. Those objects which
 
 ### Cataclysmic Variable ###
 
-[Source 1 - 4XMM J173828.0-292842](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-1---4xmm-j1738280-292842). First Det. Spectral. $2.6 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.1\times 10^{33}$ erg s $^{-1}$ at 8kpc. 
+[Source 1 - 4XMM J173828.0-292842](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-1---4xmm-j1738280-292842). First Det. Spectral. $2.6 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.1\times 10^{33}$ erg s $^{-1}$ at 8kpc. **Candidate CV**.
 
 [Source 20 - 4XMM J172558.5-353231](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-20---4xmm-j1725585-353231). Past Var/Low Flux. $4-13 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 2-4\times 10^{30}$ erg s $^{-1}$ at 0.87kpc. 
 
