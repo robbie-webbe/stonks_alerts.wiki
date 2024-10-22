@@ -11,7 +11,7 @@ We list here the total numbers of sources within each class as determined by our
 Total Sources (Previously known X-ray source): 70 (45)
 
 [Star](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#star): 21 ()  
-[Young Stellar Object](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#young-stellar-object): 6 ()  
+[Young Stellar Object](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#young-stellar-object): 7 ()  
 [Cataclysmic Variable](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#cataclysmic-variable): 1 ()  
 [Low-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#low-mass-x-ray-binary): 1 ()  
 [High-Mass X-ray Binary](https://github.com/robbie-webbe/stonks_alerts/wiki/Galactic-Plane-MYHP-%E2%80%90-Classification#high-mass-x-ray-binary): 1 ()  
@@ -49,6 +49,8 @@ We here list the specific sources which comprise each class. Those objects which
 [Source 20 - 4XMM J172558.5-353231](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-20---4xmm-j1725585-353231). Past Var/Low Flux. $4-13 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 2-4\times 10^{30}$ erg s $^{-1}$ at 0.87kpc. 
 
 ### Young Stellar Object ###
+
+[Source 15 - 4XMM J172553.2-341731](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-15---4xmm-j1725532-341731). High Flux. Spectral. $1.3 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 2\times 10^{32}$ erg s $^{-1}$ at 1.3kpc. 
 
 [Source 18 - 4XMM J172600.8-341423](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-18---4xmm-j1726008-341423). Past Var. $7.1 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 4.9\times 10^{30}$ erg s $^{-1}$ at 0.55kpc. 
 
