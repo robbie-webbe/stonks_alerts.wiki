@@ -138,7 +138,7 @@ Classification - X-ray binary.
 
 
 
-## [Source 56 - 4XMM J174952.6-270535](http://xmm-catalog.irap.omp.eu/source/209321905010025) ##
+## Source 56 - [4XMM J174952.6-270535](http://xmm-catalog.irap.omp.eu/source/209321905010025) ##
 
 RA/DEC: 17:49:52.5, -27:05:35.0 (1.22")
 
