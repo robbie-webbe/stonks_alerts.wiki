@@ -90,9 +90,9 @@ AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0743610101 - 2014-08-28
-+ **0916800401 - 2023-03-29**
 + **0916800701 - 2023-03-06**
 + **0916800801 - 2023-03-06**
++ **0916800401 - 2023-03-29**
 + **0934200101 - 2024-02-25 - Alert. Low flux.** $1.32 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
@@ -118,8 +118,8 @@ AllWISE sources within 6.15"
 + J174223.96-311556.6 M_W1 7.69, 4.568"
 
 XMM observations with source in FoV:
-+ **0886011301 - 2021-04-05**
 + **0886020201 - 2021-04-03**
++ **0886011301 - 2021-04-05**
 + **0934200701 - 2024-03-19 - Alert. First det.** $3.76 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
@@ -242,13 +242,13 @@ AllWISE sources within 5.7"
 
 XMM observations with source in FoV:
 + 0402040101 - 2007-02-23
-+ 0902780101 - 2022-09-01
-+ 0902780201 - 2022-09-05
-+ 0902780501 - 2023-03-02
-+ 0902780701 - 2023-02-22
 + 0902780901 - 2022-09-01 - No source detection
++ 0902780101 - 2022-09-01
 + 0902781001 - 2022-09-05 - No source detection
++ 0902780201 - 2022-09-05
++ 0902780701 - 2023-02-22
 + 0902791101 - 2023-03-01 - No source detection
++ 0902780501 - 2023-03-02
 + **0934210201 - 2024-03-15 - Alert. High flux. Spectral.** $2.07 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
 
 Other X-ray observations
