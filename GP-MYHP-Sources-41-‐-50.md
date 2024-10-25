@@ -316,8 +316,8 @@ No AllWISE sources within 5.5"
 XMM observations with source in FoV:
 + 0743610101 - 2014-08-28
 + **0916791101 - 2023-02-26**
-+ **0916800401 - 2023-03-29 - Alert. High flux. Spectral.** $6.49 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0916800801 - 2023-03-06**
++ **0916800401 - 2023-03-29 - Alert. High flux. Spectral.** $6.49 \times 10^{-14} \text{erg s}^{-1} \text{cm}^{-2}$
 + **0934200101 - 2024-02-25**
 
 Other X-ray observations
