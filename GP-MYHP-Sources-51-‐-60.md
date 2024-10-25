@@ -20,9 +20,9 @@ No AllWISE sources within 5"
 
 XMM observations with source in FoV:
 + 0743610101 - 2014-08-28
-+ **0916800401 - 2023-03-29**
 + **0916800701 - 2023-03-06**
 + **0916800801 - 2023-03-06 - Alert. First det.** $2.95 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
++ **0916800401 - 2023-03-29**
 + **0934200101 - 2024-02-25**
 
 Other X-ray observations
