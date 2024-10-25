@@ -47,7 +47,7 @@ Provisional classification - Cataclysmic variable.
 
 
 
-## [Source 63 - ?4XMM J175947.8-240354?]() ##
+## Source 63 - [?4XMM J175947.8-240354?]() ##
 
 RA/DEC: 17:59:46.9, -24:03:26.3 (0.77")
 
