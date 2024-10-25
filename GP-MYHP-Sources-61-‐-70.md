@@ -291,3 +291,25 @@ Other X-ray observations
 Provisional classification - Cataclysmic variable.
 
 
+## Source 71 - No 4XMM Name ##
+
+RA/DEC: 18:00:07.1, -23:06:10.0 (2.50")
+
+No SIMBAD association.  
+No Gaia sources within 5"  
+2MASS sources within 5"
++ 17464326-2928298 M_J >15.93, 3.112"  
+
+No AllWISE sources within 5"
+
+XMM observations with source in FoV:
++ 0135742201 - 2003-03-19
++ 0135742301 - 2003-03-20
++ 0135742501 - 2003-03-20
++ **0886111001 - 2024-04-06**
++ **0934210301 - 2024-09-23 - Alert. First Detection. Spectral.** $4.88 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
+
+Other X-ray observations
++ No Chandra
+
+Provisional classification - 
