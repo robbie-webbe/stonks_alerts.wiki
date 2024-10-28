@@ -17,7 +17,7 @@ First detection
 Spectral alert
 + Observation 0886010101 Source 12
 
-Provisional classification - 
+Classification - Cataclysmic Variable **Candidate**
 
 
 
