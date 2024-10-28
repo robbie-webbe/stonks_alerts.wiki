@@ -38,7 +38,7 @@ We here list the specific sources which comprise each class. Those objects which
 
 ### RS CVn Variable ###
 
-[Source 52 - 4XMM J173030.7-343220](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-52---4xmm-j1730307-343220). Low Flux. Spectral. $\sim2 \times 10^{-12}$ erg s $^{-1}$ cm $^{-2}$. $L_X \sim3\times 10^{31}$ erg s $^{-1}$ at 0.4kpc.
+[Source 51 - 4XMM J173030.7-343220](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-51---4xmm-j1730307-343220). Low Flux. Spectral. $\sim2 \times 10^{-12}$ erg s $^{-1}$ cm $^{-2}$. $L_X \sim3\times 10^{31}$ erg s $^{-1}$ at 0.4kpc.
 
 ### High-Mass X-ray Binary ###
 
