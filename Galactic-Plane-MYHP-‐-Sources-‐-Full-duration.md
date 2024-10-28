@@ -73,7 +73,7 @@ Provisional classification -
 RA/DEC: 17:44:05.0, -30:39:54.2 (0.49")  
 Not in SIMBAD  
 Nearest Gaia - 4056674268383146752 M_G 13.31, 4.959"  
-Nearest 2MASS - 17440506-3039522 M_J 13.95, 2.131"  https://github.com/robbie-webbe/stonks_alerts/wiki/_new
+Nearest 2MASS - 17440506-3039522 M_J 13.95, 2.131"  
 Nearest AllWISE - J174405.05-303952.1 M_W1 10.04, 2.204"
 
 First detection  
