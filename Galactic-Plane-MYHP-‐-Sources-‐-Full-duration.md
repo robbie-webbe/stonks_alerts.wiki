@@ -317,7 +317,7 @@ Past variability/Low flux state
 + Observation 0886060701 Source 14
 + Observation 0886060901 Source 4
 
-Provisional classification - Cataclysmic variable.
+Classification - Cataclysmic variable.
 
 
 
