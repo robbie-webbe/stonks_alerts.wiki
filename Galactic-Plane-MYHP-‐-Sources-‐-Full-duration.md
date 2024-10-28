@@ -1057,7 +1057,7 @@ First detection
 Spectral alert
 + Observation 0934201001 Source 2
 
-Provisional classification - Young stellar object.
+Classification - Young stellar object.
 
 
 
