@@ -332,7 +332,7 @@ No AllWISE sources within 6.3"
 High flux state
 + Observation 0886070501 Source 39
 
-Provisional classification - Young Stellar Object.
+Classification - Young Stellar Object.
 
 
 
@@ -397,7 +397,7 @@ Spectral alert
 + Observation 0886070701 Source 2
 + Observation 0886070901 Source 28
 
-Provisional classification - Young Stellar Object.
+Classification - Young Stellar Object.
 
 
 
@@ -429,7 +429,7 @@ High flux state
 Spectral alert
 + Observation 0886080201 Source 8
 
-Provisional classification - Young Stellar Object.
+Classification - Young Stellar Object.
 
 
 
@@ -445,7 +445,7 @@ High flux state
 Spectral alert
 + Observation 0886080201 Source 12
 
-Provisional classification - Young Stellar Object.
+Classification - Young Stellar Object.
 
 
 
@@ -586,7 +586,7 @@ First detection
 Spectral alert
 + Observation 0886090501 Source 166
 
-Provisional classification - Young Stellar Object.
+Classification - Young Stellar Object.
 
 
 
