@@ -888,7 +888,7 @@ Spectral alert
 + Observation 0932190601 Source 2
 + Observation 0932190901 Source 1
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -1041,7 +1041,7 @@ Past variability
 Spectral alert
 + Observation 0934200801 Source 11
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
