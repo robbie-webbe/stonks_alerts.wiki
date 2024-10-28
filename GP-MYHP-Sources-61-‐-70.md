@@ -5,29 +5,7 @@ Each source is linked to its relative page in the 4XMM DR14 serendipitous source
 For basic details of alert sources 1 - 60 see [[Galactic Plane MYHP Alert Sources|Galactic Plane MYHP ‐ Sources ‐ Full duration]].
 
 
-## Source 61 - [4XMM J175239.8-263850](http://xmm-catalog.irap.omp.eu/source/209321911010033) ##
-
-RA/DEC: 17:52:39.8, -26:38:52.1 (1.11")
-
-No SIMBAD association.  
-No Gaia sources within 5.55"  
-No 2MASS sources within 5.55"  
-No AllWISE sources within 5.55"
-
-XMM observations with source in FoV:
-+ 0135960101 - 2001-09-16
-+ **0932191101 - 2023-09-10**
-+ **0932200101 - 2023-09-23 - Alert. First det. Spectral.** $2.76 \times 10^{-13} \text{erg s}^{-1} \text{cm}^{-2}$
-
-Other X-ray observations
-+ 24080 Chandra 2022-04-05
-+ 24216 Chandra 2022-05-27
-
-Provisional classification - 
-
-
-
-## Source 62 - [No 4XMM Name]() ##
+## Source 61 - [No 4XMM Name]() ##
 
 RA/DEC: 18:00:12.1, -24:03:59.4 (0.48")
 
@@ -47,7 +25,7 @@ Provisional classification - Cataclysmic variable.
 
 
 
-## Source 63 - [?4XMM J175947.8-240354?]() ##
+## Source 62 - [?4XMM J175947.8-240354?]() ##
 
 RA/DEC: 17:59:46.9, -24:03:26.3 (0.77")
 
@@ -72,7 +50,7 @@ Provisional classification -
 
 
 
-## Source 64 - [4XMM J173057.6-333048](http://xmm-catalog.irap.omp.eu/source/207436101010002) ##
+## Source 63 - [4XMM J173057.6-333048](http://xmm-catalog.irap.omp.eu/source/207436101010002) ##
 
 RA/DEC: 17:30:57.6, -33:30:48.8 (0.88")
 
@@ -102,7 +80,7 @@ Classification - Star.
 
 
 
-## Source 65 - [?4XMM J174223.3-311610?]() ##
+## Source 64 - [?4XMM J174223.3-311610?]() ##
 
 RA/DEC: 17:42:23.7, -31:15:59.8 (1.23")
 
@@ -130,7 +108,7 @@ Classification - Star.
 
 
 
-## Source 66 - [?4XMM J173941.1-292939?]() ##
+## Source 65 - [?4XMM J173941.1-292939?]() ##
 
 RA/DEC: 17:39:41.0, -29:29:37.0 (0.56")
 
@@ -161,7 +139,7 @@ Classification - Star.
 
 
 
-## Source 67 - [4XMM J173923.9-293301](http://xmm-catalog.irap.omp.eu/source/203042203010007) ##
+## Source 66 - [4XMM J173923.9-293301](http://xmm-catalog.irap.omp.eu/source/203042203010007) ##
 
 RA/DEC: 17:39:24.1, -29:33:01.2 (1.07")
 
@@ -194,7 +172,7 @@ Provisional classification - Star.
 
 
 
-## Source 68 - [No 4XMM name]() ##
+## Source 67 - [No 4XMM name]() ##
 
 RA/DEC: 17:33:48.5, -32:28:37.7 (0.47")
 
@@ -224,7 +202,7 @@ Provisional classification - Young stellar object.
 
 
 
-## Source 69 - [No 4XMM name]() ##
+## Source 68 - [No 4XMM name]() ##
 
 RA/DEC: 17:20:54.8, -37:13:34.3 (1.14")
 
@@ -258,7 +236,7 @@ Provisional classification -
 
 
 
-## Source 70 - [4XMM J174643.8-292831](http://xmm-catalog.irap.omp.eu/source/205110011010024) ##
+## Source 69 - [4XMM J174643.8-292831](http://xmm-catalog.irap.omp.eu/source/205110011010024) ##
 
 RA/DEC: 17:46:43.5, -29:28:29.4 (0.59")
 
@@ -291,7 +269,7 @@ Other X-ray observations
 Provisional classification - Cataclysmic variable.
 
 
-## Source 71 - No 4XMM Name ##
+## Source 70 - No 4XMM Name ##
 
 RA/DEC: 18:00:07.1, -23:06:10.0 (2.50")
 
