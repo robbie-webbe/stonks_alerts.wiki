@@ -46,7 +46,7 @@ We here list the specific sources which comprise each class. Those objects which
 
 ### Low-Mass X-ray Binary ###
 
-[Source 55 - 4XMM J173009.3-343643](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-55---4xmm-j1730093-343643). High Flux. Spectral. $2.8 \times 10^{-12}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.6\times 10^{34}$ erg s $^{-1}$ at 8kpc. 
+[Source 54 - 4XMM J173009.3-343643](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-54---4xmm-j1730093-343643). High Flux. Spectral. $2.8 \times 10^{-12}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.6\times 10^{34}$ erg s $^{-1}$ at 8kpc. 
 
 ### Cataclysmic Variable ###
 
@@ -98,19 +98,19 @@ We here list the specific sources which comprise each class. Those objects which
 
 [Source 47 - 4XMM J173819.1-302355](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-47---4xmm-j1738191-302355). Past Var. Spectral. $5.0 \times 10^{-14}$ erg s $^{-1}$ cm $^{-2}$. $L_X 6.1\times 10^{29}$ erg s $^{-1}$ at 0.36kpc.
 
-[Source 54 - 4XMM J173110.1-344043](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-54---4xmm-j1731101-344043). High Flux. $2.4 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 2.5\times 10^{31}$ erg s $^{-1}$ at 1.0kpc.
+[Source 53 - 4XMM J173110.1-344043](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-53---4xmm-j1731101-344043). High Flux. $2.4 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 2.5\times 10^{31}$ erg s $^{-1}$ at 1.0kpc.
 
-[Source 57 - 4XMM J175208.6-271028](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-57---4xmm-j1752086-271028). Low Flux. Spectral. $1.4 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.7\times 10^{30}$ erg s $^{-1}$ at 0.25kpc.
+[Source 56 - 4XMM J175208.6-271028](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-56---4xmm-j1752086-271028). Low Flux. Spectral. $1.4 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.7\times 10^{30}$ erg s $^{-1}$ at 0.25kpc.
 
-[Source 59 - 4XMM J175316.7-265249](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-59---4xmm-j1753167-265249). Low Flux. $4.1 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.9\times 10^{31}$ erg s $^{-1}$ at 0.85kpc.
+[Source 58 - 4XMM J175316.7-265249](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-58---4xmm-j1753167-265249). Low Flux. $4.1 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.9\times 10^{31}$ erg s $^{-1}$ at 0.85kpc.
 
-[Source 64 - 4XMM J173057.6-333048](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-64---4xmm-j1730576-333048). Low Flux. $1.3 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.2\times 10^{31}$ erg s $^{-1}$ at 0.77kpc.
+[Source 63 - 4XMM J173057.6-333048](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-63---4xmm-j1730576-333048). Low Flux. $1.3 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.2\times 10^{31}$ erg s $^{-1}$ at 0.77kpc.
 
-[Source 65 - ?4XMM J174223.3-311610?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-65---4xmm-j1742233-311610). First Det. $3.8 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 4.3\times 10^{31}$ erg s $^{-1}$ at 1.4kpc. 
+[Source 64 - ?4XMM J174223.3-311610?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-64---4xmm-j1742233-311610). First Det. $3.8 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 4.3\times 10^{31}$ erg s $^{-1}$ at 1.4kpc. 
 
-[Source 66 - ?4XMM J173941.1-292939?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-66---4xmm-j1739411-292939). First Det. $2.0 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 6.2\times 10^{32}$ erg s $^{-1}$ at 5.8kpc. 
+[Source 65 - ?4XMM J173941.1-292939?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-65---4xmm-j1739411-292939). First Det. $2.0 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 6.2\times 10^{32}$ erg s $^{-1}$ at 5.8kpc. 
 
-[Source 67 - 4XMM J173923.9-293301](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-67---4xmm-j1739239-293301). Past Var. Spectral. $4.2 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.9\times 10^{32}$ erg s $^{-1}$ at 6.0kpc. 
+[Source 66 - 4XMM J173923.9-293301](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-66---4xmm-j1739239-293301). Past Var. Spectral. $4.2 \times 10^{-13}$ erg s $^{-1}$ cm $^{-2}$. $L_X 1.9\times 10^{32}$ erg s $^{-1}$ at 6.0kpc. 
 
 ### Undetermined ###
 
