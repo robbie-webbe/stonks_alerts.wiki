@@ -14,17 +14,17 @@ For a listing of how these sources are classified see [[Galactic Plane MYHP Sour
 
 ### Alert Population ###
 
-Total Alerts: 141
+Total Alerts: 142
 
-Real alerts (Total alerts): 78 (141)
+Real alerts (Total alerts): 78 (142)
 
-Unique sources (Real alerts): 70 (79)
+Unique sources (Real alerts): 70 (78)
 
 
 ### Alert classification ###
 
 
-Real first detection alerts (Total first detection alerts): 25 (88)
+Real first detection alerts (Total first detection alerts): 25 (89)
 
 High state alerts (Total high state alerts): 29
 
@@ -32,7 +32,7 @@ Low state alerts (Total low state alerts): 15
 
 Past variability alerts: 9
 
-Real alerts with additional spectral alert (Total spectral alerts): 54 (116)
+Real alerts with additional spectral alert (Total spectral alerts): 54 (117)
 
 
 ### Alert Listing ###
