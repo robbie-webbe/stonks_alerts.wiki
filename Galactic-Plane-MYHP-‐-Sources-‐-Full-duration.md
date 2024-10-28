@@ -763,23 +763,7 @@ Classification - High mass X-ray binary.
 
 
 
-### [Source 49 - 4XMM J173408.7-332848](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-49---4xmm-j1734087-332848) ###
-
-RA/DEC: 17:34:08.7, -33:28:49.1 (6.17")  
-Not in SIMBAD  
-Nearest Gaia - 4054413363240004480 M_G 19.24, 0.505"  
-Nearest 2MASS - 17340881-3328512 M_J 13.73, 2.528"  
-Nearest AllWISE - J173409.21-332844.6 M_W1 10.17, 7.760"
-
-First detection  
-Spectral alert
-+ Observation 0916791301 Source 10
-
-Provisional classification - 
-
-
-
-### [Source 50 - 4XMM J173155.0-332836](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-50---4xmm-j1731550-332836) ###
+### [Source 49 - 4XMM J173155.0-332836](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-49---4xmm-j1731550-332836) ###
 
 RA/DEC: 17:31:55.2, -33:28:37.6 (1.10")  
 Not in SIMBAD  
@@ -795,7 +779,7 @@ Provisional classification - Star.
 
 
 
-### [Source 51 - 4XMM J173114.9-332559](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-51---4xmm-j1731149-332559) ###
+### [Source 50 - 4XMM J173114.9-332559](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-41-%E2%80%90-50#source-50---4xmm-j1731149-332559) ###
 
 RA/DEC: 17:31:14.9, -33:25:59.7 (0.63")  
 Not in SIMBAD  
@@ -810,7 +794,7 @@ Provisional classification -
 
 
 
-### [Source 52 - 4XMM J173030.7-343220](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-52---4xmm-j1730307-343220) ###
+### [Source 51 - 4XMM J173030.7-343220](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-51---4xmm-j1730307-343220) ###
 
 RA/DEC: 17:30:30.7, -34:32:20.0 (0.25")  
 SIMBAD Unknown (V* V1017 Sco)  
@@ -828,7 +812,7 @@ Classification - RS Canum Venaticorum variable star.
 
 
 
-### [Source 53 - 4XMM J173013.2-343540](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-53---4xmm-j1730132-343540) ###
+### [Source 52 - 4XMM J173013.2-343540](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-52---4xmm-j1730132-343540) ###
 
 RA/DEC: 17:30:13.0, -34:35:39.9 (0.62")  
 Not in SIMBAD  
@@ -844,7 +828,7 @@ Provisional classification -
 
 
 
-### [Source 54 - 4XMM J173110.1-344043](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-54---4xmm-j1731101-344043) ###
+### [Source 53 - 4XMM J173110.1-344043](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-53---4xmm-j1731101-344043) ###
 
 RA/DEC: 17:31:10.1, -34:40:42.9 (2.06")  
 Not in SIMBAD  
@@ -859,7 +843,7 @@ Classification - Star.
 
 
 
-### [Source 55 - 4XMM J173009.3-343643](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-55---4xmm-j1730093-343643) ###
+### [Source 54 - 4XMM J173009.3-343643](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-54---4xmm-j1730093-343643) ###
 
 RA/DEC: 17:30:09.2, -34:36:44.4 (0.28")  
 SIMBAD Unknown (SWIFT J1729.9-3437)  
@@ -875,7 +859,7 @@ Classification - X-ray binary.
 
 
 
-### [Source 56 - 4XMM J174952.6-270535](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-56---4xmm-j1749526-270535) ###
+### [Source 55 - 4XMM J174952.6-270535](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-55---4xmm-j1749526-270535) ###
 
 RA/DEC: 17:49:52.5, -27:05:35.0 (1.22")  
 Not in SIMBAD  
@@ -891,7 +875,7 @@ Provisional classification -
 
 
 
-### [Source 57 - 4XMM J175208.6-271028](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-57---4xmm-j1752086-271028) ###
+### [Source 56 - 4XMM J175208.6-271028](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-56---4xmm-j1752086-271028) ###
 
 RA/DEC: 17:52:08.6, -27:10:29.0 (0.57")  
 SIMBAD Star (HD 314680B)  
@@ -908,7 +892,7 @@ Provisional classification - Star.
 
 
 
-### [Source 58 - 4XMM J175033.4-264858](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-58---4xmm-j1750334-264858) ###
+### [Source 57 - 4XMM J175033.4-264858](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-57---4xmm-j1750334-264858) ###
 
 RA/DEC: 17:50:33.50, -26:48:58.3 (0.25")  
 SIMBAD Unknown (IRAS 17474-2648)  
@@ -924,7 +908,7 @@ Provisional classification -
 
 
 
-### [Source 59 - 4XMM J175316.7-265249](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-59---4xmm-j1753167-265249) ###
+### [Source 58 - 4XMM J175316.7-265249](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-58---4xmm-j1753167-265249) ###
 
 RA/DEC: 17:53:16.7, -26:52:50.3 (0.74")  
 SIMBAD Unknown (SWIFT J175317.1-265250)  
@@ -939,7 +923,7 @@ Classification - Star.
 
 
 
-### [Source 60 - 4XMM J175221.8-262811](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-60---4xmm-j1752218-262811) ###
+### [Source 59 - 4XMM J175221.8-262811](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-59---4xmm-j1752218-262811) ###
 
 RA/DEC: 17:52:21.8, -26:28:11.4 (0.39")  
 Not in SIMBAD  
@@ -954,7 +938,7 @@ Provisional classification -
 
 
 
-### [Source 61 - 4XMM J175239.8-263850](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-61---4xmm-j1752398-263850) ###
+### [Source 60 - 4XMM J175239.8-263850](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-60---4xmm-j1752398-263850) ###
 
 RA/DEC: 17:52:39.8, -26:38:52.1 (1.11")  
 Not in SIMBAD  
@@ -970,7 +954,7 @@ Provisional classification -
 
 
 
-### [Source 62 - No 4XMM Name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-62---no-4xmm-name) ###
+### [Source 61 - No 4XMM Name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-61---no-4xmm-name) ###
 
 RA/DEC: 18:00:12.1, -24:03:59.4 (0.48")  
 Not in SIMBAD  
@@ -985,7 +969,7 @@ Provisional classification - Cataclysmic variable.
 
 
 
-### [Source 63 - ?4XMM J175947.8-240354?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-63---4xmm-j1759478-240354) ###
+### [Source 62 - ?4XMM J175947.8-240354?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-62---4xmm-j1759478-240354) ###
 
 RA/DEC: 17:59:46.9, -24:03:26.3 (0.77")  
 Not in SIMBAD  
@@ -1000,7 +984,7 @@ Provisional classification -
 
 
 
-### [Source 64 - 4XMM J173057.6-333048](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-64---4xmm-j1730576-333048) ###
+### [Source 63 - 4XMM J173057.6-333048](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-63---4xmm-j1730576-333048) ###
 
 RA/DEC: 17:30:57.6, -33:30:48.8 (0.88")  
 Not in SIMBAD  
@@ -1015,7 +999,7 @@ Classification - Star.
 
 
 
-### [Source 65 - ?4XMM J174223.3-311610?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-65---4xmm-j1742233-311610) ###
+### [Source 64 - ?4XMM J174223.3-311610?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-64---4xmm-j1742233-311610) ###
 
 RA/DEC: 17:42:23.7, -31:15:59.8 (1.23")  
 Not in SIMBAD  
@@ -1030,7 +1014,7 @@ Classification - Star.
 
 
 
-### [Source 66 - ?4XMM J173941.1-292939?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-66---4xmm-j1739411-292939) ###
+### [Source 65 - ?4XMM J173941.1-292939?](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-65---4xmm-j1739411-292939) ###
 
 RA/DEC: 17:39:41.0, -29:29:37.0 (0.56")  
 Not in SIMBAD  
@@ -1045,7 +1029,7 @@ Classification - Star.
 
 
 
-### [Source 67 - 4XMM J173923.9-293301](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-67---4xmm-j1739239-293301) ###
+### [Source 66 - 4XMM J173923.9-293301](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-66---4xmm-j1739239-293301) ###
 
 RA/DEC: 17:39:24.1, -29:33:01.2 (1.07")  
 Not in SIMBAD  
@@ -1061,7 +1045,7 @@ Provisional classification - Star.
 
 
 
-### [Source 68 - No 4XMM name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-68---no-4xmm-name) ###
+### [Source 67 - No 4XMM name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-67---no-4xmm-name) ###
 
 RA/DEC: 17:33:48.5, -32:28:37.7 (0.47")  
 SIMBAD Unknown (2MASS J17334862-3228389)  
@@ -1077,7 +1061,7 @@ Provisional classification - Young stellar object.
 
 
 
-### [Source 69 - No XMM name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-69---no-4xmm-name) ###
+### [Source 68 - No 4XMM name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-68---no-4xmm-name) ###
 
 RA/DEC: 17:20:54.8, -37:13:34.3 (1.14")  
 Not in SIMBAD  
@@ -1093,7 +1077,7 @@ Provisional classification -
 
 
 
-### [Source 70 - 4XMM J174643.8-292831](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-70---4xmm-j1746438-292831) ###
+### [Source 69 - 4XMM J174643.8-292831](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-69---4xmm-j1746438-292831) ###
 
 RA/DEC: 17:46:43.5, -29:28:29.4 (0.59")  
 Not in SIMBAD  
@@ -1106,6 +1090,22 @@ Spectral alert
 + Observation 0934210301 Source 6
 
 Provisional classification - Cataclysmic variable.
+
+
+
+### [Source 70 - No 4XMM Name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-70---no-4xmm-name) ###
+
+RA/DEC: 18:00:07.1, -23:06:10.0 (2.50")  
+Not in SIMBAD  
+Nearest Gaia - 4069431313384991872 M_G 17.90, 1.597"  
+Nearest 2MASS - 18000751-2306080 M_J 13.84, 5.991"  
+Nearest AllWISE - J180007.42-230601.8, M_W1 9.34, 9.252"  
+
+First Detection  
+Spectral alert
++ Observation 0886111501 Source 16
+
+Provisional classification - 
 
 
 
