@@ -9,7 +9,8 @@ The mechanism we follow for the classification of sources is then as follows:
 4. Spectral fitting to absorbed models of - bbody, powerlaw, bremss, apec.
 5. For sources previously detected by XMM and/or Chandra, lookup of source classification in CLAXBOI and/or MUWCLASS.
 
-At this stage we then perform the following additional steps to confirm that sources are:
+6.At this stage we may then perform the following additional steps to confirm that sources are:
+
 * Star
   - Verify that GAIA catalogue has source identified as star.
   - Use ARIADNE to determine stellar class and luminosity
@@ -20,8 +21,10 @@ At this stage we then perform the following additional steps to confirm that sou
   - Cross-match source location with that of known star-forming regions.
   - Verify that the X-ray spectrum is equally well fit by an absorbed "raymond" model with abundance set to 30%.
 
-* 
-
+* Cataclysmic Variable
+  - Identification of periodicity in lightcurves.
+  - Confirm that the X-ray to optical flux ratio and X-ray to bolometric luminosity ratio are within expected ranges.
+  - Verify that the X-ray spectrum is well fit by an optically thin plasma model (mkcflow).
 
 
 There are several sources even following this process which still remain unclassified, and these are classed as Unclassed. For these sources we provide provisional classifications, although these should be treated with the utmost of caution, which are determined as follows:
