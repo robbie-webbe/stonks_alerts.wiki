@@ -1,8 +1,15 @@
 ## Classification Overview ##
 
-Source classifications.
+Following the detection of variable sources a classification of the source type is desirable. This is in order to fully understand the nature of the underlying variability, and how it might fit within the population of other such variable sources of that class. As such, we aim to provide classifications for as many of the STONKS alert sources from this Galactic Plane survey. X-ray information alone is, however, unlikely to be able to fully distinguish between different classes of sources, and so consultation of multi-wavelength information may be needed. Such an approach has several pitfalls, and so any classifications made herein should be treated with appropriate caution as the most likely classification with all current information as of the date of the classification. This issue is further compounded by the nature of the observing region in question for this survey. Observations of sources in the Galactic Plane are likely to be heavily affected by extinction and absorption along the line of sight. This absorption will affect the quality of spectral fitting as well as the ability to determine multi-wavelength counterparts to our X-ray sources.
 
-How are sources classed?
+The mechanism we follow for the classification of sources is then as follows:
+
+
+
+
+There are several sources even following this process which still remain unclassified, and these are classed as Unclassed. For these sources we provide provisional classifications, although these should be treated with the utmost of caution, which are determined as follows:
+
+
 
 
 ### Class Populations ###
