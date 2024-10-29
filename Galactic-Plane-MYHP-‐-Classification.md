@@ -3,7 +3,24 @@
 Following the detection of variable sources a classification of the source type is desirable. This is in order to fully understand the nature of the underlying variability, and how it might fit within the population of other such variable sources of that class. As such, we aim to provide classifications for as many of the STONKS alert sources from this Galactic Plane survey. X-ray information alone is, however, unlikely to be able to fully distinguish between different classes of sources, and so consultation of multi-wavelength information may be needed. Such an approach has several pitfalls, and so any classifications made herein should be treated with appropriate caution as the most likely classification with all current information as of the date of the classification. This issue is further compounded by the nature of the observing region in question for this survey. Observations of sources in the Galactic Plane are likely to be heavily affected by extinction and absorption along the line of sight. This absorption will affect the quality of spectral fitting as well as the ability to determine multi-wavelength counterparts to our X-ray sources.
 
 The mechanism we follow for the classification of sources is then as follows:
+1. Verification of identified SIMBAD source counterparts.
+2. Identification of Optical and Infrared counterparts through examination of GAIA, 2MASS and AllWISE catalogues.
+3. Examination of lightcurves for features of interest.
+4. Spectral fitting to absorbed models of - bbody, powerlaw, bremss, apec.
+5. For sources previously detected by XMM and/or Chandra, lookup of source classification in CLAXBOI and/or MUWCLASS.
 
+At this stage we then perform the following additional steps to confirm that sources are:
+* Star
+  - Verify that GAIA catalogue has source identified as star.
+  - Use ARIADNE to determine stellar class and luminosity
+  - Verify that the X-ray to optical flux ratio and X-ray to bolometric luminosity ratio are within expected stellar ranges.
+
+* Young Stellar Object
+  - Identify near-IR excess.
+  - Cross-match source location with that of known star-forming regions.
+  - Verify that the X-ray spectrum is equally well fit by an absorbed "raymond" model with abundance set to 30%.
+
+* 
 
 
 
