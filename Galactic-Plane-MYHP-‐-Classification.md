@@ -13,7 +13,7 @@ There are several sources even following this process which still remain unclass
 
 
 ### Class Populations ###
-We list here the total numbers of sources within each class as determined by our classification methodology. For each class we note the number of sources which were not previously known (so are first detections in this analysis) in the bracketed number.
+The total numbers of sources within each class as determined by our classification methodology are below. For each class we note the number of sources which were not previously known (so are first detections in this analysis) in the bracketed number.
 
 Total Sources (Previously known X-ray source): 70 (45)
 
