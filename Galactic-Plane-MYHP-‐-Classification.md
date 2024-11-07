@@ -5,19 +5,20 @@ Following the detection of variable sources a classification of the source type 
 The mechanism we follow for the classification of sources is then as follows:
 1. Verification of identified SIMBAD source counterparts.
 2. Identification of Optical and Infrared counterparts through examination of GAIA, 2MASS and AllWISE catalogues.
-3. Examination of lightcurves for features of interest.
-4. Spectral fitting to absorbed models of - bbody, powerlaw, bremss, apec.
-5. For sources previously detected by XMM and/or Chandra, lookup of source classification in CLAXBOI and/or MUWCLASS.
+3. Examination of lightcurves for features of interest, including potential periodicity.
+4. Spectral fitting to absorbed models of - bbody, powerlaw, bremss, apec, raymond.
+5. For sources previously detected by XMM and/or Chandra, lookup of source classification in CLAXBOI and/or MUWCLASS if available.
 
-6.At this stage we may then perform the following additional steps to confirm that sources are:
+6. At this stage we may make a provisional classification for new sources, using the following additional steps, as:
 
 * Star
   - Verify that GAIA catalogue has source identified as star.
-  - Use ARIADNE to determine stellar class and luminosity
-  - Verify that the X-ray to optical flux ratio and X-ray to bolometric luminosity ratio are within expected stellar ranges.
+  - Use ARIADNE to determine stellar class and luminosity.
+  - Verify that plasma models are appropriate to the X-ray spectra.
+  - Verify that the X-ray to optical flux ratio and X-ray to bolometric luminosity ratio are within expected stellar ranges. i.e. log(Fx/Fopt) < 0, and log(Lx/Lbol) < -2.
 
 * Young Stellar Object
-  - Identify near-IR excess.
+  - Identify near-IR excess, in accordance with [Zeidler et. al. 2014](https://www.aanda.org/articles/aa/full_html/2016/01/aa24376-14/aa24376-14.html).
   - Cross-match source location with that of known star-forming regions.
   - Verify that the X-ray spectrum is equally well fit by an absorbed "raymond" model with abundance set to 30%.
 
@@ -25,6 +26,10 @@ The mechanism we follow for the classification of sources is then as follows:
   - Identification of periodicity in lightcurves.
   - Confirm that the X-ray to optical flux ratio and X-ray to bolometric luminosity ratio are within expected ranges.
   - Verify that the X-ray spectrum is well fit by an optically thin plasma model (mkcflow).
+
+* X-Ray Binary
+  - Lack of clear optical and IR counterpart.
+  - Spectrum best fit by blackbody and/or power law components with parameters matching those expected for XRBs.
 
 
 There are several sources even following this process which still remain unclassified, and these are classed as Unclassed. For these sources we provide provisional classifications, although these should be treated with the utmost of caution, which are determined as follows:
