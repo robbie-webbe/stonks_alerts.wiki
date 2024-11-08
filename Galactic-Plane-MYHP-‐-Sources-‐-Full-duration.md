@@ -938,9 +938,7 @@ Provisional classification - Cataclysmic variable.
 
 RA/DEC: 17:59:46.9, -24:03:26.3 (0.77")  
 Not in SIMBAD  
-Nearest Gaia - 4069036657434660096 M_G 19.63, 4.834"  
-Nearest 2MASS - 17594688-2403218 M_J >16.23, 4.486"  
-No AllWISE sources within 5"
+No likely Optical/IR counterpart.  
 
 First detection
 + Observation 0932201101 Source 156
@@ -953,9 +951,10 @@ Provisional classification -
 
 RA/DEC: 17:30:57.6, -33:30:48.8 (0.88")  
 Not in SIMBAD  
-Nearest Gaia - 4054449990740365696 M_G 11.33, 2.002"  
-Nearest 2MASS - 17305776-3330487 M_J 9.04, 2.045"  
-Nearest AllWISE - J173057.79-333048.8 M_W1 7.48, 2.454"  
+Likely counterpart  
+Gaia - 4054449990740365696 M_G 11.33, 2.002"  
+2MASS - 17305776-3330487 M_J 9.04, 2.045"  
+AllWISE - J173057.79-333048.8 M_W1 7.48, 2.454"  
 
 Low flux state
 + Observation 0934200101 Source 30
@@ -968,9 +967,9 @@ Classification - Star.
 
 RA/DEC: 17:42:23.7, -31:15:59.8 (1.23")  
 Not in SIMBAD  
-Nearest Gaia - 4055121581865643520 M_G 17.80, 2.124"  
-Nearest 2MASS - 17422353-3115599 M_J 14.17, 2.111"  
-Nearest AllWISE - J174223.96-311556.6 M_W1 7.69, 4.568"  
+Likely counterpart  
+Gaia - 4055121581865643520 M_G 17.80, 2.124"  
+2MASS - 17422353-3115599 M_J 14.17, 2.111"  
 
 First detection
 + Observation 0934200701 Source 3
@@ -983,9 +982,9 @@ Classification - Star.
 
 RA/DEC: 17:39:41.0, -29:29:37.0 (0.56")  
 Not in SIMBAD  
-Nearest Gaia - 4057036553166169600 M_G 18.41, 0.653"  
-Nearest 2MASS - 17394096-2929374 M_J 13.45, 0.630"  
-No AllWISE sources within 5"
+Likely counterpart  
+Gaia - 4057036553166169600 M_G 18.41, 0.653"  
+2MASS - 17394096-2929374 M_J 13.45, 0.630"  
 
 First detection
 + Observation 0934200801 Source 5
@@ -998,9 +997,10 @@ Classification - Star.
 
 RA/DEC: 17:39:24.1, -29:33:01.2 (1.07")  
 Not in SIMBAD  
-Nearest Gaia - 4057030162253566336 M_G 16.38, 1.594"  
-Nearest 2MASS - 17392398-2933017 M_J >12.25, 1.571"  
-Nearest AllWISE - J173923.86-293302.9 M_W1 9.77, 3.510"  
+Likely counterpart  
+Gaia - 4057030162253566336 M_G 16.38, 1.594"  
+2MASS - 17392398-2933017 M_J >12.25, 1.571"  
+AllWISE - J173923.86-293302.9 M_W1 9.77, 3.510"  
 
 Past variability  
 Spectral alert
@@ -1013,10 +1013,10 @@ Classification - Star.
 ### [Source 67 - No 4XMM name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-67---no-4xmm-name) ###
 
 RA/DEC: 17:33:48.5, -32:28:37.7 (0.47")  
-SIMBAD Unknown (2MASS J17334862-3228389)  
-Nearest Gaia - 4054634399450681344 M_G 16.47, 4.945"  
-Nearest 2MASS - 17334862-3228389 M_J >15.26, 1.998"  
-Nearest AllWISE - J173348.61-322839.0 M_W1 11.03, 1.970"  
+SIMBAD Unknown ([2MASS J17334862-3228389](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17334862-3228389&submit=submit+id))  
+Likely counterpart  
+2MASS - 17334862-3228389 M_J >15.26, 1.998"  
+AllWISE - J173348.61-322839.0 M_W1 11.03, 1.970"  
 
 First detection  
 Spectral alert
@@ -1030,9 +1030,10 @@ Classification - Young stellar object.
 
 RA/DEC: 17:20:54.8, -37:13:34.3 (1.14")  
 Not in SIMBAD  
-Nearest Gaia - 5974399018839861632 M_G 19.88, 0.411"  
-Nearest 2MASS - 17205476-3713341 M_J >13.11, 0.422"  
-Nearest AllWISE - J172054.74-371334.8 M_W1 9.676, 0.884"  
+Likely counterpart  
+Gaia - 5974399018839861632 M_G 19.88, 0.411"  
+2MASS - 17205476-3713341 M_J >13.11, 0.422"  
+AllWISE - J172054.74-371334.8 M_W1 9.676, 0.884"  
 
 High flux state  
 Spectral alert
@@ -1046,9 +1047,7 @@ Provisional classification -
 
 RA/DEC: 17:46:43.5, -29:28:29.4 (0.59")  
 Not in SIMBAD  
-No Gaia sources within 5"  
-Nearest 2MASS - 17464326-2928298 M_J >15.93, 3.112"  
-No AllWISE sources within 5"
+No likely Optical/IR counterpart.  
 
 High flux state  
 Spectral alert
@@ -1062,9 +1061,8 @@ Provisional classification - Cataclysmic variable.
 
 RA/DEC: 18:00:07.1, -23:06:10.0 (2.50")  
 Not in SIMBAD  
-Nearest Gaia - 4069431313384991872 M_G 17.90, 1.597"  
-Nearest 2MASS - 18000751-2306080 M_J 13.84, 5.991"  
-Nearest AllWISE - J180007.42-230601.8, M_W1 9.34, 9.252"  
+Likely counterpart  
+Gaia - 4069431313384991872 M_G 17.90, 1.597"  
 
 First Detection  
 Spectral alert
