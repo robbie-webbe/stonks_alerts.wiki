@@ -8,10 +8,9 @@ As the STONKS database is only updated incrementally with each new version of th
 ### [Source 1 - 4XMM J173828.0-292842](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-1---4xmm-j1738280-292842) ###
 
 RA/DEC: 17:38:27.9, -29:28:41.5 (0.72")  
-SIMBAD Unknown (2MASS J17382849-2928445)  
-Nearest Gaia - 4060035990845753344 M_G 20.78, 1.155"  
-Nearest 2MASS - 17382764-2928424 M_J 14.26, 3.513"  
-No AllWISE sources within 5"
+SIMBAD Unknown ([2MASS J17382849-2928445](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17382849-2928445&NbIdent=1&Radius=2&Radius.unit=arcmin&submit=submit+id))  
+Likely counterpart  
+Gaia - 4060035990845753344 M_G 20.78, 1.155"
 
 First detection  
 Spectral alert
@@ -24,10 +23,8 @@ Classification - Cataclysmic Variable **Candidate**
 ### [Source 2 - 4XMM J174525.0-304750](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-2---4xmm-j1745250-304750) ###
 
 RA/DEC: 17:45:24.98, -30:47:50.7 (0.38")  
-SIMBAD Star (TYC 7377-839-1)  
-No Gaia sources within 5"   
-No 2MASS sources within 5"  
-No AllWISE sources within 5"  
+SIMBAD Star ([TYC 7377-839-1](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=TYC+7377-839-1&submit=submit+id))  
+No likely Optical/IR counterpart. 
 
 First detection  
 Spectral alert
@@ -41,9 +38,7 @@ Provisional classification -
 
 RA/DEC: 17:45:55.32, -30:42:40.3 (0.55")  
 Not in SIMBAD  
-Nearest Gaia - 4055913612499475072 M_G 20.46, 3.696"  
-No 2MASS sources within 5"  
-No AllWISE sources within 5"
+No likely Optical/IR counterpart.
 
 First detection
 + Observation 0886010401 Source 4
@@ -55,10 +50,8 @@ Provisional classification - Star.
 ### [Source 4 - 4XMM J174623.4-303758](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-4---4xmm-j1746234-303758) ###
 
 RA/DEC: 17:46:23.4, -30:37:58.2 (0.79")  
-SIMBAD Unknown ([JBN2011] 1005)  
-Nearest Gaia - 4056007930003102976 M_G 20.22, 3.085"  
-Nearest 2MASS - 17462351-3038029 M_J 15.02, 4.953"  
-No AllWISE sources within 5"
+SIMBAD Unknown ([[JBN2011] 1005](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=%5BJBN2011%5D+1005&submit=submit+id))  
+No likely Optical/IR counterpart.
 
 High flux state  
 Spectral alert
@@ -72,9 +65,9 @@ Provisional classification -
 
 RA/DEC: 17:44:05.0, -30:39:54.2 (0.49")  
 Not in SIMBAD  
-Nearest Gaia - 4056674268383146752 M_G 13.31, 4.959"  
-Nearest 2MASS - 17440506-3039522 M_J 13.95, 2.131"  
-Nearest AllWISE - J174405.05-303952.1 M_W1 10.04, 2.204"
+Likely counterpart   
+2MASS - 17440506-3039522 M_J 13.95, 2.131"  
+AllWISE - J174405.05-303952.1 M_W1 10.04, 2.204"
 
 First detection  
 Spectral alert
@@ -88,9 +81,7 @@ Provisional classification -
 
 RA/DEC: 17:38:41.5, -30:14:58 (0.9")  
 Not in SIMBAD  
-No Gaia sources within 5"  
-No 2MASS sources within 5"  
-No AllWISE sources within 5"
+No likely Optical/IR counterpart.  
 
 High flux state  
 Spectral alert
@@ -104,10 +95,11 @@ Provisional classification -
 ### [Source 7 - 4XMM J173959.5-303847](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-7---4xmm-j1739595-303847) ###
 
 RA/DEC: 17:39:59.6, 30:38:46.8 (1.17")  
-SIMBAD Star (HD 316176)  
-Nearest Gaia - 4055398766191461376 M_G 9.59, 3.360"  
-Nearest 2MASS - 17395979-3038469 M_J 8.24, 2.564"  
-Nearest AllWISE - J173959.76-303848.6 M_W1 7.33, 2.820"
+SIMBAD Star ([HD 316176](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=HD+316176&submit=submit+id))  
+Likely counterpart  
+Gaia - 4055398766191461376 M_G 9.59, 3.360"  
+2MASS - 17395979-3038469 M_J 8.24, 2.564"  
+AllWISE - J173959.76-303848.6 M_W1 7.33, 2.820"
 
 Low flux state
 + Observation 0886011001 Source 10
@@ -120,9 +112,8 @@ Classification - Star (High proper motion).
 
 RA/DEC: 17:39:47.4, -31:01:51.3 (1.33")  
 Not in SIMBAD  
-Nearest Gaia - 4055196112440321664 M_G 16.07, 6.213"  
-Nearest 2MASS - 17394755-3101532 M_J 15.37, 2.788"  
-No AllWISE sources within 6.65"
+Likely counterpart    
+2MASS - 17394755-3101532 M_J 15.37, 2.788"  
 
 First detection  
 Spectral alert
@@ -136,9 +127,8 @@ Provisional classification -
 
 RA/DEC: 17:34:09.7, -32:29:47.2 (0.55")  
 Not in SIMBAD  
-Nearest Gaia - 4054630516785955200 M_G 20.00, 1.956"  
-Nearest 2MASS - 17340969-3229431 M_J >15.32, 4.038"  
-No AllWISE sources within 5"
+Likely counterpart
+Gaia - 4054630516785955200 M_G 20.00, 1.956"  
 
 First detection
 + Observation 0886040201 Source 1
@@ -151,9 +141,8 @@ Provisional classification - Star.
 
 RA/DEC: 17:34:06.2 , -32:28:57.2 (2.25")  
 Not in SIMBAD  
-Nearest Gaia - 4054631272700204672 M_G 18.36, 4.219"  
-Nearest 2MASS - 17340658-3228557 M_J 14.50, 5.041"  
-No AllWISE sources within 11.25"
+Likely counterpart  
+Gaia - 4054631272700204672 M_G 18.36, 4.219"  
 
 First detection  
 Spectral alert
@@ -168,10 +157,10 @@ Provisional classification - Star.
 ### [Source 11 - 4XMM J172553.8-341654](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-11---4xmm-j1725538-341654) ###
 
 RA/DEC: 17:25:53.8, -34:16:54.6 (0.37")  
-SIMBAD Star (2MASS J17255367-3416554)  
-Nearest Gaia - 5976041513112049920 M_G 18.56, 1.763"  
-Nearest 2MASS - 17255367-3416554 M_J 13.83, 1.723"  
-No AllWISE sources within 5"
+SIMBAD Star ([2MASS J17255367-3416554](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17255367-3416554&submit=submit+id))  
+Likely counterpart  
+Gaia - 5976041513112049920 M_G 18.56, 1.763"  
+2MASS - 17255367-3416554 M_J 13.83, 1.723"  
 
 High flux state  
 Spectral alert
@@ -184,10 +173,10 @@ Classification - Star.
 ### [Source 12 - 4XMM J172601.2-341621](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-12---4xmm-j1726012-341621) ###
 
 RA/DEC: 17:26:01.2, -34:16:21.7 (0.88")  
-SIMBAD Star (2MASS J17260107-3416216)  
-Nearest Gaia - 5976041581831377920 M_G 17.18, K, 1.504"  
-Nearest 2MASS - 17260107-3416216 M_J 12.85, 1.600"  
-No AllWISE sources within 5"
+SIMBAD Star ([2MASS J17260107-3416216](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17260107-3416216&submit=submit+id))  
+Likely counterpart  
+Gaia - 5976041581831377920 M_G 17.18, K, 1.504"  
+2MASS - 17260107-3416216 M_J 12.85, 1.600"  
 
 Low flux state
 + Observation 0886040401 Source 23
@@ -199,9 +188,10 @@ Classification - Star.
 ### [Source 13 - 4XMM J172442.0-341936](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-13---4xmm-j1724420-341936) ###
 
 RA/DEC: 17:24:42.1, -34:19:36.4 (0.45")  
-SIMBAD Unknown (2MASS J17244188-3419364)  
-Nearest Gaia - 5976038321955178752 M_G 15.80, 0.320"  
-Nearest 2MASS - 17244208-3419361 M_J >13.60, 0.339"  
+SIMBAD Unknown ([2MASS J17244188-3419364](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17244188-3419364&submit=submit+id))
+Likely counterpart  
+Gaia - 5976038321955178752 M_G 15.80, 0.320"  
+2MASS - 17244208-3419361 M_J >13.60, 0.339"  
 No AllWISE sources within 5"
 
 High flux state
@@ -214,9 +204,10 @@ Classification - Star.
 ### [Source 14 - 4XMM J172441.7-341127](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-14---4xmm-j1724417-341127) ###
 
 RA/DEC: 17:24:41.8, -34:11:27.6 (0.95")  
-SIMBAD Star (2MASS J17244173-3411299)  
-Nearest Gaia - 5976051271285734016 M_G 17.80, 2.537"  
-Nearest 2MASS - 17244173-3411299 M_J 13.88, 2.537"  
+SIMBAD Star ([2MASS J17244173-3411299](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17244173-3411299&submit=submit+id))  
+Likely counterpart  
+Gaia - 5976051271285734016 M_G 17.80, 2.537"  
+2MASS - 17244173-3411299 M_J 13.88, 2.537"  
 No AllWISE sources within 5"
 
 Past variability
@@ -229,10 +220,8 @@ Classification - Star.
 ### [Source 15 - 4XMM J172553.2-341731](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-15---4xmm-j1725532-341731) ###
 
 RA/DEC: 17:25:53.2, -34:17:31.9 (0.74")  
-SIMBAD Unknown ([BGM2021] 409)  
-No Gaia sources within 5"  
-No 2MASS sources within 5"  
-No AllWISE sources within 5"
+SIMBAD Unknown ([[BGM2021] 409](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=%5BBGM2021%5D+409&submit=submit+id))  
+No likely Optical/IR counterpart.  
 
 High flux state  
 Spectral alert
@@ -246,9 +235,7 @@ Provisional classification -
 
 RA/DEC: 17:26:10.4, -34:15:00.0 (0.82")  
 Not in SIMBAD  
-Nearest Gaia - 5975854424348709888 M_G 20.81, 3.089"  
-Nearest 2MASS - 17261015-3415005 M_J 14.56, 3.111"  
-No AllWISE sources within 5"
+No likely Optical/IR counterpart.  
 
 High flux state  
 Spectral alert
@@ -262,9 +249,9 @@ Provisional classification -
 
 RA/DEC: 17:25:55.9, -34:12:32.0 (0.94")  
 Not in SIMBAD  
-Nearest Gaia - 5976043093660047616 M_G 18.57, 1.718"  
-Nearest 2MASS - 17255601-3412310 M_J >12.98, 1.677"  
-Nearest AllWISE - J172556.06-341229.1 M_W1 9.41, 3.492"
+Likely counterpart  
+Gaia - 5976043093660047616 M_G 18.57, 1.718"  
+2MASS - 17255601-3412310 M_J >12.98, 1.677"  
 
 Past variability
 + Observation 0886040401 Source 59
@@ -276,10 +263,9 @@ Classification - Star.
 ### [Source 18 - 4XMM J172600.8-341423](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-18---4xmm-j1726008-341423) ###
 
 RA/DEC: 17:26:00.9, -34:14:23.3 (1.03")  
-SIMBAD Unknown (2MASS J17260064-3414270)  
-Nearest Gaia - 5976042238967330688 M_G 20.52, 4.924"  
-Nearest 2MASS - 17260087-3414241 M_J >15.76, 0.942"  
-No AllWISE sources within 5.15"
+SIMBAD Unknown ([2MASS J17260064-3414270](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17260064-3414270&submit=submit+id))  
+Likely counterpart  
+2MASS - 17260087-3414241 M_J >15.76, 0.942"  
 
 Past variability  
 Spectral alert
@@ -293,9 +279,7 @@ Classification - Young Stellar Object.
 
 RA/DEC: 17:28:16.1, -35:02:29.3 (0.90")  
 Not in SIMBAD  
-Nearest Gaia - 5975759076068976896 M_G 19.69, 2.735"  
-Nearest 2MASS - 17281598-3502269 M_J 13.54, 2.771"  
-No AllWISE sources within 5"
+No likely Optical/IR counterpart.  
 
 First detection  
 Spectral alert
@@ -308,10 +292,10 @@ Provisional classification -
 ### [Source 20 - 4XMM J172558.5-353231](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-20---4xmm-j1725585-353231) ###
 
 RA/DEC: 17:25:58.5, -35:32:30.9 (1.36")  
-SIMBAD CompactObject (SV* HV 7898)  
-Nearest Gaia - 5975718398429644672 M_G 15.94, O, 0.924"  
-Nearest 2MASS - 17255853-3532315 M_J 14.26, 0.827"  
-No AllWISE sources within 6.8"
+SIMBAD CompactObject ([SV* HV 7898](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SV*+HV+7898&submit=submit+id))  
+Likely counterpart  
+Gaia - 5975718398429644672 M_G 15.94, 0.924"  
+2MASS - 17255853-3532315 M_J 14.26, 0.827"  
 
 Past variability/Low flux state
 + Observation 0886060701 Source 14
@@ -324,9 +308,10 @@ Classification - Cataclysmic variable.
 ### [Source 21 - 4XMM J172107.8-355012](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-21---4xmm-j1721078-355012) ###
 
 RA/DEC: 17:21:07.8, -35:50:14.5 (1.26")  
-SIMBAD Star (2MASS J17210777-3550123)  
-Nearest Gaia - 5975286011195360128 M_G 20.23, 2.090"  
-Nearest 2MASS - 17210777-3550123 M_J 15.27, 2.183"  
+SIMBAD Star ([2MASS J17210777-3550123](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17210777-3550123&submit=submit+id))  
+Likely counterpart  
+Gaia - 5975286011195360128 M_G 20.23, 2.090"  
+2MASS - 17210777-3550123 M_J 15.27, 2.183"  
 No AllWISE sources within 6.3"
 
 High flux state
@@ -340,9 +325,7 @@ Classification - Young Stellar Object.
 
 RA/DEC: 17:24:47.6, -36:24:03.8 (0.57")  
 Not in SIMBAD  
-Nearest Gaia - 5974543943916765440 M_G 16.14, 3.007"  
-Nearest 2MASS - 17244758-3624009 M_J >13.88, 2.809"  
-No AllWISE sources within 5"
+No likely Optical/IR counterpart.  
 
 High flux state  
 Spectral alert
@@ -355,10 +338,8 @@ Provisional classification -
 ### [Source 23 - 4XMM J172422.1-360804](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-23---4xmm-j1724221-360804) ###
 
 RA/DEC: 17:24:22.0, -36:08:06.0 (0.75")  
-SIMBAD Unknown (GPSR5 351.527-0.134)  
-Nearest Gaia - 5975301099406768000 M_G 20.63, 4.195"  
-Nearest 2MASS - 17242208-3608023 M_J >16.66, 3.754"  
-No AllWISE sources within 5"
+SIMBAD Unknown ([GPSR5 351.527-0.134](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=GPSR5+351.527-0.134&submit=submit+id))  
+No likely Optical/IR counterpart.  
 
 High flux state  
 Spectral alert
@@ -372,8 +353,9 @@ Provisional classification -
 
 RA/DEC: 17:24:52.6, -36:14:21.7 (1.41")  
 Not in SIMBAD  
-Nearest Gaia - 5974547521627967232 M_G 13.65, 1.939"  
-Nearest 2MASS - 17245267-3614199 M_J 11.85, 1.926"  
+Likely counterpart  
+Gaia - 5974547521627967232 M_G 13.65, 1.939"  
+2MASS - 17245267-3614199 M_J 11.85, 1.926"  
 No AllWISE sources within 7.05"
 
 Low flux state  
@@ -387,10 +369,11 @@ Classification - Star.
 ### [Source 25 - 4XMM J172111.1-355507](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-25---4xmm-j1721111-355507) ###
 
 RA/DEC: 17:21:11.2, -35:55:07.0 (0.66")  
-SIMBAD Star (2MASS J17211117-3555083)  
-Nearest Gaia - 5975273744768341504 M_G 19.68, 1.557"  
-Nearest 2MASS - 17211117-3555083 M_J >12.48, 1.365"  
-No AllWISE sources within 5"
+SIMBAD Star ([2MASS J17211117-3555083](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17211117-3555083&submit=submit+id))  
+Likely counterpart  
+Gaia - 5975273744768341504 M_G 19.68, 1.557"  
+2MASS - 17211117-3555083 M_J >12.48, 1.365"  
+
 
 High flux state  
 Spectral alert
@@ -405,9 +388,8 @@ Classification - Young Stellar Object.
 
 RA/DEC: 17:22:36.2, -36:15:14.5 (0.66")  
 Not in SIMBAD  
-No Gaia sources within 5"  
-Nearest 2MASS - 17223628-3615147 M_J 14.93, 1.117"  
-No AllWISE sources within 5" 
+Likely counterpart  
+2MASS - 17223628-3615147 M_J 14.93, 1.117" 
 
 High flux state  
 Spectral alert
@@ -421,8 +403,8 @@ Provisional classification -
 
 RA/DEC: 17:19:32.2, -36:09:39.4 (0.57")  
 Not in SIMBAD  
-No Gaia sources within 5"  
-Nearest 2MASS - 17193226-3609395 M_J 16.22, 0.841"  
+Likely counterpart  
+2MASS - 17193226-3609395 M_J 16.22, 0.841"  
 Nearest AllWISE - J171932.00-360942.3 M_W1 11.74, 3.779"
 
 High flux state  
@@ -437,9 +419,8 @@ Classification - Young Stellar Object.
 
 RA/DEC: 17:19:40.2, -36:07:28.9 (0.67")  
 Not in SIMBAD  
-No Gaia sources within 5"  
-No 2MASS - 17194024-3607284 M_J 16.66, 0.691"  
-No AllWISE sources within 5"
+Likely counterpart  
+2MASS - 17194024-3607284 M_J 16.66, 0.691"  
 
 High flux state  
 Spectral alert
@@ -452,10 +433,11 @@ Classification - Young Stellar Object.
 ### [Source 29 - 4XMM J172406.7-372757](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-29---4xmm-j1724067-372757) ###
 
 RA/DEC: 17:24:06.8, -37:27:56.0 (0.37")  
-SIMBAD Unknown (SCR J1724-3727)  
-Nearest Gaia - 5974322293543549440 M_G 13.65, 0.304"  
-Nearest 2MASS - 17240697-3727525 M_J 10.69, 4.025"  
-Nearest AllWISE - J172406.88-372754.3 M_W1 9.60, 1.883"  
+SIMBAD Unknown ([SCR J1724-3727](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SCR+J1724-3727&submit=submit+id))  
+Likely counterpart  
+Gaia - 5974322293543549440 M_G 13.65, 0.304"  
+2MASS - 17240697-3727525 M_J 10.69, 4.025"  
+AllWISE - J172406.88-372754.3 M_W1 9.60, 1.883"  
 
 Low flux state  
 Spectral alert
@@ -468,10 +450,11 @@ Classification - Star (High proper motion).
 ### [Source 30 - 4XMM J172337.4-373443](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-30---4xmm-j1723374-373443) ###
 
 RA/DEC: 17:23:37.4, -37:34:43.0 (1.06")  
-SIMBAD Star (2MASS J17233751-3734419)  
-Nearest Gaia - 5974320678635826176 M_G 15.23, 1.584"  
-Nearest 2MASS - 17233751-3734419 M_J 12.58, 1.745"  
-Nearest AllWISE - J172337.52-373442.0 M_W1 11.44, 1.726"  
+SIMBAD Star ([2MASS J17233751-3734419](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17233751-3734419&NbIdent=1&Radius=2&Radius.unit=arcmin&submit=submit+id))  
+Likely counterpart  
+Gaia - 5974320678635826176 M_G 15.23, 1.584"  
+2MASS - 17233751-3734419 M_J 12.58, 1.745"  
+AllWISE - J172337.52-373442.0 M_W1 11.44, 1.726"  
 
 Low flux state
 + Observation 0886080501 Source 12
@@ -484,9 +467,8 @@ Classification - Star.
 
 RA/DEC: 17:49:41.9, -28:17:04.0 (1.89")  
 Not in SIMBAD  
-Nearest Gaia - 4057614866224108032 M_G 20.68, 2.466"  
-Nearest 2MASS - 17494202-2817001 M_J 15.30, 4.213"  
-Nearest AllWISE - J174942.16-281707.9 M_W1 10.28, 5.310"  
+Likely counterpart  
+2MASS - 17494202-2817001 M_J 15.30, 4.213"  
 
 Past variability  
 Spectral alert
@@ -500,9 +482,10 @@ Provisional classification - Star.
 
 RA/DEC: 17:54:40.8, -27:19:56.0 (0.84")  
 Not in SIMBAD  
-Nearest Gaia - 4063606139499981440 M_G 11.70, 1.316"  
-Nearest 2MASS - 17544071-2719552 M_J 9.56, 1.362"  
-Nearest AllWISE - J175440.69-271955.4 M_W1 8.59, 1.504"  
+Likely counterpart
+Gaia - 4063606139499981440 M_G 11.70, 1.316"  
+2MASS - 17544071-2719552 M_J 9.56, 1.362"  
+AllWISE - J175440.69-271955.4 M_W1 8.59, 1.504"  
 
 Low flux state  
 Spectral alert
@@ -516,9 +499,9 @@ Classification - Star.
 
 RA/DEC: 17:54:48.0, -26:25:22.9 (2.24")  
 Not in SIMBAD  
-Nearest Gaia - 4063904412029002496 M_G 16.73, 1.301"  
-Nearest 2MASS - 17544805-2625240 M_J >13.14, 1.405"  
-Nearest AllWISE - J175447.55-262532.1 M_W1 9.90, 10.975"  
+Likely counterpart  
+Gaia - 4063904412029002496 M_G 16.73, 1.301"  
+2MASS - 17544805-2625240 M_J >13.14, 1.405"  
 
 Past variability
 + Observation 0886081201 Source 49
@@ -531,9 +514,7 @@ Classification - Star.
 
 RA/DEC: 17:55:00.2, -26:21:01.1 (1.68")  
 Not in SIMBAD  
-Nearest Gaia - 4063910669804658944 M_G 21.21, 6.970"  
-Nearest 2MASS - 17545976-2621001 M_J 14.32, 5.873"  
-Nearest AllWISE - J175459.74-262059.9 M_W1 9.76, 6.232"  
+No likely Optical/IR counterpart.    
 
 High flux state  
 Spectral alert
@@ -547,9 +528,10 @@ Provisional classification -
 
 RA/DEC: 17:54:28.9, -26:16:03.5 (1.22")  
 Not in SIMBAD  
-Nearest Gaia - 4063915205293781376 M_G 15.50, 1.188"  
-Nearest 2MASS - 17542882-2616028 M_J >12.67, 1.138"  
-Nearest AllWISE - J175428.75-261603.8 M_W1 11.74, 1.996"  
+Likely counterpart  
+Gaia - 4063915205293781376 M_G 15.50, 1.188"  
+2MASS - 17542882-2616028 M_J >12.67, 1.138"  
+AllWISE - J175428.75-261603.8 M_W1 11.74, 1.996"  
 
 High flux state
 + Observation 0886081301 Source 33
@@ -562,9 +544,7 @@ Classification - Star.
 
 RA/DEC: 18:00:46.1, -24:01:17.8 (1.54")  
 Not in SIMBAD  
-Nearest Gaia - 4069056830899179520 M_G 20.56, 5.914"  
-Nearest 2MASS - 18004557-2401172 M_J 15.74, 7.210"  
-No AllWISE sources within 7.7"
+No likely Optical/IR counterpart.  
 
 First detection  
 Spectral alert
@@ -577,7 +557,7 @@ Provisional classification -
 ### [Source 37 - 4XMM J180032.6-240238](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-37---4xmm-j1800326-240238) ###
 
 RA/DEC: 18:00:32.4, -24:02:33.6 (2.13")  
-SIMBAD Star (AGAL G005.911-00.387)  
+SIMBAD Star ([AGAL G005.911-00.387](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=AGAL+G005.911-00.387&submit=submit+id))  
 Nearest Gaia - 4069056551723340416 M_G 21.05, 6.211"  
 Nearest 2MASS - 18003242-2402310 M_J 15.23, 2.560"  
 No AllWISE sources within 10.65"
