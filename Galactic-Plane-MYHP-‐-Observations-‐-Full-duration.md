@@ -10,11 +10,11 @@ For details of those observations which include alerts see [[Galactic Plane MYHP
 
 ### Observation Population ###
 
-Total observations with sources detected (total observations): 211 (228)
+Total observations with sources detected (total observations):  (229)
 
-Observations with alerts (total observations w/ sources): 70 (211)
+Observations with alerts (total observations w/ sources): 70 ()
 
-Total alerts (Observations with alerts): 141 (70)
+Total alerts (Observations with alerts): 142 ()
 
 
 ### Observations without source detections (17) ###
