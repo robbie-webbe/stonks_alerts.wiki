@@ -1,7 +1,7 @@
 ## Observation Overview ##
 
 
-This page lists those observations taken as part of the Galactic Plane MYHP which do not yield STONKS alerts. We split between those observations where no source detection occurred successfully, and those where sources were detected but none triggered alerts.
+This page lists those observations taken as part of the Galactic Plane MYHP which do not yield STONKS alerts. We split between those observations where no source detection occurred successfully, and those where sources were detected but none triggered alerts. Observations are listed numerically rather than in chronological order for ease of reference.
 
 
 For details of those observations which include alerts see [[Galactic Plane MYHP alerts|Galactic Plane MYHP ‐ Alerts ‐ Full duration]].
@@ -10,21 +10,21 @@ For details of those observations which include alerts see [[Galactic Plane MYHP
 
 ### Observation Population ###
 
-Total observations with sources detected (total observations): 212 (229)
+Total observations with sources detected (total observations): 212 (230)
 
 Observations with alerts (total observations w/ sources): 71 (212)
 
 Total alerts (Observations with alerts): 142 (71)
 
 
-### Observations without source detections (17) ###
+### Observations without source detections (18) ###
 
 | | | | | |
 | --- | --- | --- | --- | --- |
 | 0886021401 | 0886021601 | 0886061401 | 0886061501 | 0886061601 | 
 | 0886071401 | 0886071501 | 0886071801 | 0886081401 | 0886081501 | 
-| 0886081601 | 0886091501 | 0886111401 | 0886121401 | 0916791701 | 
-| 0916791801 | 0932191201 | | | |
+| 0886081601 | 0886091301 | 0886091501 | 0886111401 | 0886121401 | 
+| 0916791701 | 0916791801 | 0932191201 | | |
 
 
 
