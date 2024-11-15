@@ -132,12 +132,12 @@ Real alerts with additional spectral alert (Total spectral alerts): 54 (117)
 | 0886121001 | 3 |  | x |  |  | x |  |
 | 0886121101 | 2 | x |  |  |  | x |  |
 | "   " | 52 | x |  |  |  |  | x |
-| 0886121201 | 4 |  |  |  | x | x |  |
 
 
 | OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 0886121201 | 10 |  | x |  |  | x |  |
+| 0886121201 | 4 |  |  |  | x | x |  |
+| "   " | 10 |  | x |  |  | x |  |
 | 0916791201 | 1 |  |  |  | x | x |  |
 | 0916791301 | 10 | x |  |  |  | x | x |
 | 0916800401 | 13 |  | x |  |  | x |  |
@@ -151,12 +151,12 @@ Real alerts with additional spectral alert (Total spectral alerts): 54 (117)
 | "   " | 64 | x |  |  |  | x | x |
 | 0916810101 | 8 | x |  |  |  | x | x |
 | "   " | 10 | x |  |  |  | x | x |
-| "   " | 13 | x |  |  |  | x | x |
 
 
 | OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 0916810101 | 14 | x |  |  |  | x | x |
+| 0916810101 | 13 | x |  |  |  | x | x |
+| "   " | 14 | x |  |  |  | x | x |
 | "   " | 21 | x |  |  |  | x | x |
 | "   " | 36 | x |  |  |  | x | x |
 | "   " | 45 | x |  |  |  | x | x |
@@ -170,11 +170,11 @@ Real alerts with additional spectral alert (Total spectral alerts): 54 (117)
 | "   " | 14 | x |  |  |  | x | x |
 | "   " | 16 | x |  |  |  | x | x |
 | "   " | 17 | x |  |  |  | x | x |
-| "   " | 36 | x |  |  |  | x | x |
 
 
 | OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
+| 0916810901 | 36 | x |  |  |  | x | x |
 | 0916811401 | 1 |  |  | x |  | x |  |
 | "   " | 3 |  | x |  |  | x |  |
 | "   " | 17 |  | x |  |  | x |  |
@@ -189,12 +189,12 @@ Real alerts with additional spectral alert (Total spectral alerts): 54 (117)
 | 0932191101 | 1 |  |  | x |  |  |  |
 | 0932200101 | 1 | x |  |  |  | x |  |
 | "   " | 17 | x |  |  |  | x |  |
-| "   " | 49 | x |  |  |  | x | x |
 
 
 | OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 0932200101 | 61 | x |  |  |  | x | x |
+| 0932200101 | 49 | x |  |  |  | x | x |
+| "   " | 61 | x |  |  |  | x | x |
 | 0932201001 | 87 | x |  |  |  | x | x |
 | "   " | 177 | x |  |  |  | x | x |
 | 0932201101 | 30 |  | x |  |  |  |  |
@@ -208,12 +208,12 @@ Real alerts with additional spectral alert (Total spectral alerts): 54 (117)
 | "   " | 23 | x |  |  |  | x | x |
 | "   " | 71 | x |  |  |  | x | x |
 | 0934200701 | 3 | x |  |  |  |  |  |
-| 0934200801 | 5 | x |  |  |  |  |  |
 
 
 | OBSID | Src. No. | First Det. | High Flux | Low Flux | Past Var. | Spec. Alert | False Alert |
 | :-: | :-: | :-: | :-: | :-: | :-: | :-: | :-: |
-| 0934200801 | 11 |  |  |  | x | x |  |
+| 0934200801 | 5 | x |  |  |  |  |  |
+| "   " | 11 |  |  |  | x | x |  |
 | 0934201001 | 2 | x |  |  |  | x |  |
 | "   " | 19 | x |  |  |  | x |  |
 | 0934210201 | 9 |  | x |  |  | x |  |
