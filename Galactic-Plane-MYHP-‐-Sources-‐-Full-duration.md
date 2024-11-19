@@ -8,7 +8,7 @@ As the STONKS database is only updated incrementally with each new version of th
 ### [Source 1 - 4XMM J173828.0-292842](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-1---4xmm-j1738280-292842) ###
 
 RA/DEC: 17:38:27.9, -29:28:41.5 (0.72")  
-SIMBAD Unknown ([2MASS J17382849-2928445](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17382849-2928445&NbIdent=1&Radius=2&Radius.unit=arcmin&submit=submit+id))  
+SIMBAD Long Period Variable Star ([2MASS J17382849-2928445](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17382849-2928445&NbIdent=1&Radius=2&Radius.unit=arcmin&submit=submit+id))  
 Likely counterpart  
 Gaia - 4060035990845753344 M_G 20.78, 1.155"
 
@@ -50,7 +50,7 @@ Provisional classification - Star.
 ### [Source 4 - 4XMM J174623.4-303758](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-1-%E2%80%90-10#source-4---4xmm-j1746234-303758) ###
 
 RA/DEC: 17:46:23.4, -30:37:58.2 (0.79")  
-SIMBAD Unknown ([[JBN2011] 1005](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=%5BJBN2011%5D+1005&submit=submit+id))  
+SIMBAD X-ray Source ([[JBN2011] 1005](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=%5BJBN2011%5D+1005&submit=submit+id))  
 No likely Optical/IR counterpart.
 
 High flux state  
@@ -188,7 +188,7 @@ Classification - Star.
 ### [Source 13 - 4XMM J172442.0-341936](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-13---4xmm-j1724420-341936) ###
 
 RA/DEC: 17:24:42.1, -34:19:36.4 (0.45")  
-SIMBAD Unknown ([2MASS J17244188-3419364](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17244188-3419364&submit=submit+id))  
+SIMBAD Near IR Source ([2MASS J17244188-3419364](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17244188-3419364&submit=submit+id))  
 Likely counterpart  
 Gaia - 5976038321955178752 M_G 15.80, 0.320"  
 2MASS - 17244208-3419361 M_J >13.60, 0.339"  
@@ -218,7 +218,7 @@ Classification - Star.
 ### [Source 15 - 4XMM J172553.2-341731](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-15---4xmm-j1725532-341731) ###
 
 RA/DEC: 17:25:53.2, -34:17:31.9 (0.74")  
-SIMBAD Unknown ([[BGM2021] 409](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=%5BBGM2021%5D+409&submit=submit+id))  
+SIMBAD Millimetric Radio Source ([[BGM2021] 409](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=%5BBGM2021%5D+409&submit=submit+id))  
 No likely Optical/IR counterpart.  
 
 High flux state  
@@ -261,7 +261,7 @@ Classification - Star.
 ### [Source 18 - 4XMM J172600.8-341423](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-18---4xmm-j1726008-341423) ###
 
 RA/DEC: 17:26:00.9, -34:14:23.3 (1.03")  
-SIMBAD Unknown ([2MASS J17260064-3414270](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17260064-3414270&submit=submit+id))  
+SIMBAD YSO Candidate ([2MASS J17260064-3414270](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17260064-3414270&submit=submit+id))  
 Likely counterpart  
 2MASS - 17260087-3414241 M_J >15.76, 0.942"  
 
@@ -335,7 +335,7 @@ Provisional classification -
 ### [Source 23 - 4XMM J172422.1-360804](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-23---4xmm-j1724221-360804) ###
 
 RA/DEC: 17:24:22.0, -36:08:06.0 (0.75")  
-SIMBAD Unknown ([GPSR5 351.527-0.134](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=GPSR5+351.527-0.134&submit=submit+id))  
+SIMBAD Radio Source ([GPSR5 351.527-0.134](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=GPSR5+351.527-0.134&submit=submit+id))  
 No likely Optical/IR counterpart.  
 
 High flux state  
@@ -429,7 +429,7 @@ Classification - Young Stellar Object.
 ### [Source 29 - 4XMM J172406.7-372757](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-29---4xmm-j1724067-372757) ###
 
 RA/DEC: 17:24:06.8, -37:27:56.0 (0.37")  
-SIMBAD Unknown ([SCR J1724-3727](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SCR+J1724-3727&submit=submit+id))  
+SIMBAD High PM Star ([SCR J1724-3727](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SCR+J1724-3727&submit=submit+id))  
 Likely counterpart  
 Gaia - 5974322293543549440 M_G 13.65, 0.304"  
 2MASS - 17240697-3727525 M_J 10.69, 4.025"  
@@ -769,7 +769,7 @@ Provisional classification -
 ### [Source 51 - 4XMM J173030.7-343220](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-51---4xmm-j1730307-343220) ###
 
 RA/DEC: 17:30:30.7, -34:32:20.0 (0.25")  
-SIMBAD Unknown ([V* V1017 Sco](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=V*+V1017+Sco&submit=submit+id))  
+SIMBAD RS CVn Variable Star ([V* V1017 Sco](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=V*+V1017+Sco&submit=submit+id))  
 Likely counterpart  
 Gaia - 5975889887888213248 M_G 7.60, 0.912"  
 2MASS - 17303065-3432205 M_J 5.88, 0.772"  
@@ -817,7 +817,7 @@ Classification - Star.
 ### [Source 54 - 4XMM J173009.3-343643](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-54---4xmm-j1730093-343643) ###
 
 RA/DEC: 17:30:09.2, -34:36:44.4 (0.28")  
-SIMBAD Unknown ([SWIFT J1729.9-3437](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SWIFT+J1729.9-3437&submit=submit+id))  
+SIMBAD X-ray Binary ([SWIFT J1729.9-3437](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SWIFT+J1729.9-3437&submit=submit+id))  
 No likely Optical/IR counterpart.  
 
 High flux state  
@@ -862,7 +862,7 @@ Classification - Star.
 ### [Source 57 - 4XMM J175033.4-264858](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-57---4xmm-j1750334-264858) ###
 
 RA/DEC: 17:50:33.50, -26:48:58.3 (0.25")  
-SIMBAD Unknown ([IRAS 17474-2648](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=IRAS+17474-2648&submit=submit+id))  
+SIMBAD IR Source ([IRAS 17474-2648](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=IRAS+17474-2648&submit=submit+id))  
 Likely counterpart  
 2MASS - 17503347-2648581 M_J 15.76, 0.411"  
 
@@ -877,7 +877,7 @@ Provisional classification -
 ### [Source 58 - 4XMM J175316.7-265249](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-51-%E2%80%90-60#source-58---4xmm-j1753167-265249) ###
 
 RA/DEC: 17:53:16.7, -26:52:50.3 (0.74")  
-SIMBAD Unknown ([SWIFT J175317.1-265250](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SWIFT+J175317.1-265250&submit=submit+id))  
+SIMBAD X-ray Source ([SWIFT J175317.1-265250](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SWIFT+J175317.1-265250&submit=submit+id))  
 Likely counterpart  
 Gaia - 4063819096797429760 M_G 12.65, 0.248"  
 2MASS - 17531672-2652502 M_J 10.53, 0.389"  
@@ -1009,7 +1009,7 @@ Classification - Star.
 ### [Source 67 - No 4XMM name](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-61-%E2%80%90-70#source-67---no-4xmm-name) ###
 
 RA/DEC: 17:33:48.5, -32:28:37.7 (0.47")  
-SIMBAD Unknown ([2MASS J17334862-3228389](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17334862-3228389&submit=submit+id))  
+SIMBAD YSO Candidate ([2MASS J17334862-3228389](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17334862-3228389&submit=submit+id))  
 Likely counterpart  
 2MASS - 17334862-3228389 M_J >15.26, 1.998"  
 AllWISE - J173348.61-322839.0 M_W1 11.03, 1.970"  
