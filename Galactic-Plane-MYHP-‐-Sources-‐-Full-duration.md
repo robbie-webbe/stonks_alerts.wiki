@@ -553,7 +553,7 @@ Provisional classification -
 ### [Source 37 - 4XMM J180032.6-240238](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-31-%E2%80%90-40#source-37---4xmm-j1800326-240238) ###
 
 RA/DEC: 18:00:32.4, -24:02:33.6 (2.13")  
-SIMBAD Star ([AGAL G005.911-00.387](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=AGAL+G005.911-00.387&submit=submit+id))  
+SIMBAD Young Stellar Object ([AGAL G005.911-00.387](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=AGAL+G005.911-00.387&submit=submit+id))  
 Likely counterpart  
 Gaia - 4069056551723340416 M_G 21.05, 2.687"  
 2MASS - 18003242-2402310 M_J 15.23, 2.560"  
