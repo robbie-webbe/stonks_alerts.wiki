@@ -119,7 +119,7 @@ First detection
 Spectral alert
 + Observation 0886020501 Source 23
 
-Provisional classification - 
+Provisional classification - X-ray Binary
 
 
 
@@ -150,7 +150,7 @@ Spectral alert
 + Observation 0934200401 Source 3
 + Observation 0934201001 Source 19
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -225,7 +225,7 @@ High flux state
 Spectral alert
 + Observation 0886040401 Source 53
 
-Provisional classification - 
+Provisional classification - X-ray Binary
 
 
 
@@ -254,7 +254,7 @@ Gaia - 5976043093660047616 M_G 18.57, 1.718"
 Past variability
 + Observation 0886040401 Source 59
 
-Provisional classification -
+Provisional classification - Star.
 
 
 
@@ -358,7 +358,7 @@ Low flux state
 Spectral alert
 + Observation 0886070601 Source 25
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
