@@ -422,7 +422,7 @@ High flux state
 Spectral alert
 + Observation 0886080201 Source 12
 
-Provisional classification - 
+Provisional classification - Young Stellar Object.
 
 
 
@@ -607,7 +607,7 @@ First detection
 Spectral alert
 + Observation 0886100201 Source 79
 
-Provisional classification - 
+Provisional classification - Cataclysmic Variable candidate.
 
 
 
@@ -621,7 +621,7 @@ Gaia - 4069056723517706368 M_G 15.49, 1.704"
 High flux state
 + Observation 0886101301 Source 179
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -810,7 +810,7 @@ Gaia - 5975134867009402112 M_G 16.23, 1.085"
 High flux state
 + Observation 0916811401 Source 17
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
