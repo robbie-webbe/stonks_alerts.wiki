@@ -376,7 +376,7 @@ Spectral alert
 + Observation 0886070701 Source 2
 + Observation 0886070901 Source 28
 
-Provisional classification - 
+Provisional classification - Cataclysmic Variable **Candidate**
 
 
 
@@ -391,7 +391,7 @@ High flux state
 Spectral alert
 + Observation 0886071001 Source 9
 
-Provisional classification - 
+Provisional classification - Young Stellar Object
 
 
 
