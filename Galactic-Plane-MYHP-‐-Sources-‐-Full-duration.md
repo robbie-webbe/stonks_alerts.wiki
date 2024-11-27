@@ -43,7 +43,7 @@ No likely Optical/IR counterpart.
 First detection
 + Observation 0886010401 Source 4
 
-Provisional classification - Star.
+Provisional classification -
 
 
 
@@ -73,7 +73,7 @@ First detection
 Spectral alert
 + Observation 0886010501 Source 3
 
-Provisional classification - 
+Provisional classification - X-ray Binary
 
 
 
@@ -133,7 +133,7 @@ Gaia - 4054630516785955200 M_G 20.00, 1.956"
 First detection
 + Observation 0886040201 Source 1
 
-Provisional classification - Star.
+Classification - Cataclysmic Variable **Candidate**
 
 
 
@@ -150,7 +150,7 @@ Spectral alert
 + Observation 0934200401 Source 3
 + Observation 0934201001 Source 19
 
-Provisional classification - Star.
+Provisional classification - 
 
 
 
@@ -254,7 +254,7 @@ Gaia - 5976043093660047616 M_G 18.57, 1.718"
 Past variability
 + Observation 0886040401 Source 59
 
-Classification - Star.
+Provisional classification -
 
 
 
@@ -269,7 +269,7 @@ Past variability
 Spectral alert
 + Observation 0886040401 Source 68
 
-Classification - Young Stellar Object.
+Provisional classification -
 
 
 
@@ -299,7 +299,7 @@ Past variability/Low flux state
 + Observation 0886060701 Source 14
 + Observation 0886060901 Source 4
 
-Classification - Cataclysmic variable.
+Classification - Star
 
 
 
@@ -314,7 +314,7 @@ Gaia - 5975286011195360128 M_G 20.23, 2.090"
 High flux state
 + Observation 0886070501 Source 39
 
-Classification - Young Stellar Object.
+Provisional classification - 
 
 
 
@@ -342,7 +342,7 @@ High flux state
 Spectral alert
 + Observation 0886070601 Source 19
 
-Provisional classification - 
+Classification - X-ray Binary
 
 
 
@@ -358,7 +358,7 @@ Low flux state
 Spectral alert
 + Observation 0886070601 Source 25
 
-Classification - Star.
+Provisional classification - 
 
 
 
@@ -376,7 +376,7 @@ Spectral alert
 + Observation 0886070701 Source 2
 + Observation 0886070901 Source 28
 
-Classification - Young Stellar Object.
+Provisional classification - 
 
 
 
@@ -422,7 +422,7 @@ High flux state
 Spectral alert
 + Observation 0886080201 Source 12
 
-Classification - Young Stellar Object.
+Provisional classification - 
 
 
 
@@ -470,7 +470,7 @@ Past variability
 Spectral alert
 + Observation 0886080701 Source 53
 
-Provisional classification - Star.
+Provisional classification - 
 
 
 
@@ -621,7 +621,7 @@ Gaia - 4069056723517706368 M_G 15.49, 1.704"
 High flux state
 + Observation 0886101301 Source 179
 
-Classification - Star.
+Provisional classification - 
 
 
 
@@ -651,7 +651,7 @@ Gaia - 4069071433795086592 M_G 15.28, 0.699"
 Low flux state
 + Observation 0886110501 Source 19
 
-Provisional classification - 
+Classification - Star
 
 
 
@@ -665,7 +665,7 @@ First detection
 Spectral alert
 + Observation 0886110901 Source 33
 
-Provisional classification - Dwarf star.
+Provisional classification - 
 
 
 
@@ -747,7 +747,7 @@ High flux state
 Spectral alert
 + Observation 0916800401 Source 13
 
-Provisional classification - Star.
+Classification - Star.
 
 
 
@@ -762,7 +762,7 @@ Gaia - 4054452151082655360 M_G 18.66, 0.917"
 First detection
 + Observation 0916800801 Source 3
 
-Provisional classification - 
+Classification - Star
 
 
 
@@ -810,7 +810,7 @@ Gaia - 5975134867009402112 M_G 16.23, 1.085"
 High flux state
 + Observation 0916811401 Source 17
 
-Classification - Star.
+Provisional classification - 
 
 
 
@@ -870,7 +870,7 @@ High flux state
 Spectral alert
 + Observation 0932190801 Source 1
 
-Provisional classification - 
+Classification - X-ray Binary
 
 
 
@@ -899,7 +899,7 @@ No likely Optical/IR counterpart.
 First detection
 + Observation 0932200101 Source 1
 
-Provisional classification - 
+Classification - X-ray Binary
 
 
 
@@ -926,7 +926,7 @@ No likely Optical/IR counterpart.
 High flux state
 + Observation 0932201101 Source 30
 
-Provisional classification - Cataclysmic variable.
+Classification - Cataclysmic variable **candidate**.
 
 
 
@@ -939,7 +939,7 @@ No likely Optical/IR counterpart.
 First detection
 + Observation 0932201101 Source 156
 
-Provisional classification - 
+Classification - X-ray Binary
 
 
 
@@ -1035,7 +1035,7 @@ High flux state
 Spectral alert
 + Observation 0934210201 Source 9
 
-Provisional classification - 
+Classification - Star.
 
 
 
@@ -1049,7 +1049,7 @@ High flux state
 Spectral alert
 + Observation 0934210301 Source 6
 
-Provisional classification - Cataclysmic variable.
+Provisional classification - 
 
 
 
