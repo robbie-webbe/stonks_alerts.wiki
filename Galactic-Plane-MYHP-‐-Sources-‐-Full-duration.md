@@ -290,7 +290,7 @@ Provisional classification - Cataclysmic Variable
 ### [Source 20 - 4XMM J172558.5-353231](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-11-%E2%80%90-20#source-20---4xmm-j1725585-353231) ###
 
 RA/DEC: 17:25:58.5, -35:32:30.9 (1.36")  
-SIMBAD CompactObject ([SV* HV 7898](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SV*+HV+7898&submit=submit+id))  
+SIMBAD CompactObject (CV) ([SV* HV 7898](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=SV*+HV+7898&submit=submit+id))  
 Likely counterpart  
 Gaia - 5975718398429644672 M_G 15.94, 0.924"  
 2MASS - 17255853-3532315 M_J 14.26, 0.827"  
