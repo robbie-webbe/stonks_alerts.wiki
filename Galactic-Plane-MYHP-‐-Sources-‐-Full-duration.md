@@ -795,7 +795,7 @@ High flux state
 Spectral alert
 + Observation 0916811401 Source 3
 
-Provisional classification - 
+Classification - (High Mass?) X-ray Binary
 
 
 
@@ -838,7 +838,7 @@ High flux state
 Spectral alert
 + Observation 0932190501 Source 25
 
-Provisional classification - 
+Provisional classification - X-ray Binary
 
 
 
@@ -1049,7 +1049,7 @@ High flux state
 Spectral alert
 + Observation 0934210301 Source 6
 
-Provisional classification - 
+Provisional classification - X-ray Binary
 
 
 
@@ -1064,7 +1064,7 @@ First Detection
 Spectral alert
 + Observation 0886111501 Source 16
 
-Provisional classification - 
+Provisional classification - Cataclysmic Variable
 
 
 
