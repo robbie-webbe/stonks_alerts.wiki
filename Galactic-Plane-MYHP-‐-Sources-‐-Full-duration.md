@@ -269,7 +269,7 @@ Past variability
 Spectral alert
 + Observation 0886040401 Source 68
 
-Provisional classification - Young Stellar Object.
+Classification - Young Stellar Object.
 
 
 
