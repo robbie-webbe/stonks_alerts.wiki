@@ -43,7 +43,7 @@ No likely Optical/IR counterpart.
 First detection
 + Observation 0886010401 Source 4
 
-Provisional classification -
+Provisional classification - Star.
 
 
 
@@ -57,7 +57,7 @@ High flux state
 Spectral alert
 + Observation 0886010401 Source 9
 
-Provisional classification - 
+Provisional classification - X-ray Binary
 
 
 
@@ -88,7 +88,7 @@ Spectral alert
 + Observation 0886010801 Source 11
 + Observation 0886121201 Source 10
 
-Provisional classification - 
+Provisional classification - X-ray Binary
 
 
 
@@ -239,7 +239,7 @@ High flux state
 Spectral alert
 + Observation 0886040401 Source 57
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -314,7 +314,7 @@ Gaia - 5975286011195360128 M_G 20.23, 2.090"
 High flux state
 + Observation 0886070501 Source 39
 
-Provisional classification - 
+Provisional classification - Cataclysmic Variable
 
 
 
