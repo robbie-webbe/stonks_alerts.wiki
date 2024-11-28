@@ -306,7 +306,7 @@ Classification - Cataclysmic Variable.
 ### [Source 21 - 4XMM J172107.8-355012](https://github.com/robbie-webbe/stonks_alerts/wiki/GP-MYHP-Sources-21-%E2%80%90-30#source-21---4xmm-j1721078-355012) ###
 
 RA/DEC: 17:21:07.8, -35:50:14.5 (1.26")  
-SIMBAD Star ([2MASS J17210777-3550123](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17210777-3550123&submit=submit+id))  
+SIMBAD Young Stellar Object ([2MASS J17210777-3550123](https://simbad.u-strasbg.fr/simbad/sim-id?Ident=2MASS+J17210777-3550123&submit=submit+id))  
 Likely counterpart  
 Gaia - 5975286011195360128 M_G 20.23, 2.090"  
 2MASS - 17210777-3550123 M_J 15.27, 2.183"  
