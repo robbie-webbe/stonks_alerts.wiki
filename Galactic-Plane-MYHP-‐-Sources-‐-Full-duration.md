@@ -886,7 +886,7 @@ AllWISE - J175316.71-265250.7 M_W1 8.29, 0.494"
 Low flux state
 + Observation 0932191101 Source 1
 
-Classification - Star.
+Provisional classification - Cataclysmic Variable.
 
 
 
