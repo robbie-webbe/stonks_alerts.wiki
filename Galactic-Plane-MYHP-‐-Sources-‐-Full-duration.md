@@ -314,7 +314,7 @@ Gaia - 5975286011195360128 M_G 20.23, 2.090"
 High flux state
 + Observation 0886070501 Source 39
 
-Provisional classification - Cataclysmic Variable
+Provisional classification - Young Stellar Object.
 
 
 
