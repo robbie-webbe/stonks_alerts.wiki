@@ -470,7 +470,7 @@ Past variability
 Spectral alert
 + Observation 0886080701 Source 53
 
-Provisional classification - 
+Provisional classification - Young Stellar Object
 
 
 
@@ -516,7 +516,7 @@ High flux state
 Spectral alert
 + Observation 0886081201 Source 60
 
-Provisional classification - 
+Provisional classification - Star.
 
 
 
@@ -636,7 +636,7 @@ First detection
 Spectral alert
 + Observation 0886110301 Source 51
 
-Provisional classification - 
+Provisional classification - X-ray Binary
 
 
 
@@ -665,7 +665,7 @@ First detection
 Spectral alert
 + Observation 0886110901 Source 33
 
-Provisional classification - 
+Provisional classification - Cataclysmic Variable
 
 
 
@@ -698,7 +698,7 @@ First detection
 Spectral alert
 + Observation 0886121101 Source 2
 
-Provisional classification - 
+Provisional classification - Cataclysmic Variable.
 
 
 
