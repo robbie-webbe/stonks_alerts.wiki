@@ -376,7 +376,7 @@ Spectral alert
 + Observation 0886070701 Source 2
 + Observation 0886070901 Source 28
 
-Provisional classification - Cataclysmic Variable **Candidate**
+Provisional classification - Young Stellar Object
 
 
 
